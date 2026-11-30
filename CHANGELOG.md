@@ -7,6 +7,7 @@ As datas usam o formato AAAA-MM-DD.
 
 | Data | Mudança | Evidência |
 | --- | --- | --- |
+| 2026-11-30 | Aplica uma barra persistente de acesso às seções das prévias, recolhe as categorias de competências e organiza as experiências em blocos com atividades expansíveis. | [P-10 a P-12](static/pt-BR/documentacao/pendencias.html#organizacao-experimentais). |
 | 2026-11-30 | Adiciona o perfil experimental e as páginas de detalhes em pt-BR e en-US. Renomeia o currículo com barra lateral da edição vigente para padrão LinkedIn. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html), [currículos](docs/curriculos/CV-NicolasBt-2026-11-04/README.md). |
 | 2026-11-27 | Publica seis propostas experimentais (minimalista, brutalista, terminal, manual de campo, NATO e construtivista), índice comparativo e acesso pelo menu experimental. Preserva fatos, páginas oficiais e publicação estática. | [Estudos visuais](static/pt-BR/estudos-visuais.html); decisão 0022; Chromium em 56 combinações de largura/tema, HTML-Validate, axe-core, teclado, links e impressão. |
 | 2026-11-27 | Registra 26/11/2026 como data de conclusão do curso Gestão de projetos nas duas versões do portfólio. | [Conteúdo e fontes](docs/conteudo-e-fontes.md#cursos-complementares). |

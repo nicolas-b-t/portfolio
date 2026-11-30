@@ -47,6 +47,8 @@ As duas variantes ativas reúnem a visão geral e as páginas de Experiência, F
 
 Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-fontes.md) para sincronizar as prévias nos dois idiomas. Mantenha `noindex` em todas as páginas da prévia. O menu de idioma abre a página equivalente. Cursos, idiomas e notas de provas fazem parte dos detalhes de Formação. Publicações ficam junto aos detalhes de Projetos. A navegação segue a [estrutura de perfil documentada pelo LinkedIn](https://www.linkedin.com/help/linkedin/answer/a564064?lang=pt-BR).
 
+A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Na visão geral, exiba os resumos das competências. Na página de detalhes, apresente as três categorias recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades.
+
 ## Redação
 
 Aplique os princípios da ASD-STE100, edição 9, aos textos autorais do projeto.
@@ -201,6 +203,8 @@ As páginas usam o mesmo `styles.css`, com regras restritas a `.lab-page` e clas
 
 Confira teclado, temas, reflow, impressão com detalhes abertos e fechados e links relativos antes de publicar. A adoção de uma proposta como principal depende de novo pedido do responsável. A validação de 27/11/2026 está registrada na decisão 0022.
 
+As seis propostas, o perfil experimental, Portfólio e documentação e Plano de carreira usam a barra `.section-shortcuts` para os links de seção da própria página. O próximo elemento após a barra contém os destinos. Verifique se cada título aparece abaixo da barra ao ativar o atalho.
+
 ### Regras comuns
 
 Todas as páginas usam `static/assets/css/styles.css`.
@@ -288,7 +292,7 @@ Não há SLA nem monitoramento contínuo. Incidente: resposta em até um dia.
 - Confira nomes acessíveis, texto alternativo, ARIA mínimo e leitor de tela quando possível.
 - Em mudança de conteúdo, confira a cópia estruturada e a impressão.
 - Confira que nenhum marcador `{{` permanece em `static/`.
-- Confira que a soma das tags visíveis com as listas expansíveis é igual à da cópia oculta. Na impressão, as competências colapsadas não aparecem.
+- Confira que a soma das tags visíveis com as listas expansíveis é igual à da cópia oculta. No perfil experimental e nas seis propostas, confira se a impressão inclui competências e atividades que estavam recolhidas na tela.
 - Execute `git diff --check`.
 - Atualize o `CHANGELOG.md`, a lista de [Pendências](../static/pt-BR/documentacao/pendencias.html) e os requisitos afetados.
 

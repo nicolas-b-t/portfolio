@@ -2008,24 +2008,6 @@ p {
   font-size: 0.85rem;
   margin: 0.3rem 0 0;
 }
-.lab-section-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.3rem 1.2rem;
-  padding: 1rem 0;
-  font-size: 0.85rem;
-  border-bottom: 1px solid var(--lab-border);
-}
-.lab-section-nav a {
-  padding: 0.4rem 0;
-}
-.lab-section-nav a span {
-  color: var(--muted);
-  font-family: var(--font-mono);
-}
-.lab-top-index {
-  padding: 0.6rem clamp(1rem, 3vw, 3rem);
-}
 .lab-section {
   padding: 3.5rem 0 2rem;
   border-bottom: 1px solid var(--lab-border);
@@ -2045,24 +2027,26 @@ p {
   font: 0.85rem/1 var(--font-mono);
 }
 .lab-records {
+  display: grid;
+  align-items: start;
+  gap: 0.75rem;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 .lab-record {
-  border-top: 1px solid var(--lab-border);
-  padding: 1.5rem 0;
+  border: 1px solid var(--lab-border);
+  padding: 0.75rem;
 }
-.lab-record:first-child {
-  border-top: 0;
-  padding-top: 0;
+.lab-record h3 {
+  margin-bottom: 0.4rem;
 }
 .lab-page .experience-meta {
   display: grid;
   grid-template-columns: 4.5rem minmax(0, 1fr);
   gap: 0.25rem 0.7rem;
   font-size: 0.88rem;
-  margin: 0.75rem 0;
+  margin: 0.4rem 0;
 }
 .lab-page .experience-meta :is(dt, dd) {
   margin: 0;
@@ -2072,7 +2056,7 @@ p {
 }
 .lab-details {
   border: 0;
-  margin-top: 0.8rem;
+  margin-top: 0.15rem;
 }
 .lab-page summary {
   cursor: pointer;
@@ -2260,16 +2244,6 @@ p {
   padding: 0.6rem 0;
   border: 0;
 }
-.lab-minimalista .lab-section-nav {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 0;
-}
-.lab-minimalista .lab-section-nav a {
-  border-top: 1px solid var(--lab-border);
-  padding: 0.6rem 0;
-  text-decoration: none;
-}
 .lab-minimalista .lab-content {
   border-left: 1px solid var(--lab-border);
   padding-left: 4vw;
@@ -2339,14 +2313,6 @@ p {
   box-shadow: 4px 4px 0 var(--ink);
   margin: 0 0.4rem 0.4rem 0;
 }
-.lab-brutalista .lab-records {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-.lab-brutalista .lab-record {
-  padding: 1.5rem;
-  border: 1px solid var(--lab-border);
-}
 .lab-brutalista .lab-publication {
   border: 2px solid var(--ink);
 }
@@ -2395,23 +2361,6 @@ p {
 .lab-terminal .lab-section-heading h2::before {
   content: "./";
   color: var(--accent);
-}
-.lab-terminal .lab-section-nav {
-  display: grid;
-  gap: 0;
-}
-.lab-terminal .lab-section-nav a {
-  text-decoration: none;
-}
-.lab-terminal .lab-section-nav a::before {
-  content: "├─ ";
-  color: var(--muted);
-}
-.lab-terminal .lab-section-nav a:last-child::before {
-  content: "└─ ";
-}
-.lab-terminal .lab-section-nav a span {
-  display: none;
 }
 .lab-terminal .lab-brief {
   display: block;
@@ -2510,9 +2459,6 @@ p {
   border: 0;
   padding: 0.35rem 0;
 }
-.lab-campo .lab-section-nav {
-  grid-column: 1/-1;
-}
 .lab-campo .lab-section-heading {
   background: var(--lab-strong);
   color: var(--lab-on-strong);
@@ -2526,14 +2472,7 @@ p {
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
-.lab-campo .lab-records {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1.5rem;
-}
 .lab-campo .lab-record {
-  border: 1px solid var(--lab-border);
-  padding: 1.25rem;
   background: var(--panel);
 }
 .lab-campo .lab-skill-category {
@@ -2562,7 +2501,7 @@ p {
   grid-template-columns: 1.4fr 1fr;
   gap: 0 3rem;
 }
-.lab-nato .lab-hero > :not(.lab-brief):not(.lab-section-nav) {
+.lab-nato .lab-hero > :not(.lab-brief) {
   grid-column: 1;
 }
 .lab-nato h1 {
@@ -2596,11 +2535,6 @@ p {
 .lab-nato .lab-brief > div:last-child {
   border-bottom: 0;
 }
-.lab-nato .lab-section-nav {
-  grid-column: 1/-1;
-  border: 1px solid var(--lab-border);
-  padding: 0.6rem 1rem;
-}
 .lab-nato .lab-section-heading {
   border-bottom: 3px solid var(--lab-strong);
   padding-bottom: 0.75rem;
@@ -2631,17 +2565,6 @@ p {
 .lab-nato .lab-project-facts {
   border-top: 1px solid var(--lab-border);
   padding-top: 1rem;
-}
-.lab-nato .lab-record {
-  display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-  gap: 0 2rem;
-}
-.lab-nato .lab-record .lab-details {
-  grid-column: 2;
-}
-.lab-nato .experience-meta {
-  margin: 0;
 }
 
 /* 06 / Constructivism: asymmetry and a functional red index. */
@@ -2945,14 +2868,6 @@ p {
   }
 }
 
-@media (min-width: 70rem) {
-  .lab-terminal .lab-section-nav {
-    position: sticky;
-    top: 1rem;
-    background: var(--bg);
-    z-index: 1;
-  }
-}
 @media (max-width: 65rem) {
   .lab-options {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2984,14 +2899,6 @@ p {
   .lab-page .lab-content {
     padding-left: 0;
     border-left: 0;
-  }
-  .lab-page .lab-section-nav {
-    display: flex;
-    position: static;
-    gap: 0.25rem 1rem;
-  }
-  .lab-minimalista .lab-section-nav a {
-    border: 0;
   }
   .lab-page .lab-brief {
     display: grid;
@@ -3025,12 +2932,6 @@ p {
   }
   .lab-page .lab-project-number {
     font-size: 1.2rem;
-  }
-  .lab-page .lab-records {
-    grid-template-columns: 1fr;
-  }
-  .lab-nato .lab-record {
-    display: block;
   }
   .lab-page .lab-education {
     grid-template-columns: 1fr;
@@ -3094,14 +2995,6 @@ p {
   .lab-page .experience-meta dd {
     margin: 0 0 0.5rem;
   }
-  .lab-page .lab-record {
-    padding-left: 0;
-    padding-right: 0;
-  }
-  .lab-campo .lab-record,
-  .lab-brutalista .lab-record {
-    padding: 1rem;
-  }
 }
 @media (prefers-reduced-motion: reduce) {
   .lab-page *,
@@ -3129,7 +3022,6 @@ p {
     :is(
       .lab-toolbar,
       .lab-variants,
-      .lab-section-nav,
       .lab-actions,
       .lab-return,
       .lab-design-note,
@@ -3209,6 +3101,7 @@ p {
     content-visibility: visible;
     display: block;
     height: auto;
+    overflow: visible;
   }
   .lab-page details > .lab-detail-content {
     display: block;
@@ -3407,37 +3300,15 @@ p {
     color: var(--profile-cover-bg);
   }
 
-  .profile-layout {
-    display: grid;
-    gap: 1.25rem;
+  .profile-sections {
+    max-width: 64rem;
+    margin-inline: auto;
   }
 
-  .profile-index,
   .profile-preview .profile-panel {
     background: var(--panel);
     border: 1px solid var(--profile-border);
     min-width: 0;
-  }
-
-  .profile-index {
-    background: var(--profile-tint);
-    padding: 0.9rem 1rem;
-  }
-
-  .profile-index p {
-    font-weight: 700;
-    margin: 0 0 0.3rem;
-  }
-
-  .profile-index ul {
-    display: flex;
-    flex-wrap: wrap;
-    column-gap: 1rem;
-  }
-
-  .profile-index a {
-    font-size: 0.9375rem;
-    text-decoration-thickness: 1px;
   }
 
   .profile-panel {
@@ -3466,7 +3337,7 @@ p {
     margin-bottom: 0;
   }
 
-  .profile-rows > li + li {
+  .profile-rows:not(.profile-experience) > li + li {
     border-top: 1px solid var(--profile-border);
     margin-top: 1rem;
     padding-top: 1rem;
@@ -3474,6 +3345,44 @@ p {
 
   .profile-rows h2 {
     margin-bottom: 0.35rem;
+  }
+
+  .profile-experience {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+    align-items: start;
+    gap: 0.75rem;
+  }
+
+  .profile-experience > li {
+    border: 1px solid var(--profile-border);
+    padding: 0.85rem 1rem;
+  }
+
+  .profile-experience .profile-muted {
+    margin-bottom: 0.35rem;
+  }
+
+  :is(.profile-activities, .profile-skill-category) > summary {
+    cursor: pointer;
+    min-block-size: 1.75rem;
+  }
+
+  .profile-activities > summary {
+    color: var(--accent);
+    font-weight: 650;
+  }
+
+  .profile-activities[open] > summary {
+    margin-bottom: 0.5rem;
+  }
+
+  .profile-activities > :last-child {
+    margin-bottom: 0;
+  }
+
+  .profile-skill-category > summary h2 {
+    display: inline;
   }
 
   .profile-affiliation {
@@ -3574,15 +3483,6 @@ p {
     height: 100%;
     object-position: right center;
   }
-
-  .profile-layout {
-    grid-template-columns: minmax(12rem, 1fr) minmax(0, 3.4fr);
-    align-items: start;
-  }
-
-  .profile-index ul {
-    display: block;
-  }
 }
 
 @media screen and (prefers-color-scheme: dark) {
@@ -3601,7 +3501,9 @@ p {
 @media print {
   .profile-preview .noprint,
   .profile-header,
-  .profile-cover {
+  .profile-cover,
+  .section-shortcuts,
+  .profile-activities > summary {
     display: none !important;
   }
 
@@ -3622,9 +3524,64 @@ p {
     display: block;
   }
 
-  .profile-preview .skill-group::details-content {
+  .profile-preview :is(.skill-group, .profile-skill-category, .profile-activities)::details-content {
     content-visibility: visible;
     block-size: auto;
     overflow: visible;
+  }
+
+  .profile-skill-category > summary {
+    list-style: none;
+  }
+}
+
+/* ---------- Section shortcuts on experimental pages ---------- */
+
+@media screen {
+  html:has(body > .section-shortcuts) {
+    scroll-padding-block-start: 4rem;
+  }
+
+  .section-shortcuts {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background: var(--panel);
+    color: var(--ink);
+    border-block: 1px solid var(--lab-border, var(--profile-border, var(--muted)));
+    padding: 0.2rem max(0.75rem, calc((100% - var(--lab-width, 74rem)) / 2));
+    scroll-padding-inline: 0.75rem;
+  }
+
+  .section-shortcuts a {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    min-block-size: 2rem;
+    padding-inline: 0.55rem;
+    color: inherit;
+    font-size: 0.875rem;
+    line-height: 1.3;
+    white-space: nowrap;
+    text-decoration-thickness: 1px;
+  }
+
+  .section-shortcuts a:focus-visible {
+    outline-offset: -2px;
+  }
+
+  .lab-experiencia {
+    container-type: inline-size;
+  }
+
+  @container (min-width: 49rem) {
+    .lab-records {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 }
