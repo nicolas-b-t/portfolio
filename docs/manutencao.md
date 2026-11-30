@@ -49,6 +49,8 @@ Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-font
 
 A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
+O perfil experimental usa as cores, a tipografia, o cabeçalho, os botões e os cartões do visual padrão da página principal. As regras de espaçamento e da foto de abertura ficam no bloco do perfil experimental em `styles.css`.
+
 ## Redação
 
 Aplique os princípios da ASD-STE100, edição 9, aos textos autorais do projeto.

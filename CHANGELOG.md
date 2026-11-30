@@ -7,6 +7,7 @@ As datas usam o formato AAAA-MM-DD.
 
 | Data | Mudança | Evidência |
 | --- | --- | --- |
+| 2026-11-30 | Aplica ao perfil experimental o visual padrão da página principal, com as seções e os controles organizados em uma página por idioma. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Reúne as seções do perfil experimental em uma página por idioma. Experiências, cursos e demais detalhes expandem na própria página. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Aplica uma barra persistente de acesso às seções das prévias, recolhe as categorias de competências e organiza as experiências em blocos com atividades expansíveis. | [P-10 a P-12](static/pt-BR/documentacao/pendencias.html#organizacao-experimentais). |
 | 2026-11-30 | Adiciona o perfil experimental e as páginas de detalhes em pt-BR e en-US. Renomeia o currículo com barra lateral da edição vigente para padrão LinkedIn. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html), [currículos](docs/curriculos/CV-NicolasBt-2026-11-04/README.md). |
