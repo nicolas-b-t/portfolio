@@ -7,7 +7,7 @@
   ],
   "modelos": [
     "padrao",
-    "barra-lateral"
+    "padrao-linkedin"
   ],
   "fonte": {
     "edicao_anterior": "docs/curriculos/CV-NicolasBt-2026-11-03/manifesto.json",
@@ -38,16 +38,17 @@
       "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-padrao-pt-BR.pdf"
     },
     {
-      "arquivo": "CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.docx",
+      "arquivo": "CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.docx",
       "bytes": 40632,
       "sha256": "221092295e59a70458806f07d4fdfa2322bfdd008e1ee3c6bf798fe94dd0a9b5"
     },
     {
-      "arquivo": "CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.pdf",
+      "arquivo": "CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf",
       "bytes": 106890,
       "sha256": "c037f936f0307503c0b8724308705f069bfbb195f4298cf24e3dae581eed86e4",
       "paginas": 2,
-      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.pdf"
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf",
+      "copia_compativel": "static/assets/curriculos/CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.pdf"
     },
     {
       "arquivo": "CV-NicolasBt-2026-11-04-padrao-en-US.docx",
@@ -62,16 +63,17 @@
       "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-padrao-en-US.pdf"
     },
     {
-      "arquivo": "CV-NicolasBt-2026-11-04-barra-lateral-en-US.docx",
+      "arquivo": "CV-NicolasBt-2026-11-04-padrao-linkedin-en-US.docx",
       "bytes": 40627,
       "sha256": "b949f471e230e19ae8175c993d8ef13012e332083e8a5f607c20278f125f4dc7"
     },
     {
-      "arquivo": "CV-NicolasBt-2026-11-04-barra-lateral-en-US.pdf",
+      "arquivo": "CV-NicolasBt-2026-11-04-padrao-linkedin-en-US.pdf",
       "bytes": 95210,
       "sha256": "a452194277805d29a4fc43561e3f21c9d75c13779b30c150d532bffdf4a580a0",
       "paginas": 2,
-      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-barra-lateral-en-US.pdf"
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-11-04-padrao-linkedin-en-US.pdf",
+      "copia_compativel": "static/assets/curriculos/CV-NicolasBt-2026-11-04-barra-lateral-en-US.pdf"
     }
   ]
 }

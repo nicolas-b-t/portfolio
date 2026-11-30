@@ -41,6 +41,12 @@ A comparação foi encerrada por escolha do responsável. A versão anterior per
 Em pedido posterior, o responsável autorizou sincronizar `en` com o painel e a ordem Experiência, Competências e Formação.
 Nas duas variantes ativas, os cartões em destaque apontam para as fichas completas em `projetos.html`. Os links da antiga seção `#projects` em inglês continuam a encaminhar às fichas.
 
+### Perfil experimental
+
+As duas variantes ativas reúnem a visão geral e as páginas de Experiência, Formação acadêmica, Competências e Projetos em `perfil-experimental/`. O rodapé da home em pt-BR leva ao menu experimental. O rodapé em en leva à prévia no mesmo idioma.
+
+Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-fontes.md) para sincronizar as prévias nos dois idiomas. Mantenha `noindex` em todas as páginas da prévia. O menu de idioma abre a página equivalente. Cursos, idiomas e notas de provas fazem parte dos detalhes de Formação. Publicações ficam junto aos detalhes de Projetos. A navegação segue a [estrutura de perfil documentada pelo LinkedIn](https://www.linkedin.com/help/linkedin/answer/a564064?lang=pt-BR).
+
 ## Redação
 
 Aplique os princípios da ASD-STE100, edição 9, aos textos autorais do projeto.
@@ -181,6 +187,7 @@ As cargas horárias e a origem das datas estão em [Cursos](conteudo-e-fontes.md
 
 Os [PDFs da edição 2026-11-04](curriculos/CV-NicolasBt-2026-11-04/README.md) estão disponíveis no menu de download das páginas principais pt-BR e en. A página en identifica os PDFs em inglês com `hreflang="en-US"`. As edições [2026-11-03](curriculos/CV-NicolasBt-2026-11-03/README.md), [2026-11-02](curriculos/CV-NicolasBt-2026-11-02/README.md) e [2026-11-01](curriculos/CV-NicolasBt-2026-11-01/README.md), além dos currículos [V5](curriculos/cvs-legados/v5/README.md), [V4](curriculos/cvs-legados/v4/README.md) e [V3](curriculos/cvs-legados/v3/README.md), permanecem históricas. Cada edição é identificada e não é uma exportação automática de cada alteração do site.
 Ao gerar uma nova edição, confira o conteúdo, a extração textual, as margens e a paginação do DOCX e do PDF.
+Na edição 2026-11-04, o modelo com barra lateral usa o identificador `padrao-linkedin`. As cópias com o nome anterior em `static/assets/curriculos/` atendem aos links diretos já divulgados. Confira no manifesto se ambas apontam para o mesmo PDF.
 Atualize o manifesto da edição e mantenha somente os arquivos necessários.
 Os DOCX V3 estão na [pasta de currículos no Drive](https://drive.google.com/drive/folders/1v7H0YOlGlE_R9osngevcE5LquYOzcIDI). Os rascunhos DOCX do V4 ficam em `docs/curriculos/cvs-legados/v4/`, versionados com o PDF e o manifesto.
 

@@ -5,9 +5,11 @@ Quarta edição de novembro de 2026, publicada no site. Os quatro modelos deriva
 | Idioma e modelo | Editável | PDF publicado |
 | --- | --- | --- |
 | pt-BR · padrão | [DOCX](CV-NicolasBt-2026-11-04-padrao-pt-BR.docx) | [PDF](CV-NicolasBt-2026-11-04-padrao-pt-BR.pdf) |
-| pt-BR · barra lateral | [DOCX](CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.docx) | [PDF](CV-NicolasBt-2026-11-04-barra-lateral-pt-BR.pdf) |
+| pt-BR · padrão LinkedIn | [DOCX](CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.docx) | [PDF](CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf) |
 | en-US · padrão | [DOCX](CV-NicolasBt-2026-11-04-padrao-en-US.docx) | [PDF](CV-NicolasBt-2026-11-04-padrao-en-US.pdf) |
-| en-US · barra lateral | [DOCX](CV-NicolasBt-2026-11-04-barra-lateral-en-US.docx) | [PDF](CV-NicolasBt-2026-11-04-barra-lateral-en-US.pdf) |
+| en-US · padrão LinkedIn | [DOCX](CV-NicolasBt-2026-11-04-padrao-linkedin-en-US.docx) | [PDF](CV-NicolasBt-2026-11-04-padrao-linkedin-en-US.pdf) |
+
+Padrão LinkedIn é o novo nome do modelo com barra lateral desta edição. Os arquivos mantêm o conteúdo e a diagramação originais. Os endereços publicados anteriormente continuam disponíveis para downloads diretos.
 
 Somente o resumo profissional foi reescrito. Os demais fatos, links e a paginação em duas páginas da versão 03 foram preservados. No modelo padrão pt-BR, a seção de cursos foi mantida inteira na segunda página após o resumo mais curto.
 
