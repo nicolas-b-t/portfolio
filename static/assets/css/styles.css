@@ -3363,17 +3363,17 @@ p {
     margin-bottom: 0.35rem;
   }
 
-  :is(.profile-activities, .profile-skill-category) > summary {
+  :is(.profile-activities, .profile-disclosure, .profile-expand-list) > summary {
     cursor: pointer;
     min-block-size: 1.75rem;
   }
 
-  .profile-activities > summary {
+  :is(.profile-activities, .profile-expand-list) > summary {
     color: var(--accent);
     font-weight: 650;
   }
 
-  .profile-activities[open] > summary {
+  :is(.profile-activities, .profile-disclosure, .profile-expand-list)[open] > summary {
     margin-bottom: 0.5rem;
   }
 
@@ -3381,8 +3381,17 @@ p {
     margin-bottom: 0;
   }
 
-  .profile-skill-category > summary h2 {
+  .profile-expand-list,
+  .profile-disclosure {
+    margin-top: 0.75rem;
+  }
+
+  .profile-disclosure > summary :is(h3, h4) {
     display: inline;
+  }
+
+  .profile-panel .profile-subsection {
+    margin-top: 1.25rem;
   }
 
   .profile-affiliation {
@@ -3429,30 +3438,10 @@ p {
     color: var(--ink);
   }
 
-  .profile-detail {
-    max-width: 57rem;
-  }
-
-  .profile-detail-header {
-    margin-block: clamp(1rem, 5vw, 2.5rem) 1.25rem;
-  }
-
-  .profile-detail-nav,
   .profile-footer nav {
     display: flex;
     flex-wrap: wrap;
     gap: 0.25rem 1rem;
-  }
-
-  .profile-detail-nav a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.5rem;
-  }
-
-  .profile-detail-nav a[aria-current='page'] {
-    color: var(--accent);
-    font-weight: 700;
   }
 
   .profile-panel .skill-subheading {
@@ -3503,7 +3492,8 @@ p {
   .profile-header,
   .profile-cover,
   .section-shortcuts,
-  .profile-activities > summary {
+  .profile-activities > summary,
+  .profile-expand-list > summary {
     display: none !important;
   }
 
@@ -3520,17 +3510,17 @@ p {
     margin-block: 0.75rem;
   }
 
-  .profile-preview .skill-group:not([open]) {
+  .profile-preview :is(.skill-group:not([open]), .sfia-profile, .nice-profile) {
     display: block;
   }
 
-  .profile-preview :is(.skill-group, .profile-skill-category, .profile-activities)::details-content {
+  .profile-preview :is(.skill-group, .profile-disclosure, .profile-expand-list, .profile-activities)::details-content {
     content-visibility: visible;
     block-size: auto;
     overflow: visible;
   }
 
-  .profile-skill-category > summary {
+  .profile-disclosure > summary {
     list-style: none;
   }
 }

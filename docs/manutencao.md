@@ -43,11 +43,11 @@ Nas duas variantes ativas, os cartões em destaque apontam para as fichas comple
 
 ### Perfil experimental
 
-As duas variantes ativas reúnem a visão geral e as páginas de Experiência, Formação acadêmica, Competências e Projetos em `perfil-experimental/`. O rodapé da home em pt-BR leva ao menu experimental. O rodapé em en leva à prévia no mesmo idioma.
+Cada variante ativa reúne todas as seções em `perfil-experimental/index.html`. O rodapé da home em pt-BR leva ao menu experimental. O rodapé em en leva à prévia no mesmo idioma. Os endereços das antigas páginas de detalhes encaminham para a seção correspondente na mesma variante.
 
-Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-fontes.md) para sincronizar as prévias nos dois idiomas. Mantenha `noindex` em todas as páginas da prévia. O menu de idioma abre a página equivalente. Cursos, idiomas e notas de provas fazem parte dos detalhes de Formação. Publicações ficam junto aos detalhes de Projetos. A navegação segue a [estrutura de perfil documentada pelo LinkedIn](https://www.linkedin.com/help/linkedin/answer/a564064?lang=pt-BR).
+Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-fontes.md) para sincronizar as prévias nos dois idiomas. Mantenha `noindex` nas prévias e nos redirecionamentos. O seletor de idioma abre o perfil equivalente. A organização das seções segue a [estrutura de perfil documentada pelo LinkedIn](https://www.linkedin.com/help/linkedin/answer/a564064?lang=pt-BR).
 
-A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Na visão geral, exiba os resumos das competências. Na página de detalhes, apresente as três categorias recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades.
+A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
 ## Redação
 

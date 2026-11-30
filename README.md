@@ -16,7 +16,7 @@ python3 -m http.server 8001 --bind 127.0.0.1 --directory static
 Abra `http://127.0.0.1:8001/`.
 As páginas ativas ficam em `/pt-BR/` e `/en/`.
 Cada variante ativa tem currículo e portfólio (`index.html`), projetos e pesquisas (`projetos.html`), galeria, agradecimentos e uma página de recomendações (`recomendacoes.html`).
-O rodapé dá acesso ao perfil experimental nas duas variantes ativas. A visão geral e as páginas de detalhes ficam em `perfil-experimental/`.
+O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perfil reúne suas seções em `perfil-experimental/index.html`.
 As pastas `/pt-PT/`, `/es-419/` e `/es-ES/` redirecionam para `/wip.html` até a conclusão da base e da tradução.
 Use outra porta se necessário. Encerre o servidor com Ctrl+C.
 
