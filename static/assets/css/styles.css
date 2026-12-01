@@ -3218,7 +3218,7 @@ p {
     margin: 0;
   }
 
-  .profile-card-grid > details[open] {
+  .profile-card-grid > :is(details[open], .profile-project-principles) {
     grid-column: 1 / -1;
   }
 
