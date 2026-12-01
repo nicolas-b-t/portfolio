@@ -3492,18 +3492,24 @@ p {
     font-family: var(--font-mono);
   }
 
+  html:has(body > .section-shortcuts-wrap) {
+    scroll-padding-block-start: 4.5rem;
+  }
+
   .profile-preview .section-shortcuts-wrap {
     flex-wrap: wrap;
-    gap: 0.125rem;
+    gap: 0.2rem;
     overflow: visible;
-    padding-inline: 0.2rem;
+    background: var(--pt-hero-panel);
+    padding: 0.25rem 0.3rem;
   }
 
   .section-shortcuts-wrap a {
-    min-block-size: 1.5rem;
+    min-block-size: 1.75rem;
     max-inline-size: 100%;
-    padding-inline: 0.1rem;
-    font-size: 0.75rem;
+    padding-inline: 0.3rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
     white-space: normal;
     overflow-wrap: anywhere;
     border: 1px solid var(--ink);
@@ -3541,12 +3547,19 @@ p {
 
 @media screen and (max-width: 35rem) {
   html:has(body > .section-shortcuts-wrap) {
-    scroll-padding-block-start: 5.75rem;
+    scroll-padding-block-start: 6.5rem;
   }
 }
 
-@media screen and (max-width: 22rem) {
+@media screen and (max-width: 25rem) {
+  .profile-preview .section-shortcuts-wrap {
+    gap: 0.125rem;
+    padding-inline: 0.2rem;
+  }
+
   .profile-preview .section-shortcuts-wrap a {
     font-family: var(--font-sans);
+    font-size: 0.78125rem;
+    padding-inline: 0.05rem;
   }
 }
