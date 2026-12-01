@@ -3209,6 +3209,11 @@ p {
     list-style: none;
   }
 
+  #experiencia .profile-experience,
+  #cursos .profile-card-grid {
+    align-items: stretch;
+  }
+
   :is(.profile-experience, .profile-card-grid, .profile-panel) > .card {
     padding: 0.85rem 1rem;
   }
