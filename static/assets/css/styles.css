@@ -3413,6 +3413,16 @@ p {
   }
 }
 
+@media screen and (max-width: 22rem) {
+  .profile-overview .panel-door {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-overview .panel-door-note {
+    display: none;
+  }
+}
+
 @media screen and (min-width: 54rem) {
   .profile-intro {
     grid-template-columns: minmax(0, 1fr) clamp(11rem, 25vw, 17rem);
