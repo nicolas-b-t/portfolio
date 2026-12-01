@@ -1,6 +1,6 @@
 # CV NicolasBt · 2026-11 · versão 04
 
-Quarta edição de novembro de 2026, publicada no site. Os quatro modelos derivam da [versão 03](../CV-NicolasBt-2026-11-03/README.md) e apresentam o perfil profissional mais geral aprovado pelo responsável.
+Quarta edição de novembro de 2026, arquivada após a publicação da [edição de dezembro](../CV-NicolasBt-2026-12-01/README.md). Os quatro modelos derivam da [versão 03](../CV-NicolasBt-2026-11-03/README.md). Os PDFs seguem disponíveis nos endereços originais.
 
 | Idioma e modelo | Editável | PDF publicado |
 | --- | --- | --- |

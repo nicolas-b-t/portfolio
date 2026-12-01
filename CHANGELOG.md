@@ -7,6 +7,7 @@ As datas usam o formato AAAA-MM-DD.
 
 | Data | Mudança | Evidência |
 | --- | --- | --- |
+| 2026-12-01 | Atualiza os quatro currículos das páginas principais e arquiva a edição anterior, com os endereços diretos preservados. | [Edição 2026-12-01](docs/curriculos/CV-NicolasBt-2026-12-01/README.md). |
 | 2026-12-01 | Promove a estrutura do perfil experimental às páginas principais em pt-BR e en-US, com barra fixa, seções em cartões e atalhos para as fichas de projetos. | [Página principal pt-BR](static/pt-BR/index.html) · [Página principal en-US](static/en/index.html). |
 | 2026-11-30 | Restaura o painel de abertura da página principal no perfil experimental e adapta os atalhos à nomenclatura do perfil. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Acrescenta à abertura do perfil experimental uma visão de conjunto com atuação atual, atalhos para as seções e projetos em destaque. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
