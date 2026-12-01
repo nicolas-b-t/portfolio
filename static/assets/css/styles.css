@@ -3417,6 +3417,22 @@ p {
     font-family: var(--font-mono);
   }
 
+  .profile-preview .section-shortcuts-wrap {
+    flex-wrap: wrap;
+    gap: 0.125rem;
+    overflow: visible;
+    padding-inline: 0.2rem;
+  }
+
+  .section-shortcuts-wrap a {
+    min-block-size: 1.5rem;
+    max-inline-size: 100%;
+    padding-inline: 0.1rem;
+    font-size: 0.75rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
   .profile-preview .section-shortcuts a:is(:hover, :focus-visible),
   .profile-expand-list > summary:is(:hover, :focus-visible) {
     background: var(--pt-label-panel);
@@ -3431,5 +3447,11 @@ p {
     .lab-records {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+  }
+}
+
+@media screen and (max-width: 35rem) {
+  html:has(body > .section-shortcuts-wrap) {
+    scroll-padding-block-start: 5.75rem;
   }
 }
