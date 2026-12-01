@@ -385,6 +385,10 @@ p {
   margin-top: 0;
 }
 
+.profile-contact-address {
+  overflow-wrap: anywhere;
+}
+
 .project-summary {
   margin: 0.75rem 0;
 }
