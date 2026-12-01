@@ -3455,3 +3455,9 @@ p {
     scroll-padding-block-start: 5.75rem;
   }
 }
+
+@media screen and (max-width: 22rem) {
+  .profile-preview .section-shortcuts-wrap a {
+    font-family: var(--font-sans);
+  }
+}
