@@ -3180,6 +3180,13 @@ p {
     margin-top: 0.6rem;
   }
 
+  .profile-opening-actions .btn.ghost {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    background: var(--panel);
+  }
+
   .profile-opening-actions .cv-download-options {
     max-width: 100%;
   }
@@ -3204,6 +3211,21 @@ p {
     margin: 0;
     padding-inline-start: 0.5rem;
     border-inline-start: var(--line) solid var(--ink);
+  }
+
+  .profile-overview-panel .panel-more {
+    max-inline-size: none;
+    margin-block-start: 0.65rem;
+    text-align: end;
+  }
+
+  .profile-overview-panel .panel-more .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    inline-size: 100%;
+    text-align: center;
   }
 
   .profile-frame {
@@ -3484,6 +3506,7 @@ p {
     text-decoration: none;
   }
 
+  .profile-opening-actions .btn.ghost:is(:hover, :focus-visible),
   .profile-preview .section-shortcuts a:is(:hover, :focus-visible),
   .profile-expand-list > summary:is(:hover, :focus-visible) {
     background: var(--pt-label-panel);
@@ -3504,6 +3527,10 @@ p {
 @media screen and (min-width: 44rem) {
   .profile-opening {
     grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  }
+
+  .profile-overview-panel .panel-more .btn {
+    inline-size: auto;
   }
 }
 
