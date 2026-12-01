@@ -1343,25 +1343,25 @@ p {
   font-size: 1rem;
 }
 
-:is(.panel-projects, .profile-featured) .card {
+.panel-projects .card {
   padding: 0.75rem;
   border-width: 2px;
   box-shadow: none;
 }
 
-:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) :is(.panel-projects, .profile-featured) .card h3 {
+:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .panel-projects .card h3 {
   font-size: 0.95rem;
   line-height: 1.2;
   margin-bottom: 0.25rem;
 }
 
-:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) :is(.panel-projects, .profile-featured) .card .meta {
+:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .panel-projects .card .meta {
   font-size: 0.7rem;
   padding: 0.1rem 0.35rem;
   margin-bottom: 0.35rem;
 }
 
-:is(.panel-projects, .profile-featured) .card p {
+.panel-projects .card p {
   margin-bottom: 0;
   font-size: 0.85rem;
 }
@@ -3257,12 +3257,6 @@ p {
 
   .profile-muted {
     color: var(--pt-secondary-ink);
-  }
-
-  .profile-featured {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
-    gap: 0.75rem;
   }
 
   .profile-links a,
