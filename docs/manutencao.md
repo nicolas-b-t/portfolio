@@ -51,6 +51,8 @@ A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a
 
 O perfil experimental usa as cores, a tipografia, o cabeçalho, os botões e os cartões do visual padrão da página principal. As regras de espaçamento e da foto de abertura ficam no bloco do perfil experimental em `styles.css`.
 
+Use a abertura para dar uma visão de conjunto antes da rolagem. Inclua identidade, atuação atual, caminhos para experiência, competências e formação, atalhos técnicos e projetos em destaque. Em telas estreitas, coloque a foto após esse resumo. Mantenha os detalhes nas seções da própria página.
+
 ## Redação
 
 Aplique os princípios da ASD-STE100, edição 9, aos textos autorais do projeto.

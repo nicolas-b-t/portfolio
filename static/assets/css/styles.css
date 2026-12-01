@@ -3172,39 +3172,52 @@ p {
     border: var(--line) solid var(--ink);
   }
 
-  .profile-intro-copy {
+  .profile-intro-copy,
+  .profile-overview {
     padding: clamp(0.9rem, 2.2vw, 1.25rem);
     min-width: 0;
   }
 
   .profile-lead {
-    margin-bottom: 0.45rem;
+    margin-bottom: 0.35rem;
+  }
+
+  .profile-current {
+    margin-block: 0.35rem 0.55rem;
+    line-height: 1.4;
+  }
+
+  .profile-overview {
+    border-top: 2px solid var(--ink);
+    padding-block: 0.75rem;
+  }
+
+  .profile-overview-links {
+    margin-top: 0.55rem;
+    border-top: 1px solid var(--ink);
+  }
+
+  .profile-overview .panel-door {
+    line-height: 1.3;
+  }
+
+  .profile-overview .panel-door-note {
+    line-height: 1.35;
   }
 
   .profile-cover {
     width: 100%;
-    height: clamp(10rem, 44vw, 16rem);
+    height: clamp(7rem, 30vw, 12rem);
     object-fit: cover;
     object-position: 68% 44%;
     border-block-start: var(--line) solid var(--ink);
   }
 
-  .profile-intro-meta,
   .profile-rows,
   .profile-links {
     margin: 0;
     padding-left: 0;
     list-style: none;
-  }
-
-  .profile-intro-meta {
-    margin-bottom: 1.2rem;
-  }
-
-  .profile-intro-meta a {
-    display: inline-block;
-    min-height: 1.6rem;
-    text-decoration-thickness: 1px;
   }
 
   .profile-actions {
@@ -3348,16 +3361,85 @@ p {
   }
 }
 
+@media screen and (max-width: 40rem) {
+  .profile-header {
+    padding-block: 0.65rem;
+  }
+
+  .profile-header .header-inner {
+    gap: 0.35rem 0.6rem;
+  }
+
+  .profile-header .brand {
+    font-size: 0.9rem;
+  }
+
+  .profile-actions {
+    gap: 0.45rem 0.65rem;
+  }
+
+  .profile-actions .btn {
+    padding-inline: 0.45rem;
+    font-size: 0.75rem;
+  }
+
+  .profile-overview .panel-doors {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-overview .panel-door {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    font-size: 0.8rem;
+    line-height: 1.3;
+  }
+
+  .profile-overview .panel-door::before {
+    display: none;
+  }
+
+  .profile-overview .panel-door-note {
+    font-size: 0.75rem;
+  }
+
+  .profile-overview .panel-chips {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profile-overview .panel-chips a {
+    width: 100%;
+    height: 100%;
+  }
+}
+
 @media screen and (min-width: 54rem) {
   .profile-intro {
+    grid-template-columns: minmax(0, 1fr) clamp(11rem, 25vw, 17rem);
+  }
+
+  .profile-intro-copy {
+    padding-block: 0.75rem;
+  }
+
+  .profile-overview {
+    grid-column: 1 / -1;
+  }
+
+  .profile-overview-links {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .profile-photo {
     position: relative;
-    grid-template-columns: 3fr 2fr;
+    grid-area: 1 / 2;
   }
 
   .profile-cover {
     position: absolute;
-    inset: 0 0 0 auto;
-    width: 40%;
+    inset: 0;
     height: 100%;
     object-position: right center;
     border-block-start: 0;
