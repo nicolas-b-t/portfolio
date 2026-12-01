@@ -11,7 +11,7 @@ Use `static/pt-BR/index.html` como base factual.
 Estado atual: somente `pt-BR` e `en` são publicados. As pastas `pt-PT`, `es-419` e `es-ES` redirecionam para `static/wip.html` até a conclusão da base e da tradução.
 Quando a base pt-BR estiver concluída, atualize as traduções e reative os links de idioma.
 Cada variante ativa mantém `index.html`, `galeria.html`, `rede.html`, `recomendacoes.html` e `projetos.html`.
-A home oficial de `pt-BR` em `index.html` usa o painel de atalhos (decisão 0012).
+As homes de `pt-BR` e `en` adotam a estrutura do perfil experimental, com barra de acesso rápido e detalhes que se abrem na própria página.
 Use inglês norte-americano em `en/`, com `lang` e `hreflang` definidos como `en-US`.
 Em `es-419`, preserve a redação para o público sul-americano quando a variante for reativada.
 
@@ -33,13 +33,12 @@ Os aliases auxiliam consultas específicas; não garantem reconhecimento por tod
 As páginas oficiais `pt-BR/index.html` e `en/index.html` abrem com o painel `section.hero.panel`.
 Mantenha no painel as três portas e os seis atalhos de competência. Tanto em `pt-BR` quanto em `en`, o painel destaca dois cartões de projeto (Optigrow e SGCS).
 Cada cartão de `pt-BR` repete uma frase do cartão correspondente em `projetos.html`; ao alterar a ficha, sincronize o painel.
-Os seis atalhos apontam para os `h4.skill-subheading` com `id`: `gestao-projetos`, `trafego-pago`, `sistemas-operacionais`, `programacao-dados`, `redes` e `suporte-ti`. Não aponte para o interior de um `details` fechado.
+Os seis atalhos apontam para os `h4.skill-subheading` de cada idioma. Em pt-BR, use `gestao-projetos`, `trafego-pago`, `sistemas-operacionais`, `programacao-dados`, `redes` e `suporte-ti`. Verifique que a navegação por fragmento abre a categoria recolhida e revela o destino.
 Não inclua contagens no painel, porque não há build para mantê-las sincronizadas.
 Na impressão, os atalhos e os cartões ficam ocultos; a identidade e as seções completas continuam impressas.
 
-A comparação foi encerrada por escolha do responsável. A versão anterior permanece no histórico Git.
-Em pedido posterior, o responsável autorizou sincronizar `en` com o painel e a ordem Experiência, Competências e Formação.
-Nas duas variantes ativas, os cartões em destaque apontam para as fichas completas em `projetos.html`. Os links da antiga seção `#projects` em inglês continuam a encaminhar às fichas.
+Nas duas variantes ativas, os cartões em destaque e as categorias da seção Projetos apontam para as fichas correspondentes em `projetos.html`. Preserve as âncoras públicas anteriores, como `#habilidades` e `#projects`.
+Mantenha a barra fixa, com rótulos curtos e quebra em múltiplas linhas em telas estreitas. Os cartões de experiência e curso compartilham a altura por linha e exibem inicialmente dois itens, com expansão no mesmo endereço.
 
 ### Perfil experimental
 
@@ -47,7 +46,7 @@ Cada variante ativa reúne todas as seções em `perfil-experimental/index.html`
 
 Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-fontes.md) para sincronizar as prévias nos dois idiomas. Mantenha `noindex` nas prévias e nos redirecionamentos. O seletor de idioma abre o perfil equivalente. A organização das seções segue a [estrutura de perfil documentada pelo LinkedIn](https://www.linkedin.com/help/linkedin/answer/a564064?lang=pt-BR).
 
-A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
+As prévias registram as versões experimentais. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
 O perfil experimental usa o painel de abertura da página principal, com os mesmos estilos de cabeçalho, botões, cartões e destaques. Use os nomes das seções do perfil para rotular os atalhos correspondentes.
 

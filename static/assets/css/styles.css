@@ -581,13 +581,6 @@ p {
 
 /* ---------- Competency framework profiles ---------- */
 
-#sfia-title,
-#nice-title {
-  margin-top: 2rem;
-  padding-top: 1.5rem;
-  border-top: var(--line) solid var(--ink);
-}
-
 .sfia-profile,
 .nice-profile {
   margin-top: 0.5rem;
@@ -1027,8 +1020,6 @@ p {
     margin-top: 0.5rem;
   }
 
-  #sfia-title,
-  #nice-title,
   .sfia-profile,
   .nice-profile {
     display: none;
@@ -3274,8 +3265,8 @@ p {
     list-style: none;
   }
 
-  #experiencia .profile-experience,
-  #cursos .profile-card-grid,
+  :is(#experiencia, .profile-home #experience) .profile-experience,
+  :is(#cursos, .profile-home #courses) .profile-card-grid,
   .profile-language-grid {
     align-items: stretch;
   }
