@@ -3188,21 +3188,38 @@ p {
     margin-bottom: 0;
   }
 
-  .profile-rows:not(.profile-experience) > li + li {
+  .profile-rows:not(.profile-experience, .profile-card-grid) > li + li {
     border-top: 1px solid var(--ink);
     margin-top: 1rem;
     padding-top: 1rem;
   }
 
-  .profile-experience {
+  .profile-experience,
+  .profile-card-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
     align-items: start;
     gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
   }
 
-  .profile-experience > li {
+  :is(.profile-experience, .profile-card-grid, .profile-panel) > .card {
     padding: 0.85rem 1rem;
+  }
+
+  .profile-card-grid > .card {
+    min-width: 0;
+    margin: 0;
+  }
+
+  .profile-card-grid > details[open] {
+    grid-column: 1 / -1;
+  }
+
+  :is(.profile-card-grid, .profile-panel) > .card > :last-child {
+    margin-bottom: 0;
   }
 
   .profile-experience .profile-muted {
