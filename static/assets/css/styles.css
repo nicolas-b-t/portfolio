@@ -3166,7 +3166,26 @@ p {
   .profile-opening {
     display: grid;
     align-items: start;
-    gap: 1rem;
+    gap: 0.75rem 1rem;
+  }
+
+  body.preview-page main > .profile-overview-panel {
+    margin-block: 0.4rem 0.75rem;
+    padding-block: clamp(0.7rem, 2vw, 1rem);
+  }
+
+  .preview-home .profile-overview-panel .preview-context {
+    margin-top: 0.75rem;
+  }
+
+  body.profile-preview .profile-overview-panel .profile-opening-actions {
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-top: 0.6rem;
+  }
+
+  .profile-opening-actions .cv-download-options {
+    max-width: 100%;
   }
 
   .profile-ai-notice {
@@ -3464,6 +3483,9 @@ p {
     font-size: 0.75rem;
     white-space: normal;
     overflow-wrap: anywhere;
+    border: 1px solid var(--ink);
+    background: var(--panel);
+    text-decoration: none;
   }
 
   .profile-preview .section-shortcuts a:is(:hover, :focus-visible),
