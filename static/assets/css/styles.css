@@ -3163,6 +3163,34 @@ p {
     color-scheme: light dark;
   }
 
+  .profile-opening {
+    display: grid;
+    align-items: start;
+    gap: 1rem;
+  }
+
+  .profile-ai-notice {
+    min-width: 0;
+    padding: 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  .profile-ai-notice h2 {
+    margin: 0 0 0.45rem;
+    font-size: 1rem;
+  }
+
+  .profile-ai-notice p {
+    margin: 0 0 0.5rem;
+  }
+
+  .profile-ai-notice blockquote {
+    margin: 0;
+    padding-inline-start: 0.5rem;
+    border-inline-start: var(--line) solid var(--ink);
+  }
+
   .profile-frame {
     width: min(100% - 2rem, 62rem);
     margin-inline: auto;
@@ -3452,6 +3480,12 @@ p {
     .lab-records {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+  }
+}
+
+@media screen and (min-width: 44rem) {
+  .profile-opening {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
   }
 }
 
