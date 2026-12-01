@@ -3275,8 +3275,13 @@ p {
   }
 
   #experiencia .profile-experience,
-  #cursos .profile-card-grid {
+  #cursos .profile-card-grid,
+  .profile-language-grid {
     align-items: stretch;
+  }
+
+  .profile-language-grid {
+    grid-auto-rows: 1fr;
   }
 
   :is(.profile-experience, .profile-card-grid, .profile-panel) > .card {
