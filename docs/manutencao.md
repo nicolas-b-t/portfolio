@@ -49,9 +49,9 @@ Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-font
 
 A barra de acesso rápido fica acima do conteúdo. Em telas estreitas, deslize a barra para acessar os demais atalhos. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
-O perfil experimental usa as cores, a tipografia, o cabeçalho, os botões e os cartões do visual padrão da página principal. As regras de espaçamento e da foto de abertura ficam no bloco do perfil experimental em `styles.css`.
+O perfil experimental usa o painel de abertura da página principal, com os mesmos estilos de cabeçalho, botões, cartões e destaques. Use os nomes das seções do perfil para rotular os atalhos correspondentes.
 
-Use a abertura para dar uma visão de conjunto antes da rolagem. Inclua identidade, atuação atual, caminhos para experiência, competências e formação, atalhos técnicos e projetos em destaque. Em telas estreitas, coloque a foto após esse resumo. Mantenha os detalhes nas seções da própria página.
+Use a abertura para dar uma visão de conjunto antes da rolagem. Inclua identidade, atuação atual, caminhos para experiência, competências e formação, atalhos técnicos e projetos em destaque. Aponte os links para as seções da própria página quando os detalhes estiverem no perfil experimental.
 
 ## Redação
 

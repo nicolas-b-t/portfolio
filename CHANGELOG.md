@@ -7,6 +7,7 @@ As datas usam o formato AAAA-MM-DD.
 
 | Data | Mudança | Evidência |
 | --- | --- | --- |
+| 2026-11-30 | Restaura o painel de abertura da página principal no perfil experimental e adapta os atalhos à nomenclatura do perfil. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Acrescenta à abertura do perfil experimental uma visão de conjunto com atuação atual, atalhos para as seções e projetos em destaque. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Aplica ao perfil experimental o visual padrão da página principal, com as seções e os controles organizados em uma página por idioma. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |
 | 2026-11-30 | Reúne as seções do perfil experimental em uma página por idioma. Experiências, cursos e demais detalhes expandem na própria página. | [Perfil experimental](static/pt-BR/perfil-experimental/index.html). |

@@ -6,10 +6,10 @@
   <meta name="robots" content="noindex">
   <title>Perfil experimental — Nicolas Beraldes Tarifa</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261130-visao-geral-2">
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=20261130-painel-principal">
   <link rel="alternate" hreflang="en-US" href="../../en/perfil-experimental/index.html">
 </head>
-<body class="profile-preview">
+<body class="profile-preview preview-page preview-home">
   <a class="skip-link" href="#main">Ir para o conteúdo</a>
   <header class="site-header profile-header">
     <div class="wrap header-inner">
@@ -35,65 +35,82 @@
     <a href="#contato">Informações de contato</a>
   </nav>
 
-  <main id="main" class="profile-frame" tabindex="-1">
-    <section class="profile-intro" aria-labelledby="profile-name">
-      <div class="profile-intro-copy">
+  <main id="main" tabindex="-1">
+    <section id="visao-geral" class="hero panel wrap" aria-labelledby="profile-name" tabindex="-1">
+      <div class="panel-main">
+        <p class="kicker">Portfólio profissional</p>
         <h1 id="profile-name">Nicolas Beraldes Tarifa</h1>
-        <p class="profile-lead">Trabalho com tecnologia e curso Gestão da Tecnologia da Informação.</p>
-        <p class="panel-now profile-current"><strong>Atualmente:</strong> gestor de tráfego pago na <a href="#aquecedores-mairipora">Aquecedores e Piscinas Mairiporã</a>, desde <time datetime="2026-01">janeiro de 2026</time>.</p>
-        <div class="profile-actions noprint">
-          <a class="btn profile-download" href="../../assets/curriculos/CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf" download="CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf" hreflang="pt-BR" aria-label="Baixar currículo em padrão LinkedIn (PDF)">Baixar currículo</a>
-          <a class="btn ghost" href="#contato">Contato</a>
-        </div>
-      </div>
-      <nav class="profile-overview noprint" aria-label="Visão geral do perfil">
-        <ul class="panel-doors" role="list">
-          <li>
-            <a class="panel-door" data-icon="briefcase" href="#experiencia">
-              <span class="panel-door-title">Experiência</span>
-              <span class="panel-door-note">Suporte de TI, redes e tráfego pago</span>
-            </a>
-          </li>
-          <li>
-            <a class="panel-door" data-icon="sliders-horizontal" href="#competencias">
-              <span class="panel-door-title">Competências</span>
-              <span class="panel-door-note">Técnicas, sociais e práticas</span>
-            </a>
-          </li>
-          <li>
-            <a class="panel-door" data-icon="graduation-cap" href="#formacao">
-              <span class="panel-door-title">Formação acadêmica</span>
-              <span class="panel-door-note">Gestão de TI · conclusão prevista em 2027</span>
-            </a>
-          </li>
-        </ul>
-        <div class="profile-overview-links">
-          <div>
-            <p class="panel-label" id="profile-overview-skills">Competências técnicas</p>
-            <ul class="panel-chips" role="list" aria-labelledby="profile-overview-skills">
-              <li><a data-icon="sliders-horizontal" href="#gestao-projetos">Gestão de projetos</a></li>
-              <li><a data-icon="megaphone" href="#trafego-pago">Tráfego pago</a></li>
-              <li><a data-icon="monitor" href="#sistemas-operacionais">Sistemas operacionais</a></li>
-              <li><a data-icon="code-2" href="#programacao-dados">Programação e dados</a></li>
-              <li><a data-icon="network" href="#redes">Redes</a></li>
-              <li><a data-icon="headset" href="#suporte-ti">Suporte de TI</a></li>
+        <p class="lead">Trabalho com tecnologia e curso Gestão da Tecnologia da Informação.</p>
+        <nav class="hero-actions preview-primary" aria-label="Ações principais">
+          <a class="btn" href="#experiencia">Experiência</a>
+          <a class="btn ghost" href="#projetos">Projetos</a>
+          <a class="btn ghost" href="#contato">Informações de contato</a>
+        </nav>
+        <p class="preview-context">Já atuei em suporte, redes e comércio eletrônico. Hoje também desenvolvo projetos de software e reúno neste site alguns trabalhos dessa trajetória.</p>
+        <p class="panel-now"><strong>Atualmente:</strong> gestor de tráfego pago na Aquecedores e Piscinas Mairiporã, desde <time datetime="2026-01">janeiro de 2026</time>.</p>
+        <div class="hero-actions">
+          <a class="btn ghost" href="../rede.html">Minha rede</a>
+          <details class="cv-download">
+            <summary class="btn ghost">Baixar currículo</summary>
+            <ul class="cv-download-options">
+              <li><a href="../../assets/curriculos/CV-NicolasBt-2026-11-04-padrao-pt-BR.pdf" download="CV-NicolasBt-2026-11-04-padrao-pt-BR.pdf">CV geral (PDF)</a></li>
+              <li><a class="profile-download" href="../../assets/curriculos/CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf" download="CV-NicolasBt-2026-11-04-padrao-linkedin-pt-BR.pdf">CV em padrão LinkedIn (PDF)</a></li>
             </ul>
-          </div>
-          <div class="profile-overview-projects">
-            <p class="panel-label" id="profile-overview-projects">Projetos em destaque</p>
-            <ul class="panel-chips" role="list" aria-labelledby="profile-overview-projects">
-              <li><a data-icon="globe" href="#optigrow">Optigrow · marketing para óticas</a></li>
-              <li><a data-icon="building-2" href="#proximos-projetos">SGCS · chamados condominiais</a></li>
-            </ul>
-          </div>
+          </details>
         </div>
-      </nav>
-      <div class="profile-photo">
-        <img class="profile-cover" src="../../media/realfort/rack-optico-640.webp" srcset="../../media/realfort/rack-optico-640.webp 640w, ../../media/realfort/rack-optico-1280.webp 1280w" sizes="(min-width: 68rem) 17rem, (min-width: 54rem) 25vw, 100vw" width="1280" height="720" alt="Nicolas diante de um rack de telecomunicações com cabos e conexões de fibra óptica." fetchpriority="high">
+
+        <nav class="panel-nav" aria-label="Atalhos do painel">
+          <ul class="panel-doors" role="list">
+            <li>
+              <a class="panel-door" data-icon="briefcase" href="#experiencia">
+                <span class="panel-door-title">Experiência</span>
+                <span class="panel-door-note">Suporte de TI, redes e tráfego pago</span>
+              </a>
+            </li>
+            <li>
+              <a class="panel-door" data-icon="sliders-horizontal" href="#competencias">
+                <span class="panel-door-title">Competências</span>
+                <span class="panel-door-note">Técnicas, sociais e práticas</span>
+              </a>
+            </li>
+            <li>
+              <a class="panel-door" data-icon="graduation-cap" href="#formacao">
+                <span class="panel-door-title">Formação acadêmica</span>
+                <span class="panel-door-note">Gestão de TI · conclusão prevista em 2027</span>
+              </a>
+            </li>
+          </ul>
+          <p class="panel-label" id="painel-competencias">Competências técnicas</p>
+          <ul class="panel-chips" role="list" aria-labelledby="painel-competencias">
+            <li><a data-icon="sliders-horizontal" href="#gestao-projetos">Gestão de projetos</a></li>
+            <li><a data-icon="megaphone" href="#trafego-pago">Tráfego pago</a></li>
+            <li><a data-icon="monitor" href="#sistemas-operacionais">Sistemas operacionais</a></li>
+            <li><a data-icon="code-2" href="#programacao-dados">Programação e dados</a></li>
+            <li><a data-icon="network" href="#redes">Redes</a></li>
+            <li><a data-icon="headset" href="#suporte-ti">Suporte de TI</a></li>
+          </ul>
+        </nav>
+
+        <div class="panel-projects">
+          <h2 data-icon="folder-code">Projetos em destaque</h2>
+          <div class="grid">
+            <article class="card">
+              <p class="meta">Ferramenta de marketing para óticas · Portugal</p>
+              <h3 data-icon="globe"><a href="#optigrow">Optigrow</a></h3>
+              <p>Ferramenta de marketing e tecnologia para óticas da região do Porto. <a href="#optigrow">Ver detalhes do Optigrow</a></p>
+            </article>
+            <article class="card">
+              <p class="meta">Pesquisa acadêmica · <span lang="en">SaaS</span> em desenvolvimento</p>
+              <h3 data-icon="building-2"><a href="#proximos-projetos">SGCS — Sistema de Gestão de Chamados para Síndicos</a></h3>
+              <p>A equipe da Fatec Franco da Rocha desenvolveu um protótipo funcional para a gestão de chamados condominiais. <a href="#proximos-projetos">Ver detalhes do SGCS</a></p>
+            </article>
+          </div>
+          <p class="panel-more"><a href="#projetos">Ver todos os projetos</a></p>
+        </div>
       </div>
     </section>
 
-    <div class="profile-sections">
+    <div class="profile-sections profile-frame">
       <section class="profile-panel" id="sobre" tabindex="-1">
         <h2>Sobre</h2>
         <p>Já atuei em suporte, redes e comércio eletrônico. Hoje também desenvolvo projetos de software e reúno neste site alguns trabalhos dessa trajetória.</p>
