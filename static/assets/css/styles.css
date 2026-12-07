@@ -74,11 +74,13 @@ main h4 > a,
   min-height: 24px;
 }
 
-a:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  a:hover {
+    color: var(--accent);
+  }
 }
 
-:focus {
+:focus-visible {
   outline: var(--line) solid var(--accent);
   outline-offset: 2px;
 }
@@ -450,9 +452,11 @@ p {
   text-decoration: none;
 }
 
-.site-footer .version-switch:hover {
-  background: var(--ink);
-  color: var(--panel);
+@media (hover: hover) {
+  .site-footer .version-switch:hover {
+    background: var(--ink);
+    color: var(--panel);
+  }
 }
 
 .meta {
@@ -571,8 +575,10 @@ p {
   cursor: pointer;
 }
 
-.skill-more:hover {
-  text-decoration: underline;
+@media (hover: hover) {
+  .skill-more:hover {
+    text-decoration: underline;
+  }
 }
 
 .skill-group[open] > .skill-more {
@@ -603,9 +609,11 @@ p {
   margin: 0;
 }
 
-.sfia-summary:hover,
-.nice-summary:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  .sfia-summary:hover,
+  .nice-summary:hover {
+    color: var(--accent);
+  }
 }
 
 .sfia-profile[open] .sfia-summary,
@@ -694,10 +702,12 @@ p {
   box-shadow: var(--shadow-sm);
 }
 
-.btn:hover {
-  color: var(--button-text);
-  transform: translate(2px, 2px);
-  box-shadow: 2px 2px 0 var(--ink);
+@media (hover: hover) {
+  .btn:hover {
+    color: var(--button-text);
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--ink);
+  }
 }
 
 .btn.ghost {
@@ -705,8 +715,10 @@ p {
   color: var(--ink);
 }
 
-.btn.ghost:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  .btn.ghost:hover {
+    color: var(--accent);
+  }
 }
 
 .cv-download {
@@ -746,10 +758,16 @@ p {
   padding: 0.35rem 0.5rem;
 }
 
-.cv-download-options a:hover,
 .cv-download-options a:focus-visible {
   background: var(--accent);
   color: var(--button-text);
+}
+
+@media (hover: hover) {
+  .cv-download-options a:hover {
+    background: var(--accent);
+    color: var(--button-text);
+  }
 }
 
 .btn:disabled,
@@ -762,12 +780,14 @@ p {
   transform: none;
 }
 
-.btn:disabled:hover,
-.btn[disabled]:hover {
-  background: var(--panel);
-  color: var(--muted);
-  box-shadow: none;
-  transform: none;
+@media (hover: hover) {
+  .btn:disabled:hover,
+  .btn[disabled]:hover {
+    background: var(--panel);
+    color: var(--muted);
+    box-shadow: none;
+    transform: none;
+  }
 }
 
 /* ---------- Contact ---------- */
@@ -805,8 +825,10 @@ p {
     scroll-behavior: auto;
   }
 
-  .btn:hover {
-    transform: none;
+  @media (hover: hover) {
+    .btn:hover {
+      transform: none;
+    }
   }
 }
 
@@ -1041,28 +1063,28 @@ p {
     --pt-secondary-ink: #2f2f2f;
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .meta,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .experience-meta dt,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .skill-note,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .sfia-level,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .sfia-note,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-footer {
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .meta,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .experience-meta dt,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .skill-note,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .sfia-level,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .sfia-note,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .site-footer {
     color: var(--pt-secondary-ink);
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .meta,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .experience-meta dt,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .sfia-level {
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .meta,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .experience-meta dt,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .sfia-level {
     font-size: 0.875rem;
     font-weight: 600;
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .skill-note {
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .skill-note {
     font-weight: 500;
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .sfia-note,
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-footer {
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .sfia-note,
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) .site-footer {
     font-size: 0.9rem;
   }
 
@@ -1070,11 +1092,17 @@ p {
     padding: 0.15rem 0.35rem;
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-header .nav a:hover,
   :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-header .nav a:focus-visible,
   :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-header .nav a[aria-current="page"] {
     background: var(--pt-label-panel);
     color: var(--pt-label-ink);
+  }
+
+  @media (hover: hover) {
+    :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .site-header .nav a:hover {
+      background: var(--pt-label-panel);
+      color: var(--pt-label-ink);
+    }
   }
 
   :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) main > .hero {
@@ -1140,7 +1168,7 @@ p {
     color: var(--bg);
   }
 
-  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) :is(#habilidades, #skills) .skill-subheading {
+  :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) :is(#habilidades, #skills) .skill-subheading {
     padding-left: 0.65rem;
     border-left: 4px solid var(--accent);
   }
@@ -1264,12 +1292,20 @@ p {
   margin-bottom: 0.1rem;
 }
 
-.panel-door:hover,
 .panel-door:focus-visible {
   background: var(--pt-label-panel);
   color: var(--pt-label-ink);
   box-shadow: 2px 2px 0 var(--ink);
   transform: translate(2px, 2px);
+}
+
+@media (hover: hover) {
+  .panel-door:hover {
+    background: var(--pt-label-panel);
+    color: var(--pt-label-ink);
+    box-shadow: 2px 2px 0 var(--ink);
+    transform: translate(2px, 2px);
+  }
 }
 
 .panel-door-note {
@@ -1311,10 +1347,16 @@ p {
   text-decoration: none;
 }
 
-.panel-chips a:hover,
 .panel-chips a:focus-visible {
   background: var(--pt-label-panel);
   color: var(--pt-label-ink);
+}
+
+@media (hover: hover) {
+  .panel-chips a:hover {
+    background: var(--pt-label-panel);
+    color: var(--pt-label-ink);
+  }
 }
 
 .panel-projects {
@@ -1351,7 +1393,7 @@ p {
 }
 
 :is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) .panel-projects .card .meta {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   padding: 0.1rem 0.35rem;
   margin-bottom: 0.35rem;
 }
@@ -1396,12 +1438,12 @@ p {
   }
 }
 
-:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) main section[id],
-:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) :is(#habilidades, #skills) .skill-subheading[id] {
+:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) main section[id],
+:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) :is(#habilidades, #skills) .skill-subheading[id] {
   scroll-margin-top: 0.75rem;
 }
 
-:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) :is(#habilidades, #skills) .skill-subheading:target {
+:is(html[lang="pt-BR"], html[lang="en-US"], html.home-panel) body:not(.lab-page) :is(#habilidades, #skills) .skill-subheading:target {
   background: var(--pt-label-panel);
   color: var(--pt-label-ink);
   border-left-color: var(--pt-label-ink);
@@ -1417,8 +1459,10 @@ p {
   margin: 0;
 }
 
-.graduation-details > summary:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  .graduation-details > summary:hover {
+    color: var(--accent);
+  }
 }
 
 .graduation-details[open] > summary {
@@ -1536,12 +1580,18 @@ p {
       color: var(--nato-header-text);
     }
 
-    body.style-lab:has(#style-nato:checked) .site-header .nav a:hover,
     body.style-lab:has(#style-nato:checked) .site-header .nav a:focus-visible,
-    body.style-lab:has(#style-nato:checked) .site-header .nav a[aria-current="page"],
-    body.style-lab:has(#style-nato:checked) .site-header .lang-switch a:hover {
+    body.style-lab:has(#style-nato:checked) .site-header .nav a[aria-current="page"] {
       background: var(--nato-header-text);
       color: var(--nato-header);
+    }
+
+    @media (hover: hover) {
+      body.style-lab:has(#style-nato:checked) .site-header .nav a:hover,
+      body.style-lab:has(#style-nato:checked) .site-header .lang-switch a:hover {
+        background: var(--nato-header-text);
+        color: var(--nato-header);
+      }
     }
 
     body.style-lab:has(#style-nato:checked) .site-header .lang-switch a,
@@ -1554,7 +1604,7 @@ p {
       color: var(--nato-header);
     }
 
-    body.style-lab:has(#style-nato:checked) .site-header :focus {
+    body.style-lab:has(#style-nato:checked) .site-header :focus-visible {
       outline-color: var(--nato-header-text);
     }
 
@@ -1588,9 +1638,11 @@ p {
       border: 2px solid var(--accent);
     }
 
-    body.style-lab:has(#style-nato:checked) .btn:hover {
-      transform: none;
-      box-shadow: none;
+    @media (hover: hover) {
+      body.style-lab:has(#style-nato:checked) .btn:hover {
+        transform: none;
+        box-shadow: none;
+      }
     }
 
     body.style-lab:has(#style-nato:checked) .site-footer {
@@ -1801,9 +1853,14 @@ p {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .panel-door:hover,
   .panel-door:focus-visible {
     transform: none;
+  }
+
+  @media (hover: hover) {
+    .panel-door:hover {
+      transform: none;
+    }
   }
 }
 
@@ -1852,8 +1909,10 @@ p {
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
-.lab-page a:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  .lab-page a:hover {
+    color: var(--accent);
+  }
 }
 .lab-page :focus-visible {
   outline: 3px solid var(--accent);
@@ -1914,9 +1973,11 @@ p {
 .lab-variants a[aria-current] span {
   color: inherit;
 }
-.lab-variants a[aria-current]:hover {
-  color: var(--lab-on-strong);
-  text-decoration: underline;
+@media (hover: hover) {
+  .lab-variants a[aria-current]:hover {
+    color: var(--lab-on-strong);
+    text-decoration: underline;
+  }
 }
 .lab-frame {
   max-width: var(--lab-width);
@@ -1962,13 +2023,15 @@ p {
   font-weight: 600;
   text-decoration: none;
 }
-.lab-action:hover {
-  text-decoration: underline;
+@media (hover: hover) {
+  .lab-action:hover {
+    text-decoration: underline;
+  }
 }
 .lab-action-secondary {
   background: transparent;
   color: var(--ink) !important;
-  border-color: var(--lab-border);
+  border-color: var(--muted);
 }
 .lab-current {
   font-size: 0.85rem;
@@ -2059,8 +2122,10 @@ p {
   min-height: 44px;
   padding: 0.55rem 0;
 }
-.lab-page summary:hover {
-  color: var(--accent);
+@media (hover: hover) {
+  .lab-page summary:hover {
+    color: var(--accent);
+  }
 }
 .lab-details summary {
   font-size: 0.85rem;
@@ -2169,7 +2234,7 @@ p {
 }
 .lab-education {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2rem;
 }
 .lab-education p {
@@ -2245,7 +2310,7 @@ p {
   padding-left: 4vw;
 }
 .lab-minimalista .lab-project {
-  grid-template-columns: 2rem 1fr;
+  grid-template-columns: 2rem minmax(0, 1fr);
 }
 .lab-minimalista .lab-project-facts {
   grid-column: 2;
@@ -2381,7 +2446,7 @@ p {
 }
 .lab-terminal .lab-project-facts {
   display: grid;
-  grid-template-columns: 8rem 1fr;
+  grid-template-columns: 8rem minmax(0, 1fr);
   gap: 0.5rem 1rem;
 }
 .lab-terminal .lab-project-facts dd {
@@ -2408,12 +2473,11 @@ p {
 }
 .lab-campo .lab-hero {
   display: grid;
-  grid-template-columns: 1.1fr 1fr;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   gap: 0 3rem;
   border-bottom: 3px double var(--ink);
 }
 .lab-campo h1 {
-  grid-column: 1;
   font: 700 clamp(2.5rem, 5vw, 5rem)/1.05 var(--font-mono);
   text-transform: uppercase;
 }
@@ -2425,26 +2489,12 @@ p {
   margin-left: 1rem;
 }
 .lab-campo .lab-lead {
-  grid-column: 2;
-  grid-row: 2;
   align-self: center;
 }
-.lab-campo .lab-context {
-  grid-column: 2;
-  grid-row: 3;
-}
 .lab-campo .lab-actions {
-  grid-column: 1;
-  grid-row: 3;
   align-self: start;
 }
-.lab-campo .lab-current {
-  grid-column: 2;
-  grid-row: 4;
-}
 .lab-campo .lab-brief {
-  grid-column: 1;
-  grid-row: 4;
   display: block;
   margin: 0;
 }
@@ -2464,7 +2514,7 @@ p {
   color: inherit;
 }
 .lab-campo .lab-section-heading h2 {
-  font: 600 1.15rem/1.4 var(--font-mono);
+  font: 600 1.3rem/1.35 var(--font-mono);
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
@@ -2480,6 +2530,9 @@ p {
 .lab-campo .lab-project {
   grid-template-columns: 2rem minmax(0, 0.8fr) minmax(0, 1.2fr);
 }
+.lab-campo .lab-project-name h3 {
+  font-size: 1.15rem;
+}
 
 /* 05 / Technical dossier: aligned metadata and comparable project sheets. */
 .lab-nato {
@@ -2494,7 +2547,7 @@ p {
 }
 .lab-nato .lab-hero {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
   gap: 0 3rem;
 }
 .lab-nato .lab-hero > :not(.lab-brief) {
@@ -2576,7 +2629,7 @@ p {
 }
 .lab-construtivista .lab-hero {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 0 2rem;
   border-left: 1.1rem solid var(--accent);
   padding-left: 2rem;
@@ -2638,7 +2691,7 @@ p {
 }
 .lab-construtivista .lab-principios {
   display: grid;
-  grid-template-columns: 1fr 1.4fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
   gap: 1rem 3rem;
 }
 .lab-construtivista .lab-principios > p:not(.lab-return) {
@@ -2944,7 +2997,6 @@ p {
     padding: 2.5rem 0 1.5rem;
   }
   .lab-toolbar > span {
-    order: 3;
     flex-basis: 100%;
   }
   .lab-variants {
@@ -3361,8 +3413,10 @@ p {
     color: var(--accent);
   }
 
-  .profile-more a:hover {
-    color: var(--ink);
+  @media (hover: hover) {
+    .profile-more a:hover {
+      color: var(--ink);
+    }
   }
 
   .profile-footer nav {
@@ -3508,11 +3562,25 @@ p {
     text-decoration: none;
   }
 
-  .profile-opening-actions .btn.ghost:is(:hover, :focus-visible),
-  .profile-preview .section-shortcuts a:is(:hover, :focus-visible),
-  .profile-expand-list > summary:is(:hover, :focus-visible) {
+  .profile-opening-actions .btn.ghost:focus-visible,
+  .profile-preview .section-shortcuts a:focus-visible,
+  .profile-expand-list > summary:focus-visible {
     background: var(--pt-label-panel);
     color: var(--pt-label-ink);
+  }
+
+  .profile-preview .section-shortcuts a:focus-visible {
+    outline-color: var(--pt-label-ink);
+    border-color: var(--pt-label-ink);
+  }
+
+  @media (hover: hover) {
+    .profile-opening-actions .btn.ghost:hover,
+    .profile-preview .section-shortcuts a:hover,
+    .profile-expand-list > summary:hover {
+      background: var(--pt-label-panel);
+      color: var(--pt-label-ink);
+    }
   }
 
   .lab-experiencia {
@@ -3544,13 +3612,13 @@ p {
 
 @media screen and (max-width: 25rem) {
   .profile-preview .section-shortcuts-wrap {
-    gap: 0.125rem;
+    gap: 0.25rem;
     padding-inline: 0.2rem;
   }
 
   .profile-preview .section-shortcuts-wrap a {
     font-family: var(--font-sans);
     font-size: 0.78125rem;
-    padding-inline: 0.05rem;
+    padding-inline: 0.35rem;
   }
 }
