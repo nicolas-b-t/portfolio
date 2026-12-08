@@ -1,6 +1,6 @@
 # Arquitetura do portfólio
 
-> DOC-ARQ-01 · versão 2.0 · situação: vigente (em adoção incremental por ondas) · base: bba5215 · revisão: 2026-12-08 · responsável: operador
+> DOC-ARQ-01 · versão 2.0 · situação: vigente (ondas 0–3 concluídas) · base: b30404a · revisão: 2026-12-08 · responsável: operador
 
 ## 1. Objetivo e escopo
 
@@ -23,15 +23,15 @@ A estrutura adapta arc42, C4, Arquitetura Limpa/Hexagonal e DDD em perfil enxuto
 
 | Requisito | Cenário de qualidade | Verificação | Situação |
 | --- | --- | --- | --- |
-| NFR-01 | Leitura por teclado, foco visível, contraste e zoom. | Ensaio manual + auditoria estática de contraste (`src/audit.py`). | Em adoção (`Onda 1`). |
+| NFR-01 | Leitura por teclado, foco visível, contraste e zoom. | Ensaio manual + auditoria estática de contraste (`src/audit.py`). | Parcial (`P-04`, contraste no CI via `PR-10`). |
 | NFR-02 | Nenhum `<script>`, `<form>` ou `<iframe>` em `static/`. | Inspeção automatizada no CI (`validate`). | Vigente. |
 | NFR-03 | Nenhum recurso externo de fonte, imagem ou script. | Inspeção de `src` e `href`. | Vigente. |
 | NFR-05 | Conteúdo legível a 320 CSS px sem transbordamento. | Ensaio em largura reduzida. | Parcial (`P-06`). |
 | NFR-06 | Temas claro e escuro, impressão e movimento reduzido. | Ensaio nas quatro condições. | Vigente. |
-| NFR-07 | HTML semântico, um `h1` por página e hierarquia válida. | Validação formal em CI (`P-05`, `P-07`). | Em adoção (`Onda 1`). |
+| NFR-07 | HTML semântico, um `h1` por página e hierarquia válida. | Auditoria estrutural no CI (`PR-10`) + validação externa (`P-05`). | Parcial (`P-05`). |
 | NFR-08 | Publicação com permissões mínimas e ações fixadas por SHA. | Conferência do workflow `pages.yml`. | Vigente. |
-| NFR-09 | Núcleo gerador/verificador em Python 3 stdlib (zero pacotes externos) e saída determinística. | Testes unitários em memória (`unittest`) + `build --check`. | Em adoção (`0023`). |
-| NFR-10 | Paridade automática entre tela, `#dados-curriculo`, impressão e todas as **Variantes** ativas em `content/locales.json`. | `parse_site` + `build --check` (`check_sync`) em CI (`P-07`). | Em adoção (`0023`). |
+| NFR-09 | Núcleo gerador/verificador em Python 3 stdlib (zero pacotes externos) e saída determinística. | Testes unitários em memória (`unittest`) + `build --check`. | Vigente (`0023`). |
+| NFR-10 | Paridade automática entre tela, `#dados-curriculo`, impressão e todas as **Variantes** ativas em `content/locales.json`. | `parse_site` + `build --check` (`check_sync`) em CI (`PR-10`). | Vigente (`0023`, `PR-10`). |
 
 ## 3. Visão de contexto
 
@@ -82,7 +82,7 @@ O workflow `.github/workflows/pages.yml` copia somente `static/`. As pastas `int
 flowchart LR
   subgraph SHELL ["Imperative Shell (única camada com I/O de disco)"]
     direction TB
-    CLI["src/cli.py<br/>validate · build · build --check<br/>--content-dir · --out-dir"]
+    CLI["src/cli.py<br/>validate · build · build --check · serve<br/>--content-dir · --out-dir · --sample"]
     FILES["src/files.py<br/>read_content_bundle · read_html_tree<br/>write_site(..., is_sample, protected_dir)<br/>escrita atômica em 2 fases (pré-valida + temp + os.replace)"]
     CLI --> FILES
   end
@@ -107,7 +107,7 @@ flowchart LR
   2. **`src/content/` (Onda 2 — pacote com `__init__.py`, `_models.py` e `_parse.py`):** aprofunda tipos de domínio + parsing + VOs *fail-fast* (`__post_init__`) + validação de URLs + paridade entre **Variantes** + `is_sample` atrás da interface única `parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors` (onde `ContentErrors` garante `len(issues) >= 1`, eliminando estados ilegais). Consome `content/profile/*.json` usando **`LocalizedText = str | dict[str, str]`** (`str` = termo invariante como `"Python"`, `"TCP/IP"` ou `"Fatec"`, sem duplicação; `dict[str, str]` = traduzido, exigindo chave não vazia para toda **Variante** ativa em `content/locales.json`) junto de `content/ui/<locale>.json` (apenas rótulos fixos de interface, ~40 chaves planas), eliminando qualquer motor de *join* por IDs sintéticos. Todas as URLs são validadas contra lista fechada (`https://`, `mailto:` ou caminho relativo sem `//`, bloqueando `javascript:`, `data:`, `vbscript:` e `http://` não autorizado).
   3. **`src/render/` (Onda 2 — pacote com `__init__.py`, `_layout.py`, `_index.py`, `_projects.py` e `_ats.py`):** expõe `render_site(site: ValidatedSite) -> dict[str, str]` (recebendo **1 único parâmetro já validado**, com `html.escape(..., quote=True)` sempre em atributos com aspas duplas e proibição de `str.format()` sobre strings vindas de `content/`) e `check_sync(expected: dict[str, str], actual: dict[str, str]) -> SyncResult` (`changed`, `missing`, `is_clean`), restrito às chaves gerenciadas (`expected.keys()`). Decompor internamente `_layout.py`, `_index.py`, `_projects.py` e `_ats.py` impede que `index.html` (~1.601 linhas) + `projetos.html` (~475 linhas) + `#dados-curriculo` gerem um arquivo monolítico acima de 1.000 linhas; experimentos não promovidos não recebem renderizador.
   4. **`src/files.py` (Onda 1/2, nomeado para evitar *import shadowing* do módulo `io` da stdlib):** expõe `read_content_bundle(content_dir) -> ContentBundle`, `read_html_tree(root_dir) -> dict[str, str]` e `write_site(files, out_dir, *, is_sample, protected_dir) -> None`. Toda leitura e escrita fixa `encoding="utf-8", newline="\n"` (portabilidade Windows × Linux CI). A gravação ocorre de forma **atômica em 2 fases**: (1) pré-valida `Path.resolve().is_relative_to(allowed_root.resolve())`, ausência de symlinks (`is_symlink()`) e trava `is_sample` para **todos** os arquivos antes de gravar o primeiro byte; (2) escreve cada arquivo em temporário irmão e promove via `os.replace()`.
-  5. **`src/cli.py`:** parsing de argumentos (`validate`, `build`, `build --check`, `--content-dir`, `--out-dir`), composição dos 4 módulos e códigos de saída CLI/CI; exige `--out-dir` explícito (recusando `static/`) sempre que `--content-dir` diferir de `content/`, enquanto `build` aborta diante de `ContentErrors` ou `tuple[AuditIssue, ...]` não vazia.
+  5. **`src/cli.py` e `src/preview.py`:** parsing de argumentos (`validate`, `build`, `build --check`, `serve`, `--content-dir`, `--out-dir`, `--sample`), composição dos módulos e códigos de saída CLI/CI; exige `--out-dir` explícito (recusando `static/`) sempre que `--content-dir` diferir de `content/`, enquanto `build` aborta diante de `ContentErrors` ou `tuple[AuditIssue, ...]` não vazia. Em testes locais, `src/preview.py` (chamado via `python3 -m src.cli serve` ou `testar-local.bat`) sobe servidor HTTP loopback (`127.0.0.1`) sem cache com suporte a `/portfolio/`, `404.html` e modo overlay para `--sample`.
 - **Estratégia de testes (*the interface is the test surface*):** em `tests/unit/`, os testes cruzam apenas a interface pública de cada módulo profundo (`audit_static_html`, `parse_site`, `render_site`, `check_sync` e contratos de `src/files.py` em pasta temporária) passando `dict`/`ContentBundle` nativos e validando resultados observáveis (`< 10 ms`), sem testar helpers internos — sobrevivendo a refatorações de implementação entre os submódulos internos `_*.py`.
 - **Escalabilidade de Variantes sem *hardcode* (`content/locales.json`):** `content/locales.json` define registros `LocaleConfig` (**Variante**: `code` BCP-47 genérico, `dir` em segmento único `^[A-Za-z0-9-]+$`, `active` e `is_base` exigindo `type(v) is bool`, com exatamente 1 `is_base=True` obrigatoriamente ativo, pelo menos 1 `active=True` e `code`/`dir` únicos). Para reativar `pt-PT`, `es-419` ou `es-ES` ou adicionar uma nova **Variante** (ex.: `fr-FR`), basta incluir o arquivo `content/ui/<locale>.json`, preencher as chaves do novo código nos campos `LocalizedText` e marcar `"active": true` em `content/locales.json`, com **zero alteração no código Python**.
 - **Tecnologia mínima:** apenas biblioteca padrão do Python 3 (`dataclasses`, `datetime`, `html`, `json`, `os`, `pathlib`, `re`, `unittest`), com zero pacotes externos.
@@ -121,7 +121,7 @@ flowchart LR
 | `src/content/` | `parse_site(bundle: ContentBundle) -> ValidatedSite \| ContentErrors`. | `_models.py` e `_parse.py` (`PerfilProfissional`, 15 entidades/VOs, `LocalizedText`, `LocaleConfig`, `datetime.date`, `type is int`, URLs, `is_sample`); **não** gera HTML nem toca disco. | `unittest` via `parse_site(ContentBundle)` cobrindo invariantes e `ContentErrors`. |
 | `src/render/` | `render_site(site: ValidatedSite) -> dict[str, str]` · `check_sync(expected, actual) -> SyncResult`. | `_layout.py`, `_index.py`, `_projects.py` e `_ats.py` (`html.escape(..., quote=True)`, `#dados-curriculo`, impressão) e diff restrito às chaves gerenciadas; **não** usa `str.format()` em dados nem toca disco. | Asserções observáveis no HTML e no `SyncResult` em memória. |
 | `src/files.py` | `read_content_bundle(dir)` · `read_html_tree(root)` · `write_site(files, out_dir, *, is_sample, protected_dir)`. | UTF-8 + LF, escrita atômica em 2 fases (pré-validação total + `os.replace()`), `resolve().is_relative_to()`, sem symlinks e trava física de `is_sample`; **não** sombreia `io`. | Testes em pasta temporária cobrindo symlinks, `..`, `is_sample` e atomicidade. |
-| `src/cli.py` | `validate` · `build` · `build --check` (`--content-dir`, `--out-dir`). | Parsing CLI, obrigatoriedade de `--out-dir` para conteúdo customizado, composição dos 4 módulos e códigos de saída CI. | Testes CLI integrando `ContentBundle` temporário e flags. |
+| `src/cli.py` / `src/preview.py` | `validate` · `build` · `build --check` · `serve` (com `testar-local.bat` no Windows). | Parsing CLI, obrigatoriedade de `--out-dir` para conteúdo customizado, servidor loopback sem cache (`127.0.0.1`, `/portfolio/`, `404.html`) e códigos de saída CI. | Testes unitários e fumaça CLI/HTTP integrando `ContentBundle` e servidor efêmero. |
 | `styles.css` (`@layer`) | `@layer base, components, pages, theme;` + `@media print` fora de camada. | Estrutura semântica, layout responsivo, ícones por máscara CSS, `.sr-only`/`#dados-curriculo` e impressão sem inversão de `!important`. | Auditoria CSS + conferência em larguras, temas e impressão. |
 | `static/assets/css/theme.css` | Tokens `:root` do **Tema Visual** (claro e escuro) em `@layer theme`. | Paleta (`--bg`, `--ink`, `--muted`, `--accent`, `--button-text`, `--panel`), fontes do sistema, bordas, sombras, raios e espaçamento; **não** altera estrutura HTML/ATS. | Checagem automática de contraste `>= 4.5:1` em `src/audit.py`. |
 

@@ -1,6 +1,6 @@
 # Processos do projeto
 
-> DOC-PRC-01 · versão 1.0 · situação: revisão · base: 445ea45 · revisão: 2026-11-05 · responsável: operador
+> DOC-PRC-01 · versão 1.1 · situação: vigente · base: b30404a · revisão: 2026-12-08 · responsável: operador
 
 ## 1. Objetivo e escopo
 
@@ -52,9 +52,7 @@ flowchart LR
   R1 --> A1 --> R2 --> A2 --> A3 --> R3 --> H1 --> H2 --> A4
 ```
 
-Passos: descrever pedido e fonte; analisar impacto; obter autorização; fazer mudança pequena;
-verificar HTML, links, temas e área afetada; usar mensagem de commit clara; registrar no
-`CHANGELOG` e nos requisitos; conferir a página publicada.
+Passos: descrever pedido e fonte; analisar impacto; obter autorização; fazer mudança pequena (em `content/` + `src.cli build` quando aplicável); validar localmente com `python3 -m unittest -v`, `python3 -m src.cli validate`, `python3 -m src.cli build --check` e prévia local (`src.cli serve` / `testar-local.bat`); usar mensagem de commit clara; registrar no `CHANGELOG` e nos requisitos; deixar o job `verify` validar antes da publicação no Pages e conferir a página publicada.
 
 ## 5. PRC-02 Edição de currículo
 
@@ -91,7 +89,7 @@ Recuperação: publicar a partir de um commit conhecido e conferir as páginas.
 | --- | --- | --- | --- |
 | G0 | Pedido registrado com ID e finalidade. | Requisito, pendência ou defeito. | Responsável |
 | G1 | Escopo e decisão aprovados. | Requisito ou ADR. | Responsável |
-| G2 | Mudança verificada. | DoD e `git diff --check`. | Agente |
+| G2 | Mudança verificada. | DoD, `unittest`, `src.cli validate`, `src.cli build --check` e `git diff --check`. | Agente |
 | G3 | Publicação autorizada. | Checklist e `CHANGELOG`. | Responsável |
 | G4 | Publicação conferida. | Raiz, HTTPS, 404 e troca de idioma. | Agente |
 
@@ -126,11 +124,11 @@ Recuperação: publicar a partir de um commit conhecido e conferir as páginas.
 
 ## 10. Lacunas e premissas
 
-- A verificação é manual. A [P-08](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas) registra a automatização.
+- A verificação automatizada está ativa no CI pelo job `verify` ([PR-10](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas), `.github/workflows/pages.yml`), e a entrega do template reutilizável foi concluída em [PR-11](../../static/pt-BR/documentacao/pendencias.html#template-reutilizavel).
 - O responsável confirmou o 2FA e a proteção da `main` em 24/11/2026 ([PR-04](../../static/pt-BR/documentacao/pendencias.html#protecao-main)).
-- A cópia externa da base arquivada está pendente ([P-04](../../static/pt-BR/documentacao/pendencias.html#copia-externa)).
-- Os ensaios de zoom, tema escuro, impressão e leitor de tela estão na [P-05](../../static/pt-BR/documentacao/pendencias.html#ensaios-acessibilidade).
-- A validação de HTML e os ensaios em navegador e celular estão parciais ([P-06](../../static/pt-BR/documentacao/pendencias.html#validacao-html), [P-07](../../static/pt-BR/documentacao/pendencias.html#ensaio-navegador-celular)).
+- A cópia externa da base arquivada está pendente ([P-03](../../static/pt-BR/documentacao/pendencias.html#copia-externa)).
+- Os ensaios de zoom, tema escuro, impressão e leitor de tela estão na [P-04](../../static/pt-BR/documentacao/pendencias.html#ensaios-acessibilidade).
+- A validação externa no HTML Living Standard e os ensaios em navegador e celular físico estão parciais ([P-05](../../static/pt-BR/documentacao/pendencias.html#validacao-html), [P-06](../../static/pt-BR/documentacao/pendencias.html#ensaio-navegador-celular)).
 - Não há SLA nem monitoramento contínuo; a resposta a incidente é de até um dia.
 
 ## 11. Rastreabilidade das afirmações
@@ -145,10 +143,10 @@ Recuperação: publicar a partir de um commit conhecido e conferir as páginas.
 | Severidade e prioridade de defeito | `docs/manutencao.md#defeitos` |
 | Duas variantes ativas | `docs/requisitos.md#6-requisitos-funcionais`; `docs/decisoes.md#0008--publicação-temporária-de-duas-variantes` |
 | 2FA e proteção da `main` | [NFR-08](../requisitos.md#7-requisitos-não-funcionais) e [PR-04](../../static/pt-BR/documentacao/pendencias.html#protecao-main) |
-| CI pendente | [P-08](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas) |
+| CI bloqueante ativo (`job verify`) | [PR-10](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas); `.github/workflows/pages.yml` |
 | Sem SLA nem monitoramento contínuo | `docs/manutencao.md#serviço` |
 | Página 404 e `CHANGELOG` desde 02/11/2026 | `docs/requisitos.md#10-verificação-e-limites` |
-| Edição publicada e manifesto | `docs/curriculos/CV-NicolasBt-2026-11-04/README.md`; `docs/curriculos/CV-NicolasBt-2026-11-04/manifesto.json` |
+| Edição publicada e manifesto | `docs/curriculos/CV-NicolasBt-2026-12-01/README.md`; `docs/curriculos/CV-NicolasBt-2026-12-01/manifesto.json` |
 | Última entrada do histórico | `CHANGELOG.md` |
 
 ## 12. Referências

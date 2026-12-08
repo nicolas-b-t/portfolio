@@ -1,6 +1,6 @@
 # Documentação formal do projeto
 
-> Índice da documentação formal · versão 2.0 · situação: vigente (em adoção incremental) · base: bba5215 · revisão: 2026-12-08 · responsável: operador
+> Índice da documentação formal · versão 2.0 · situação: vigente · base: b30404a · revisão: 2026-12-08 · responsável: operador
 
 Ponto de entrada para pessoas e agentes. Os dois documentos abaixo são a fonte canônica.
 Este arquivo não repete o conteúdo deles; apenas indica onde ler e como conferir.
@@ -20,8 +20,8 @@ Este arquivo não repete o conteúdo deles; apenas indica onde ler e como confer
 
 | ID | Documento | Conteúdo | Situação |
 | --- | --- | --- | --- |
-| DOC-ARQ-01 | [Arquitetura](arquitetura.md) | Contexto, contêineres, componentes, implantação, mapa do site, modelo de conteúdo e decisões. | Revisão |
-| DOC-PRC-01 | [Processos](processos.md) | Papéis, cadeia de valor, PRC-01 a PRC-03, portas G0 a G4, decisões e registros. | Revisão |
+| DOC-ARQ-01 | [Arquitetura](arquitetura.md) | Contexto, contêineres, componentes, implantação, mapa do site, modelo de conteúdo e decisões. | Vigente |
+| DOC-PRC-01 | [Processos](processos.md) | Papéis, cadeia de valor, PRC-01 a PRC-03, portas G0 a G4, decisões e registros. | Vigente |
 
 ## 3. Diagramas
 
@@ -85,6 +85,9 @@ Não cite linha de documento Markdown: o número muda a cada edição.
 Execute na raiz do repositório:
 
 ```powershell
+python3 -m unittest -v
+python3 -m src.cli validate
+python3 -m src.cli build --check
 git diff --check
 git status --short
 ```
@@ -97,7 +100,7 @@ Depois confira:
 - `static/` não tem alteração sem autorização;
 - a contagem de páginas HTML confere com a seção 7 de `arquitetura.md`.
 
-A conferência é manual. A [P-08](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas) registra a automatização.
+A verificação automatizada está ativa no CI ([PR-10](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas)).
 
 ## 8. Referências de método
 

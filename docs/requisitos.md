@@ -31,7 +31,7 @@ Ações esperadas: abrir o currículo, ver os projetos e entrar em contato.
 
 Fronteira definida conforme o CPRE §4.1, página 31.
 
-**Dentro da fronteira:** os arquivos HTML, o CSS, as imagens locais, os ícones, o workflow de publicação e a documentação do projeto.
+**Dentro da fronteira:** os arquivos HTML e CSS (incluindo `styles.css` e `theme.css`) em `static/`, imagens locais, ícones, dados estruturados em `content/`, área replicável `intake/`, gerador e verificador em Python stdlib (`src/`, `tests/`, `testar-local.bat`), o workflow de publicação e a documentação do projeto.
 
 **Fora da fronteira:** o navegador do visitante, o GitHub Pages, o DNS e o TLS, o Google Drive, o LinkedIn e os sites externos vinculados.
 
@@ -100,7 +100,7 @@ As características de qualidade seguem o CPRE §3.8, páginas 29 e 30:
 | NFR-07 | O HTML é semântico, com hierarquia de títulos e um `h1` por página. | Essencial | HTML Living Standard; AGENTS.md. | Cada página tem um `h1`; a hierarquia não salta níveis sem motivo; o HTML passa em uma validação declarada e registrada. | Parcial; validação pendente. |
 | NFR-08 | A publicação usa permissões mínimas, ações fixadas e nenhum segredo no repositório. | Essencial | NIST SSDF 800-218; auditoria de 02/11/2026. | Workflow com `contents: read`; ações por SHA; nenhum segredo; 2FA concluído; alterações na `main` autorizadas. | Vigente. O responsável confirmou o encerramento de [PR-04](../static/pt-BR/documentacao/pendencias.html#protecao-main) em 24/11/2026. |
 | NFR-09 | O site não usa cookies nem analytics e mantém os dados publicados como estão. | Essencial | D-12; auditoria de 02/11/2026. | Nenhum cookie ou analytics; dados publicados conforme a decisão; dados sensíveis só em cópia local. | Vigente. |
-| NFR-10 | O projeto mantém um CSS, documentação indexada, `CHANGELOG` e nenhuma etapa de build. | Esperado | AGENTS.md; D-11. | Um CSS comum; documentos ligados no índice; `CHANGELOG` atualizado; publicação sem build. | Vigente; `CHANGELOG` criado em 02/11/2026. |
+| NFR-10 | O projeto mantém CSS compartilhado (`styles.css` e `theme.css`), documentação indexada, `CHANGELOG`, geração determinística sem pacotes externos e validação automatizada no CI. | Esperado | AGENTS.md; D-11; Decisão 0023. | CSS comum sem cópias por idioma; documentos ligados no índice; `CHANGELOG` atualizado; `unittest`, `src.cli validate` e `src.cli build --check` passando no CI. | Vigente (atualizado pela decisão 0023 e encerramento de [PR-10](../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas)). |
 | NFR-11 | O site funciona nos navegadores atuais e em celular. | Esperado | D-23; R06; Q3. | Ensaio em LibreWolf e em navegador atual; limitação registrada quando não houver cobertura. | Parcial; ensaio no LibreWolf e registro anterior no Chromium. |
 
 ## 8. Rastreabilidade
@@ -112,7 +112,7 @@ O identificador não muda quando o texto é ajustado. Uma mudança de sentido cr
 ## 9. Fora do escopo
 
 - Blog, formulário de contato, analytics e domínio próprio.
-- Backend, banco de dados, framework e etapa de build.
+- Backend, banco de dados, JavaScript em produção e framework web (a geração e auditoria locais/CI usam apenas Python 3 stdlib em `src/`, decisão `0023`).
 - Tradução de novas páginas antes de concluir `pt-BR`.
 - Declaração de conformidade com norma ou certificação.
 - Uso de ISO 31000 ou LGPD como fundamento, pois a base local não os contém.
@@ -134,5 +134,7 @@ Limites:
 
 Revisão de 27/11/2026: a série de seis propostas visuais está implementada para avaliação, conforme a decisão 0022. A inspeção cobriu Chromium, temas, quatro larguras, teclado, HTML, links, contraste automático e impressão. A escolha de uma direção pertence ao responsável. Ensaios com leitor de tela e outros navegadores continuam pendentes; não há declaração de conformidade.
 
-As tarefas técnicas, as comprovações de habilidades e os itens resolvidos estão na [página de pendências](../static/pt-BR/documentacao/pendencias.html).
+Revisão de 08/12/2026: concluídas as ondas 0–3 da [decisão 0023](decisoes.md#0023--functional-core-imperative-shell-sem-dependências-área-intake-replicável-e-tema-visual-substituível-themecss) com núcleo em Python sem dependências (`src/`), área `intake/`, dados em `content/` e `content/sample/`, tema isolado em `theme.css`, lançador desktop (`testar-local.bat`), automação bloqueante no CI (`PR-10`) e template reutilizável (`PR-11`), com deploy verificado no GitHub Actions (`#48116222024`).
+
+As tarefas técnicas vigentes, as comprovações de habilidades e os itens resolvidos estão na [página de pendências](../static/pt-BR/documentacao/pendencias.html).
 O [roadmap](../static/pt-BR/documentacao/roadmap.html) reúne os marcos do projeto e a sequência proposta para o trabalho restante.
