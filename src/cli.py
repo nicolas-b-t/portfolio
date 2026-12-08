@@ -9,6 +9,7 @@ import sys
 from src.audit import audit_static_html
 from src.content import ContentErrors, parse_site
 from src.files import read_content_bundle, read_html_tree, read_text_utf8, write_site
+from src.preview import run_preview_server
 from src.render import check_sync, render_site
 
 DEFAULT_CONTENT_DIR = Path("content")
@@ -44,6 +45,14 @@ def _build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Verifica sincronia byte a byte entre conteúdo gerado e disco sem gravar.",
     )
+
+    srv = sub.add_parser("serve", help="Valida e inicia servidor HTTP local para testes no desktop.")
+    srv.add_argument("--port", type=int, default=8001, help="Porta inicial em 127.0.0.1 (padrão: 8001).")
+    srv.add_argument("--page", default="pt-BR/index.html", help="Página aberta no navegador (padrão: pt-BR/index.html).")
+    srv.add_argument("--sample", action="store_true", help="Gera e serve prévia fictícia (content/sample) sobre static/.")
+    srv.add_argument("--rebuild", action="store_true", help="Regenera static/ a partir de content/ antes de iniciar.")
+    srv.add_argument("--skip-checks", action="store_true", help="Pula validate e build --check antes de servir.")
+    srv.add_argument("--no-open", action="store_true", help="Não abre o navegador padrão automaticamente.")
     return parser
 
 
@@ -147,6 +156,43 @@ def _run_build(args: argparse.Namespace) -> int:
     return 0
 
 
+def _run_serve(args: argparse.Namespace) -> int:
+    if args.sample:
+        overlay = Path("work") / "sample-preview"
+        rc = _run_build(argparse.Namespace(content_dir="content/sample", out_dir=str(overlay), check=False))
+        if rc != 0:
+            return rc
+        if not args.skip_checks:
+            rc = _run_validate(argparse.Namespace(static_dir=str(overlay), base_dir="static", content_dir="content/sample"))
+            if rc != 0:
+                return rc
+        return run_preview_server(
+            DEFAULT_STATIC_DIR,
+            port=args.port,
+            page=args.page,
+            overlay_dir=overlay,
+            open_browser=not args.no_open,
+        )
+
+    if args.rebuild:
+        rc = _run_build(argparse.Namespace(content_dir="content", out_dir=None, check=False))
+        if rc != 0:
+            return rc
+    if not args.skip_checks:
+        rc = _run_validate(argparse.Namespace(static_dir="static", base_dir=None, content_dir=None))
+        if rc != 0:
+            return rc
+        rc = _run_build(argparse.Namespace(content_dir="content", out_dir=None, check=True))
+        if rc != 0:
+            return rc
+    return run_preview_server(
+        DEFAULT_STATIC_DIR,
+        port=args.port,
+        page=args.page,
+        open_browser=not args.no_open,
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     """Executa subcomandos CLI e retorna código de saída compatível com CI."""
     args = _build_parser().parse_args(argv)
@@ -154,6 +200,8 @@ def main(argv: list[str] | None = None) -> int:
         return _run_validate(args)
     if args.command == "build":
         return _run_build(args)
+    if args.command == "serve":
+        return _run_serve(args)
     return 1
 
 

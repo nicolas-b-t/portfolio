@@ -7,28 +7,44 @@ O site usa HTML e CSS, sem JavaScript, backend ou etapa de build.
 
 ## Executar
 
-Com Python 3 disponível, execute na raiz:
+No Windows, dê clique duplo em `testar-local.bat` (na raiz ou pelo atalho `Testar-Portfolio-Local.bat` no Desktop) ou execute no terminal:
 
 ```sh
-python3 -m http.server 8001 --bind 127.0.0.1 --directory static
+.\testar-local.bat
+.\testar-local.bat --sample
+.\testar-local.bat --rebuild
 ```
 
-Abra `http://127.0.0.1:8001/`.
+Com Python 3 em qualquer sistema operacional, execute na raiz:
+
+```sh
+python3 -m src.cli serve
+python3 -m src.cli serve --sample
+python3 -m src.cli serve --port 8080 --no-open
+```
+
+Por padrão, o comando executa `validate` e `build --check`, sobe o servidor local sem cache em `http://127.0.0.1:8001/` (com suporte a `/portfolio/` e `404.html`) e abre `http://127.0.0.1:8001/pt-BR/index.html`.
 As páginas ativas ficam em `/pt-BR/` e `/en/`.
 Cada variante ativa tem currículo e portfólio (`index.html`), projetos e pesquisas (`projetos.html`), galeria, agradecimentos e uma página de recomendações (`recomendacoes.html`).
 O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perfil reúne suas seções em `perfil-experimental/index.html`.
 As pastas `/pt-PT/`, `/es-419/` e `/es-ES/` redirecionam para `/wip.html` até a conclusão da base e da tradução.
-Use outra porta se necessário. Encerre o servidor com Ctrl+C.
+Use `--port` para informar outra porta inicial se necessário. Encerre o servidor com `Ctrl+C`.
 
 ## Estrutura
 
 ```text
 .
 ├── AGENTS.md             # Regras para trabalhar no projeto
+├── GLOSSARY.md           # Vocabulário canônico do domínio
 ├── README.md             # Execução, estrutura e publicação
-├── .github/workflows/    # Publicação no GitHub Pages
-├── static/               # Site, CSS e fotografias
-├── docs/                 # Guias, listas de tags, PDFs V3 e catálogo da base arquivada
+├── testar-local.bat      # Lançador desktop Windows para prévia local
+├── .github/workflows/    # Verificação estática e publicação no GitHub Pages
+├── content/              # Dados estruturados em JSON (pt-BR, en-US e sample/)
+├── intake/               # Área de entrada documentada para novos perfis
+├── src/                  # Validação, auditoria, geração determinística e prévia local
+├── static/               # Site publicado, CSS (theme.css + styles.css) e imagens
+├── tests/                # Testes unitários e de contrato
+├── docs/                 # Guias, decisões arquiteturais (ADR), PDFs e histórico
 └── dados-pessoais/       # Currículos originais e rascunhos, fora do Git
 ```
 
