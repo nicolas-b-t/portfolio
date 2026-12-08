@@ -2587,6 +2587,16 @@
     font: 0.75rem/1.5 var(--font-mono);
     padding-top: 0.75rem;
   }
+  .lab-page .lab-swatch:focus-visible {
+    outline-color: currentColor;
+    outline-offset: -4px;
+  }
+  @media (hover: hover) {
+    .lab-swatch:hover .lab-swatch-caption {
+      text-decoration: underline;
+      text-underline-offset: 0.22em;
+    }
+  }
   .lab-page a.lab-swatch-minimalista {
     background: #f0f1e9;
     color: #303b2a;
@@ -2879,6 +2889,10 @@
       background: var(--panel);
     }
 
+    .profile-preview:not(.profile-home) .profile-opening-actions .cv-download > summary.btn {
+      padding-inline-end: calc(0.8rem - 2px);
+    }
+
     .profile-opening-actions .cv-download-options {
       max-width: 100%;
     }
@@ -3135,6 +3149,16 @@
 
     .section-shortcuts a:focus-visible {
       outline-offset: -2px;
+    }
+
+    :where(.lab-page, .preview-page:not(.profile-home)) > .section-shortcuts {
+      overscroll-behavior-x: contain;
+    }
+
+    @media (hover: hover) {
+      :where(.lab-page, .preview-page:not(.profile-preview)) > .section-shortcuts a:hover {
+        text-decoration-thickness: 2px;
+      }
     }
 
     .profile-preview .section-shortcuts {
