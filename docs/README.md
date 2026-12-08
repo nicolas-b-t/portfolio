@@ -9,6 +9,8 @@ As normas citadas são referências técnicas; o projeto não declara conformida
 | Se você vai... | Consulte |
 | --- | --- |
 | alterar o site | [Manutenção](manutencao.md) |
+| conferir os termos do domínio | [Glossário](../GLOSSARY.md) |
+| adaptar o template para outro perfil ou tema | [Área de entrada (`intake/`)](../intake/README.md) |
 | conferir um fato ou uma atribuição | [Conteúdo e fontes](conteudo-e-fontes.md) |
 | consultar tarefas vigentes, itens resolvidos e comprovações de habilidades | [Pendências](https://nicolas-b-t.github.io/portfolio/pt-BR/documentacao/pendencias.html) |
 | acompanhar os marcos e próximos passos do portfólio | [Roadmap](https://nicolas-b-t.github.io/portfolio/pt-BR/documentacao/roadmap.html) |
@@ -45,7 +47,7 @@ Comece pelo [índice da documentação formal](documentacao-formal/README.md): o
 | Competências, SFIA e NICE | [Competências](competencias.md) | Explicação |
 | Padrão de HTML e modelos de página | [Padrão de HTML](padrao-html.md), [modelos](modelos/README.md) | Referência |
 | Currículos | [Edições e arquivo](curriculos/README.md) | Referência |
-| Currículo publicado no site | [CV-NicolasBt-2026-11-04](curriculos/CV-NicolasBt-2026-11-04/README.md) | Edição publicada |
+| Currículo publicado no site | [CV-NicolasBt-2026-12-01](curriculos/CV-NicolasBt-2026-12-01/README.md) | Edição publicada |
 | Europass, ATS, fontes externas e repertório técnico | [Referências](referencias/README.md) | Referência |
 | Listas e traduções de tags | [Listas de tags](listas-de-tags/README.md) | Referência |
 | Histórico de mudanças | [CHANGELOG](../CHANGELOG.md) | Referência |

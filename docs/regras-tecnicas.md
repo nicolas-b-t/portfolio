@@ -5,7 +5,7 @@ Detalhe das regras resumidas em `AGENTS.md`. Vale para o repositório inteiro.
 ## Projeto e conteúdo
 
 - Mantenha o site pessoal, estático e funcional com HTML e CSS.
-- Não adicione JavaScript, eventos embutidos, rastreadores, widgets, frameworks, backend ou etapa de build.
+- Não adicione JavaScript, eventos embutidos, rastreadores, widgets, frameworks ou backend ao site publicado em `static/`; a geração e a auditoria estática locais e no CI usam apenas Python 3 stdlib em `src/` (decisão 0023).
 - Use somente tecnologias e dependências necessárias ao conteúdo.
 - Preserve caminhos relativos, fontes do sistema e recursos locais.
 - Use `static/pt-BR/index.html` como base factual para os cinco idiomas.
@@ -20,7 +20,7 @@ Detalhe das regras resumidas em `AGENTS.md`. Vale para o repositório inteiro.
 ## Estrutura e idiomas
 
 - `static/` é a única fonte do site publicado.
-- O CSS comum fica em `static/assets/css/styles.css`. Não crie cópias por idioma.
+- A estrutura visual compartilhada fica em `static/assets/css/styles.css` (`@layer base, components, pages`) e os tokens de tema visual substituíveis em `static/assets/css/theme.css` (`@layer theme`). Não crie cópias por idioma.
 - Preserve `pt-BR`, `pt-PT`, `en`, `es-419` e `es-ES`. As pastas das variantes suspensas permanecem no repositório para reativação.
 - Use inglês norte-americano em `en/`, com `lang` e `hreflang` definidos como `en-US`.
 - Em `es-419`, preserve a redação para o público sul-americano quando a variante for reativada.
@@ -48,7 +48,7 @@ Detalhe das regras resumidas em `AGENTS.md`. Vale para o repositório inteiro.
 - Para mudanças visuais, confira também teclado, foco, contraste, telas pequenas, zoom, temas e impressão.
 - Execute `git diff --check`. Informe verificações, resultados e limites.
 - Mantenha uma síntese vigente por assunto e atualize os links ao mover ou retirar arquivos.
-- Mantenha fora do Git `dados-pessoais/`. A base técnica foi arquivada em `_arquivo/`; o catálogo e o índice ficam versionados em `docs/referencias/repertorio-tecnico-site/`.
+- Mantenha fora do Git `dados-pessoais/`, `intake/documentos/*`, `intake/preferencias-visuais.md` e `intake/relatorio-extracao-local.md`. A base técnica foi arquivada em `_arquivo/`; o catálogo e o índice ficam versionados em `docs/referencias/repertorio-tecnico-site/`.
 - Preserve fontes, licenças e meios de recuperação antes de retirar um acervo.
 - Mantenha os PDFs V3 versionados, conforme autorização do responsável.
 - Não acrescente credenciais, configurações pessoais de máquina ou documentos restritos ao site.

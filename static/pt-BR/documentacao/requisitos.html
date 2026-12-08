@@ -82,7 +82,7 @@
         <dt id="NFR-01"><code>NFR-01</code> · Acessibilidade</dt>
         <dd>Usar a WCAG 2.2 nível AA como alvo e verificar teclado, foco, nomes acessíveis e contraste.</dd>
         <dt id="NFR-02"><code>NFR-02</code> · Implementação estática</dt>
-        <dd>Entregar as páginas com HTML e CSS, usando os controles nativos do navegador.</dd>
+        <dd>Entregar as páginas publicadas em <code>static/</code> com HTML e CSS puros e controles nativos do navegador; a geração e a auditoria estática locais/CI usam apenas Python 3 sem dependências externas (decisão 0023).</dd>
         <dt id="NFR-03"><code>NFR-03</code> · Recursos locais</dt>
         <dd>Usar imagens, ícones e estilos do site e as fontes do sistema.</dd>
         <dt id="NFR-04"><code>NFR-04</code> · Desempenho</dt>
@@ -96,7 +96,7 @@
         <dt id="NFR-09"><code>NFR-09</code> · Privacidade do visitante</dt>
         <dd>Manter a interface sem coleta própria de dados por formulários, cookies ou analytics.</dd>
         <dt id="NFR-10"><code>NFR-10</code> · Manutenção</dt>
-        <dd>Compartilhar a folha de estilos do site e manter as mudanças documentadas.</dd>
+        <dd>Compartilhar a folha estrutural (<code>styles.css</code>) e os tokens visuais (<code>theme.css</code>), centralizar os dados das páginas principais em <code>content/</code>, validar automaticamente no CI e manter as mudanças documentadas.</dd>
         <dt id="NFR-11"><code>NFR-11</code> · Navegadores e celular</dt>
         <dd>Conferir as tarefas principais em navegadores atuais e em dispositivos móveis.</dd>
       </dl>

@@ -37,8 +37,8 @@
     <section class="wrap" id="componentes">
       <h2>Componentes e dados</h2>
       <dl class="project-summary">
-        <dt>Interface</dt><dd>Páginas HTML e uma folha CSS compartilhada (<code>styles.css</code>, com <code>planejamento.css</code> complementar nas páginas de Pendências e Roadmap). Os links e os grupos recolhíveis usam controles nativos do navegador.</dd>
-        <dt>Conteúdo</dt><dd>Currículo, projetos, publicações acadêmicas, galeria e rede. A versão brasileira orienta os fatos comuns à versão em inglês.</dd>
+        <dt>Interface</dt><dd>Páginas HTML e folhas CSS compartilhadas: <code>styles.css</code> (estrutura semântica, acessibilidade e impressão em <code>@layer</code>), <code>theme.css</code> (tokens visuais claro/escuro em <code>@layer theme</code> para personalização) e <code>planejamento.css</code> complementar nas páginas de Pendências e Roadmap. Os links e os grupos recolhíveis usam controles nativos do navegador.</dd>
+        <dt>Conteúdo</dt><dd>Dados estruturados em JSON na pasta <code>content/</code> (<code>locales.json</code>, <code>ui/*.json</code> e <code>profile/*.json</code>), com dados fictícios de exemplo em <code>content/sample/</code> e área de entrada privada em <code>intake/</code> (fora do Git). O núcleo em Python sem dependências (<code>src/</code>) valida os dados e gera <code>index.html</code> e <code>projetos.html</code> em <code>pt-BR</code> e <code>en</code>; a versão brasileira orienta os fatos comuns.</dd>
         <dt>Recursos</dt><dd>As páginas usam imagens, ícones e PDFs locais. Os links externos levam a perfis, demonstrações e publicações.</dd>
       </dl>
     </section>
@@ -56,9 +56,10 @@
     <section class="wrap" id="publicacao">
       <h2>Fluxo de publicação</h2>
       <ol>
-        <li>O Git registra as mudanças nas páginas e nos recursos.</li>
-        <li>O GitHub Actions reúne os arquivos estáticos para publicação.</li>
-        <li>O GitHub Pages disponibiliza o site, que o navegador carrega por HTTPS.</li>
+        <li>O Git registra as mudanças no conteúdo estruturado, nos geradores, nos temas e nas páginas estáticas.</li>
+        <li>Antes da entrega, o comando local <code>python3 -m src.cli serve</code> (ou <code>testar-local.bat</code> no Windows) valida e exibe o site em <code>127.0.0.1</code> com suporte a <code>/portfolio/</code> e <code>404.html</code>.</li>
+        <li>O GitHub Actions executa o job <code>verify</code> (testes unitários, auditoria estática de HTML/tema e checagem de sincronia <code>build --check</code>) antes de reunir somente <code>static/</code> para publicação.</li>
+        <li>O GitHub Pages disponibiliza o site estático, que o navegador carrega por HTTPS.</li>
       </ol>
     </section>
   </main>

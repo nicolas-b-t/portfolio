@@ -41,7 +41,7 @@
 
     <section class="wrap planning-section" id="marcos">
       <h2>Marcos do Git</h2>
-      <p>O levantamento reúne 155 commits de <time datetime="2026-10-08">8 de outubro</time> a <time datetime="2026-11-24">24 de novembro de 2026</time>, até o commit <code>a56af44</code>. Os marcos agrupam as mudanças pela data registrada no Git.</p>
+      <p>O histórico registra marcos de <time datetime="2026-10-08">8 de outubro</time> a <time datetime="2026-12-08">8 de dezembro de 2026</time>. Os agrupamentos anteriores a 24 de novembro reúnem 155 commits até <code>a56af44</code>, complementados pela rodada seguinte até a entrega do template replicável.</p>
 
       <ol class="timeline milestones" role="list">
         <li>
@@ -164,12 +164,22 @@
             </div>
           </article>
         </li>
+
+        <li>
+          <article class="card milestone-content">
+            <p class="meta"><time datetime="2026-11-27">27 nov.</time>–<time datetime="2026-12-08">8 dez.</time></p>
+            <div>
+              <h3>Estudos visuais, arquitetura em Python e template replicável</h3>
+              <p>O projeto publicou seis estudos visuais e o perfil experimental promovido às homes oficiais, isolou os tokens visuais em <code>theme.css</code> (<code>@layer theme</code>), estruturou os dados em <code>content/</code>, adicionou área privada <code>intake/</code>, dados de exemplo em <code>content/sample/</code>, núcleo gerador/auditor em Python sem dependências (<code>src/</code>), verificação bloqueante no CI (PR-10), template reutilizável (PR-11) e prévia local desktop.</p>
+            </div>
+          </article>
+        </li>
       </ol>
     </section>
 
     <section class="wrap planning-section" id="proximos">
       <h2>Próximos passos</h2>
-      <p>Sequência proposta a partir das pendências revisadas em <time datetime="2026-11-24">24/11/2026</time>.</p>
+      <p>Situação atualizada em <time datetime="2026-12-08">08/12/2026</time> após a entrega de <code>PR-10</code> e <code>PR-11</code>.</p>
 
       <ol class="grid roadmap-steps" role="list">
         <li class="card">
@@ -179,16 +189,16 @@
           <p class="task-source"><a href="pendencias.html#revisao-ats">P-01</a> · <a href="pendencias.html#licenca-icones">P-02</a> · <a href="pendencias.html#copia-externa">P-03</a> · <a href="pendencias.html#habilidades">Habilidades</a></p>
         </li>
         <li class="card">
-          <p class="meta">Etapa 2</p>
-          <h3>Validar e automatizar</h3>
-          <p>Registrar os ensaios de acessibilidade, HTML e navegação em celular. Conferir os controles de idioma nas páginas auxiliares e automatizar a validação de HTML, links e idiomas.</p>
-          <p class="task-source"><a href="pendencias.html#ensaios-acessibilidade">P-04</a> · <a href="pendencias.html#validacao-html">P-05</a> · <a href="pendencias.html#ensaio-navegador-celular">P-06</a> · <a href="pendencias.html#verificacoes-automatizadas">P-07</a> · <a href="pendencias.html#espacamento-controles-idioma">P-09</a></p>
+          <p class="meta">Etapa 2 · Em andamento</p>
+          <h3>Validar ensaios manuais</h3>
+          <p>A automação no CI foi concluída (<a href="pendencias.html#verificacoes-automatizadas">PR-10</a>). Restam os ensaios manuais de acessibilidade, validação HTML Living Standard, navegação em celular real e conferência de espaçamento em <code>404.html</code> e <code>wip.html</code>.</p>
+          <p class="task-source"><a href="pendencias.html#ensaios-acessibilidade">P-04</a> · <a href="pendencias.html#validacao-html">P-05</a> · <a href="pendencias.html#ensaio-navegador-celular">P-06</a> · <a href="pendencias.html#espacamento-controles-idioma">P-09</a></p>
         </li>
         <li class="card">
-          <p class="meta">Etapa 3</p>
-          <h3>Preparar o template</h3>
-          <p>Extrair a estrutura reutilizável, incluir conteúdo de exemplo e testar a adaptação e a publicação a partir de uma nova cópia.</p>
-          <p class="task-source"><a href="pendencias.html#template-reutilizavel">P-08</a></p>
+          <p class="meta">Etapa 3 · Concluída</p>
+          <h3>Template replicável</h3>
+          <p>Núcleo em Python sem dependências, dados em <code>content/</code>, área <code>intake/</code>, dados de exemplo em <code>content/sample/</code> e tema isolado em <code>theme.css</code> entregues.</p>
+          <p class="task-source"><a href="pendencias.html#template-reutilizavel">PR-11 (antiga P-08)</a></p>
         </li>
       </ol>
     </section>

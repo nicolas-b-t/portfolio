@@ -790,7 +790,10 @@
           "pt-BR": "QECR C1",
           "en-US": "CEFR C1"
         },
-        "STANAG 6001 nível 3 (Professional)"
+        {
+          "pt-BR": "STANAG 6001 nível 3 (Professional)",
+          "en-US": "STANAG 6001 level 3 (Professional)"
+        }
       ],
       "certificacoes": [
         {

@@ -1,7 +1,7 @@
 # Portfólio de Nicolas Beraldes Tarifa
 
 Currículo, projetos e registros profissionais em duas variantes ativas: português (Brasil) e inglês. As demais variantes estão em preparação.
-O site usa HTML e CSS, sem JavaScript, backend ou etapa de build.
+O site publicado usa HTML e CSS, sem JavaScript ou backend; a geração local e a auditoria estática das páginas principais usam Python 3 sem dependências externas (decisão 0023).
 
 [Site publicado](https://nicolas-b-t.github.io/portfolio/) · [Currículos](docs/curriculos/README.md) · [Documentação](docs/README.md)
 
@@ -62,9 +62,9 @@ A disponibilidade depende do GitHub Pages e não há SLA.
 Depois do push, confira a página publicada, a troca de idioma e uma URL inexistente.
 
 Use pt-BR como base factual e sincronize o conteúdo comum nas variantes ativas.
-Todas as páginas compartilham `static/assets/css/styles.css` (com `planejamento.css` como folha complementar nas páginas de Pendências e Roadmap em `static/pt-BR/documentacao/`).
+Todas as páginas compartilham `static/assets/css/styles.css` (estrutura em `@layer`) e `static/assets/css/theme.css` (`@layer theme` para personalização visual), com `planejamento.css` como folha complementar nas páginas de Pendências e Roadmap em `static/pt-BR/documentacao/`.
 A documentação e os currículos em `docs/` acompanham o repositório, fora do site publicado.
-A base técnica foi arquivada fora do projeto; o catálogo fica em `docs/referencias/repertorio-tecnico-site/`. Os dados pessoais ficam em `dados-pessoais/`, ignorados pelo Git.
+A base técnica foi arquivada fora do projeto; o catálogo fica em `docs/referencias/repertorio-tecnico-site/`. Os dados privados ficam em `dados-pessoais/`, `intake/documentos/*`, `intake/preferencias-visuais.md` e `intake/relatorio-extracao-local.md`, ignorados pelo Git.
 
 O acervo anterior foi preservado fora da árvore ativa.
 Consulte o [registro histórico](docs/historico/historico.md) para recuperar fontes e históricos.

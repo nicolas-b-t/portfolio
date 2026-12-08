@@ -16,6 +16,7 @@ Use esta pasta quando quiser gerar o seu próprio currículo e portfólio sem ed
    - Envie o comando:
      > *"Leia `intake/INSTRUCOES-AGENTE.md`, extraia meus dados de `intake/documentos/`, aplique minhas preferências de `intake/preferencias-visuais.md` e execute todas as validações."*
    - Revise o relatório local gerado pelo agente em `intake/relatorio-extracao-local.md` e o resultado de `git diff` antes de publicar.
+   - Para conferir no navegador ou testar dados de exemplo sem tocar em `static/`, execute `python3 -m src.cli serve` (ou `python3 -m src.cli serve --sample`).
 
 ## O que vai para o Git vs o que fica só na sua máquina
 

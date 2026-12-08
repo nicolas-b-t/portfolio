@@ -34,7 +34,7 @@
 
   <main id="conteudo" tabindex="-1">
     <header class="wrap hero planning-hero">
-      <p class="meta">Prévia experimental · Revisão em <time datetime="2026-11-26">26 de novembro de 2026</time></p>
+      <p class="meta">Prévia experimental · Revisão em <time datetime="2026-12-08">8 de dezembro de 2026</time></p>
       <h1>Gestão de portfólio e documentação técnica</h1>
       <p class="lead">Unifica a visão leve de gestão de portfólio (<span lang="en">tailoring</span>), a documentação técnica do site e a priorização das pendências vigentes em um único ponto experimental.</p>
     </header>
@@ -122,7 +122,7 @@
         <article class="card">
           <p class="meta">Restrições técnicas</p>
           <h3>Arquitetura e requisitos</h3>
-          <p>Define limites de escopo (HTML/CSS puro, sem JavaScript, publicação restrita a <code>static/</code>).</p>
+          <p>Define <code>GLOSSARY.md</code>, dados em <code>content/</code>, entrada privada <code>intake/</code>, gerador Python sem dependências (<code>src/</code>), tema em <code>theme.css</code> e publicação estática em <code>static/</code> sem JavaScript.</p>
           <p class="task-source">Artefatos vigentes: <a href="documentacao/arquitetura.html">Arquitetura</a> e <a href="documentacao/requisitos.html">Requisitos</a>.</p>
         </article>
       </div>
@@ -130,7 +130,7 @@
 
     <section class="wrap planning-section" id="priorizacao" tabindex="-1">
       <h2>Priorização Valor × Complexidade</h2>
-      <p>Classificação experimental das nove pendências técnicas vigentes (<a href="documentacao/pendencias.html#tecnicas">P-01 a P-09</a>) para apoiar a ordem de execução sem alterar a numeração oficial.</p>
+      <p>Classificação experimental das sete pendências técnicas vigentes (<a href="documentacao/pendencias.html#tecnicas">P-01 a P-06 e P-09</a>) para apoiar a ordem de execução sem alterar a numeração oficial. <a href="documentacao/pendencias.html#verificacoes-automatizadas">P-07 (PR-10)</a> e <a href="documentacao/pendencias.html#template-reutilizavel">P-08 (PR-11)</a> já foram concluídas.</p>
 
       <section class="task-group">
         <h3>Vitórias rápidas — Alto valor · Baixa complexidade</h3>
@@ -171,11 +171,6 @@
             <h4><a href="documentacao/pendencias.html#ensaio-navegador-celular">Testar o site em navegador atual e em celular</a></h4>
             <p>Valida comportamento em aparelho físico e registra evidência de largura e versão.</p>
           </article>
-          <article class="card">
-            <p class="meta">P-07 · Alto valor · Alta complexidade</p>
-            <h4><a href="documentacao/pendencias.html#verificacoes-automatizadas">Automatizar as verificações do site</a></h4>
-            <p>Previne regressões de links, HTML e paridade bilíngue a cada alteração publicada no GitHub Actions.</p>
-          </article>
         </div>
       </section>
 
@@ -186,17 +181,6 @@
             <p class="meta">P-03 · Valor médio · Baixa complexidade</p>
             <h4><a href="documentacao/pendencias.html#copia-externa">Manter uma cópia externa da base técnica</a></h4>
             <p>Aumenta resiliência do acervo arquivado sem depender de alterações no código publicado.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="task-group">
-        <h3>Horizonte futuro — Médio/Alto valor · Alta complexidade</h3>
-        <div class="grid">
-          <article class="card">
-            <p class="meta">P-08 · Médio/Alto valor · Alta complexidade</p>
-            <h4><a href="documentacao/pendencias.html#template-reutilizavel">Transformar o site em template reutilizável</a></h4>
-            <p>Requer estabilizar a base bilíngue, remover dados pessoais em cópia de exemplo e documentar adaptação.</p>
           </article>
         </div>
       </section>

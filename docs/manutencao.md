@@ -257,20 +257,20 @@ Não altere os blocos ocultos de extração nem as demais variantes sem decisão
 
 ### Servidor local
 
-Execute na raiz:
+Execute na raiz (no Windows, também funciona por clique duplo em `testar-local.bat` ou no atalho do Desktop):
 
 ```sh
-python3 -m http.server 8001 --bind 127.0.0.1 --directory static
+python3 -m src.cli serve
 ```
 
-Abra `http://127.0.0.1:8001/`.
+Para testar o template com dados fictícios ou regenerar antes de abrir, use `--sample` ou `--rebuild`. O comando abre `http://127.0.0.1:8001/pt-BR/index.html` com suporte a `/portfolio/` e `404.html`.
 Confira links, âncoras, troca de idioma, CSS, favicon e páginas afetadas.
 Para mudanças visuais, confira teclado, foco, contraste, telas pequenas, zoom, temas e impressão.
 Diferencie inspeção de código de ensaio em navegador.
 
 ### Publicação
 
-O workflow `.github/workflows/pages.yml` publica somente `static/` após push em `main`.
+O workflow `.github/workflows/pages.yml` executa o job bloqueante `verify` (`python3 -m unittest -v`, `python3 -m src.cli validate` e `python3 -m src.cli build --check`) antes de publicar somente `static/` após push em `main`.
 No GitHub, a origem de publicação deve ser GitHub Actions.
 As permissões mínimas são `contents: read`, `pages: write` e `id-token: write`.
 
@@ -289,6 +289,7 @@ Não há SLA nem monitoramento contínuo. Incidente: resposta em até um dia.
 
 ### Antes de publicar
 
+- Execute `python3 -m unittest -v`, `python3 -m src.cli validate` e `python3 -m src.cli build --check`.
 - Confira o requisito ou a decisão que autoriza a mudança.
 - Verifique HTML, links internos e âncoras.
 - Confira as variantes afetadas.
@@ -333,11 +334,11 @@ Controles atuais:
 - Apenas o responsável é administrador; alterações na `main` exigem autorização.
 - Workflow com permissões mínimas e ações fixadas por SHA.
 - Nenhum segredo no repositório.
-- `dados-pessoais/` e a base local fora do Git.
+- `dados-pessoais/`, `intake/documentos/*`, `intake/preferencias-visuais.md`, `intake/relatorio-extracao-local.md` e a base local fora do Git.
 - Licença dos ícones preservada.
 - Backups: RAR da v1 e base técnica arquivada em `_arquivo/`. A [cópia externa](../static/pt-BR/documentacao/pendencias.html#copia-externa) está pendente.
 - Página 404 publicada.
-- Transformação do site em template reutilizável planejada ([P-08](../static/pt-BR/documentacao/pendencias.html#template-reutilizavel)).
+- Verificação automatizada no CI e estrutura de template reutilizável entregues ([PR-10](../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas) e [PR-11](../static/pt-BR/documentacao/pendencias.html#template-reutilizavel)).
 - Sem teste de intrusão, análise de dependências ou auditoria externa.
 
 ### Incidente
