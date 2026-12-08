@@ -1,0 +1,160 @@
+{
+  "featured": [
+    {
+      "icon": "code-2",
+      "meta": {
+        "pt-BR": "Projeto fictício · Estático",
+        "en-US": "Fictional project · Static"
+      },
+      "title": {
+        "pt-BR": "Painel de Observabilidade Exemplo",
+        "en-US": "Sample Observability Board"
+      },
+      "href": {
+        "pt-BR": "projetos.html#proj-painel-observabilidade",
+        "en-US": "projetos.html#sample-observability-board"
+      },
+      "summary": {
+        "pt-BR": "Modelo demonstrativo de painel estático para acompanhamento de disponibilidade.",
+        "en-US": "Demonstrative static board model for availability tracking."
+      }
+    }
+  ],
+  "home_categories": [
+    {
+      "id": {
+        "pt-BR": "proj-painel-observabilidade",
+        "en-US": "sample-observability-board"
+      },
+      "icon": "code-2",
+      "title": {
+        "pt-BR": "Automação e operação",
+        "en-US": "Automation and operations"
+      },
+      "href": {
+        "pt-BR": "projetos.html#proj-painel-observabilidade",
+        "en-US": "projetos.html#sample-observability-board"
+      },
+      "link_label": {
+        "pt-BR": "Ver projeto de exemplo",
+        "en-US": "View sample project"
+      }
+    }
+  ],
+  "projetos": [
+    {
+      "id": "proj-painel-observabilidade",
+      "anchor_aliases": [
+        "sample-observability-board"
+      ],
+      "status": "concluido",
+      "icon": "code-2",
+      "meta": {
+        "pt-BR": "Projeto de demonstração",
+        "en-US": "Demonstration project"
+      },
+      "title": {
+        "pt-BR": "Painel de Observabilidade Exemplo",
+        "en-US": "Sample Observability Board"
+      },
+      "href": "https://example.com/painel-observabilidade",
+      "objective": {
+        "pt-BR": "Consolidar verificações simples de disponibilidade em relatórios legíveis.",
+        "en-US": "Consolidate simple availability checks into readable reports."
+      },
+      "contribution": {
+        "pt-BR": "Especificação dos indicadores de exemplo e estruturação da documentação inicial.",
+        "en-US": "Specified sample metrics and structured the initial documentation."
+      },
+      "show_contribution_in_card": true,
+      "outcome": {
+        "pt-BR": "Protótipo estático validado sem dependências externas.",
+        "en-US": "Static prototype validated with zero external dependencies."
+      },
+      "links": [
+        {
+          "href": "https://example.com/repo-exemplo",
+          "label": {
+            "pt-BR": "Repositório de exemplo",
+            "en-US": "Sample repository"
+          }
+        }
+      ],
+      "team_block": null,
+      "summary_label": {
+        "pt-BR": "Práticas e ferramentas",
+        "en-US": "Practices and tools"
+      },
+      "summary_aria": {
+        "pt-BR": "Práticas e ferramentas do painel de exemplo",
+        "en-US": "Practices and tools for the sample board"
+      },
+      "groups": [
+        {
+          "title": {
+            "pt-BR": "Tecnologias",
+            "en-US": "Technologies"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              { "text": "HTML" },
+              { "text": "CSS" },
+              { "text": "Python" }
+            ],
+            "en-US": [
+              { "text": "HTML" },
+              { "text": "CSS" },
+              { "text": "Python" }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "publicacoes": [
+    {
+      "id": "pub-guia-observabilidade",
+      "anchor_aliases": [
+        "sample-observability-guide"
+      ],
+      "status": "publicada",
+      "projeto_id": "proj-painel-observabilidade",
+      "meta": {
+        "pt-BR": "Nota técnica fictícia",
+        "en-US": "Fictional technical note"
+      },
+      "year": "2026",
+      "role": {
+        "pt-BR": "Autoria de exemplo",
+        "en-US": "Sample authorship"
+      },
+      "title": {
+        "pt-BR": "Registro estruturado de incidentes em ambientes acadêmicos (Exemplo)",
+        "en-US": "Structured incident logging in academic environments (Sample)"
+      },
+      "venue_title": "Caderno Técnico Exemplo",
+      "citation_suffix": {
+        "pt-BR": "Editora Exemplo, 2026, p. 1–12.",
+        "en-US": "Example Press, 2026, pp. 1–12."
+      },
+      "summary": {
+        "pt-BR": "Texto fictício para testar a seção de publicações no template.",
+        "en-US": "Fictional text to verify the publications section in the template."
+      },
+      "doi_url": "https://example.com/doi-exemplo",
+      "doi_label": {
+        "pt-BR": "Ler nota de exemplo",
+        "en-US": "Read sample note"
+      },
+      "project_link_label": {
+        "pt-BR": "Conhecer o projeto de exemplo",
+        "en-US": "View the sample project"
+      },
+      "index_link_label": {
+        "pt-BR": "Ver todas as publicações de exemplo",
+        "en-US": "View all sample publications"
+      }
+    }
+  ]
+}

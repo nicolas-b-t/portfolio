@@ -6,7 +6,7 @@ from typing import Any
 
 from src.content import LocaleConfig, ValidatedSite
 from src.render._ats import render_dados_curriculo
-from src.render._layout import esc, format_date, render_footer, render_head, render_lang_switch, render_skill_tag, tr
+from src.render._layout import esc, format_date, render_footer, render_head, render_lang_cert, render_lang_switch, render_skill_tag, tr
 
 
 def _render_overview(site: ValidatedSite, locale: LocaleConfig, ui: dict[str, Any]) -> str:
@@ -280,10 +280,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         for lg in prof["idiomas"]
     )
     cert_cards = "".join(
-        f'<li class="card"><h4>{esc(cert["title"])}{esc(tr(cert["title_suffix"], code))}</h4>'
-        f'<p class="profile-affiliation"><a href="{esc(cert["issuer_url"])}" hreflang="en">{esc(cert["issuer_name"])}</a> · {esc(tr(cert["partner_prefix"], code))} <a href="{esc(cert["partner_url"])}">{esc(cert["partner_name"])}</a></p>'
-        f'<p class="profile-affiliation">{esc(cert["score_breakdown"])}</p>'
-        f'<p class="profile-muted"><time datetime="{esc(cert["date"])}">{format_date(cert["date"], code)}</time> – <time datetime="{esc(cert["expires"])}">{format_date(cert["expires"], code)}</time></p></li>'
+        render_lang_cert(cert, code)
         for lg in prof["idiomas"]
         for cert in lg.get("certificacoes", [])
     )

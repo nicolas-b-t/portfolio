@@ -20,7 +20,7 @@ class SyncResult:
         return not self.changed and not self.missing
 
 
-def render_site(site: ValidatedSite, *, include_projects: bool = False) -> dict[str, str]:
+def render_site(site: ValidatedSite, *, include_projects: bool = True) -> dict[str, str]:
     """Renderiza todas as Variantes ativas de ValidatedSite para dict[rel_path, html]."""
     output: dict[str, str] = {}
     for locale in site.locales:

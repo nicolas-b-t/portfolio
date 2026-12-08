@@ -1,0 +1,345 @@
+{
+  "is_sample": true,
+  "name": "Marina Alves da Silva (Exemplo)",
+  "copyright_year": "2026",
+  "meta_description": {
+    "index": {
+      "pt-BR": "Perfil fictício de demonstração para infraestrutura, automação e análise de sistemas.",
+      "en-US": "Fictional sample profile for infrastructure, automation, and systems analysis."
+    },
+    "projects": {
+      "pt-BR": "Projetos e publicações fictícias de demonstração do template.",
+      "en-US": "Fictional sample projects and publications for the portfolio template."
+    }
+  },
+  "kicker": {
+    "pt-BR": "Portfólio de demonstração",
+    "en-US": "Sample portfolio"
+  },
+  "lead": {
+    "pt-BR": "Analista de sistemas fictícia com foco em automação operacional e observabilidade.",
+    "en-US": "Fictional systems analyst focused on operational automation and observability."
+  },
+  "ats_summary": {
+    "pt-BR": "Perfil demonstrativo fictício para validar geração estática e extração estruturada.",
+    "en-US": "Fictional sample profile to validate static generation and structured extraction."
+  },
+  "currently": {
+    "start": "2025-03",
+    "text": {
+      "pt-BR": "analista de sistemas fictícia na Empresa Horizonte desde",
+      "en-US": "fictional systems analyst at Horizonte Tech since"
+    }
+  },
+  "downloads": {
+    "network_label": {
+      "pt-BR": "Minha rede",
+      "en-US": "My network"
+    },
+    "network_href": "rede.html",
+    "summary_label": {
+      "pt-BR": "Baixar currículo",
+      "en-US": "Download resume"
+    },
+    "files": {
+      "pt-BR": [
+        {
+          "href": "../assets/curriculos/exemplo-pt-BR.pdf",
+          "filename": "exemplo-pt-BR.pdf",
+          "label": "CV de exemplo (PDF)",
+          "primary": true
+        }
+      ],
+      "en-US": [
+        {
+          "href": "../assets/curriculos/exemplo-en-US.pdf",
+          "filename": "exemplo-en-US.pdf",
+          "label": "Sample resume (PDF)",
+          "primary": true
+        }
+      ]
+    }
+  },
+  "ai_notice": {
+    "title": {
+      "pt-BR": "Uso de automação no exemplo",
+      "en-US": "Automation in this sample"
+    },
+    "paragraphs": [
+      {
+        "pt-BR": "Dados fictícios usados para testar a geração de páginas multilíngues.",
+        "en-US": "Fictional data used to verify multilingual static page generation."
+      }
+    ],
+    "quote": {
+      "pt-BR": "“Estrutura clara antes do estilo.”",
+      "en-US": "“Clear structure before styling.”"
+    }
+  },
+  "panel_doors": [
+    {
+      "icon": "briefcase",
+      "section_key": "experience",
+      "title": {
+        "pt-BR": "Experiência",
+        "en-US": "Experience"
+      },
+      "note": {
+        "pt-BR": "Suporte e observabilidade",
+        "en-US": "Support and observability"
+      }
+    },
+    {
+      "icon": "sliders-horizontal",
+      "section_key": "skills",
+      "title": {
+        "pt-BR": "Competências",
+        "en-US": "Skills"
+      },
+      "note": {
+        "pt-BR": "Técnicas e organizacionais",
+        "en-US": "Technical and organizational"
+      }
+    },
+    {
+      "icon": "graduation-cap",
+      "section_key": "education",
+      "title": {
+        "pt-BR": "Formação acadêmica",
+        "en-US": "Education"
+      },
+      "note": {
+        "pt-BR": "Tecnologia em Sistemas · exemplo",
+        "en-US": "Systems Technology · sample"
+      }
+    }
+  ],
+  "panel_chips_title": {
+    "pt-BR": "Competências técnicas",
+    "en-US": "Technical skills"
+  },
+  "panel_chips": [
+    {
+      "icon": "network",
+      "anchor": {
+        "pt-BR": "infraestrutura-redes",
+        "en-US": "infrastructure-networks"
+      },
+      "label": {
+        "pt-BR": "Infraestrutura e redes",
+        "en-US": "Infrastructure and networks"
+      }
+    }
+  ],
+  "development_principles": {
+    "title": {
+      "pt-BR": "Princípios de desenvolvimento",
+      "en-US": "Development principles"
+    },
+    "anchor_id": {
+      "pt-BR": "principios-exemplo",
+      "en-US": "sample-principles"
+    },
+    "text": {
+      "pt-BR": "Validar os dados na entrada antes de publicar qualquer arquivo estático.",
+      "en-US": "Validate input data before publishing any static artifact."
+    }
+  },
+  "experiencias": [
+    {
+      "id": "exp-horizonte",
+      "role": {
+        "pt-BR": "Analista de Operações Júnior",
+        "en-US": "Junior Operations Analyst"
+      },
+      "org": "Horizonte Serviços Digitais (Exemplo)",
+      "org_url": "https://example.com/horizonte",
+      "period": {
+        "start": "2025-03",
+        "end": null
+      },
+      "location": {
+        "pt-BR": "Campinas, SP, Brasil",
+        "en-US": "Campinas, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Monitoramento de serviços internos e documentação de procedimentos.",
+          "en-US": "Monitoring internal services and documenting operational runbooks."
+        }
+      ]
+    },
+    {
+      "id": "exp-estagio-sul",
+      "role": {
+        "pt-BR": "Estagiária de Suporte Técnico",
+        "en-US": "Technical Support Intern"
+      },
+      "org": "Laboratório Sul (Exemplo)",
+      "org_url": null,
+      "period": {
+        "start": "2024-01",
+        "end": "2025-02"
+      },
+      "location": {
+        "pt-BR": "Campinas, SP, Brasil",
+        "en-US": "Campinas, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Atendimento de chamados de rede local e manutenção preventiva de estações.",
+          "en-US": "Handled local network tickets and preventive workstation maintenance."
+        }
+      ]
+    }
+  ],
+  "formacoes": [
+    {
+      "id": "faculdade-horizonte",
+      "institution": "Instituto Tecnológico Exemplo",
+      "institution_url": "https://example.com/instituto",
+      "degree": {
+        "pt-BR": "Tecnologia em Sistemas para Internet",
+        "en-US": "Associate Degree in Internet Systems"
+      },
+      "period": {
+        "start": "2023-02",
+        "end": "2026-12"
+      },
+      "planned": true,
+      "ppc_url": "https://example.com/ppc",
+      "ppc_label": {
+        "pt-BR": "Ementa de exemplo",
+        "en-US": "Sample syllabus"
+      },
+      "contents_title": {
+        "pt-BR": "Disciplinas previstas",
+        "en-US": "Planned coursework"
+      },
+      "contents": [
+        {
+          "group": {
+            "pt-BR": "Infraestrutura e software",
+            "en-US": "Infrastructure and software"
+          },
+          "items": [
+            {
+              "pt-BR": "Redes de computadores",
+              "en-US": "Computer networks"
+            },
+            {
+              "pt-BR": "Engenharia de software",
+              "en-US": "Software engineering"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cursos": [
+    {
+      "id": "curso-linux-exemplo",
+      "title": "Administração Linux Básica (Exemplo)",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Escola Aberta Exemplo",
+          "url": "https://example.com/escola"
+        }
+      ],
+      "hours": 40,
+      "completion_date": "2024-08-10"
+    }
+  ],
+  "licencas": [],
+  "idiomas": [
+    {
+      "id": "idioma-pt-exemplo",
+      "name": {
+        "pt-BR": "Português — nativo",
+        "en-US": "Portuguese — native"
+      },
+      "details": [],
+      "certificacoes": []
+    },
+    {
+      "id": "idioma-en-exemplo",
+      "name": {
+        "pt-BR": "Inglês — intermediário",
+        "en-US": "English — intermediate"
+      },
+      "details": [
+        {
+          "pt-BR": "QECR B2",
+          "en-US": "CEFR B2"
+        }
+      ],
+      "certificacoes": [
+        {
+          "id": "cert-idioma-exemplo",
+          "title": "Certificado Fictício B2",
+          "title_suffix": "",
+          "issuer_name": "Instituto Exemplo",
+          "issuer_url": "https://example.com/cert",
+          "partner_prefix": null,
+          "partner_name": null,
+          "partner_url": null,
+          "score_breakdown": "Leitura e compreensão",
+          "date": "2024-09-15",
+          "expires": null
+        }
+      ]
+    }
+  ],
+  "reconhecimentos": [
+    {
+      "id": "rec-feira-exemplo",
+      "title": {
+        "pt-BR": "Destaque em Mostra Técnica Fictícia",
+        "en-US": "Highlight at Fictional Tech Showcase"
+      },
+      "year": "2025",
+      "note": {
+        "pt-BR": "Painel de monitoramento acadêmico",
+        "en-US": "Academic monitoring dashboard"
+      },
+      "link_href": {
+        "pt-BR": "projetos.html#proj-painel-observabilidade",
+        "en-US": "projetos.html#sample-observability-board"
+      },
+      "link_label": {
+        "pt-BR": "Ver projeto de exemplo",
+        "en-US": "View sample project"
+      }
+    }
+  ],
+  "interesses": [
+    {
+      "icon": "shield-check",
+      "href": "recomendacoes.html",
+      "label": {
+        "pt-BR": "Referências técnicas de exemplo",
+        "en-US": "Sample technical references"
+      }
+    }
+  ],
+  "contatos": [
+    {
+      "id": "contato-email-exemplo",
+      "icon": "mail",
+      "label": {
+        "pt-BR": "E-mail",
+        "en-US": "Email"
+      },
+      "href": "mailto:marina.exemplo@example.com",
+      "display": "marina.exemplo@example.com"
+    },
+    {
+      "id": "contato-github-exemplo",
+      "icon": "github",
+      "label": "GitHub",
+      "href": "https://github.com/example/marina-sample",
+      "display": "github.com/example/marina-sample"
+    }
+  ]
+}

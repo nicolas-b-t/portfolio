@@ -1,0 +1,124 @@
+{
+  "grupos": [
+    {
+      "id": "tecnicas",
+      "icon": "code-2",
+      "title": {
+        "pt-BR": "Competências técnicas (Hard skills)",
+        "en-US": "Technical skills (Hard skills)"
+      },
+      "subgrupos": [
+        {
+          "id": "infraestrutura-redes",
+          "anchor_aliases": {
+            "pt-BR": "infraestrutura-redes",
+            "en-US": "infrastructure-networks"
+          },
+          "title": {
+            "pt-BR": "Infraestrutura e redes",
+            "en-US": "Infrastructure and networks"
+          },
+          "anchors": {
+            "pt-BR": [
+              { "text": "Redes locais" },
+              { "text": "Monitoramento básico" }
+            ],
+            "en-US": [
+              { "text": "Local networks" },
+              { "text": "Basic monitoring" }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              { "text": "Documentação de incidentes" }
+            ],
+            "en-US": [
+              { "text": "Incident documentation" }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [],
+            "en-US": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "organizacionais",
+      "icon": "users-round",
+      "title": {
+        "pt-BR": "Competências organizacionais",
+        "en-US": "Organizational skills"
+      },
+      "subgrupos": [
+        {
+          "id": "comunicacao-equipe",
+          "anchor_aliases": null,
+          "title": {
+            "pt-BR": "Comunicação e documentação",
+            "en-US": "Communication and documentation"
+          },
+          "anchors": {
+            "pt-BR": [
+              { "text": "Atendimento técnico" },
+              { "text": "Registro de procedimentos" }
+            ],
+            "en-US": [
+              { "text": "Technical support" },
+              { "text": "Runbook writing" }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [],
+            "en-US": []
+          }
+        }
+      ]
+    }
+  ],
+  "sfia": [
+    {
+      "code": "ITOP",
+      "name": {
+        "pt-BR": "Operações de infraestrutura",
+        "en-US": "Infrastructure operations"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Monitoramento rotineiro e registro estruturado de incidentes no ambiente de exemplo.",
+        "en-US": "Routine monitoring and structured incident logging in the sample environment."
+      },
+      "evidence_ids": [
+        "exp-horizonte"
+      ]
+    }
+  ],
+  "nice": {
+    "role_summary": {
+      "pt-BR": "Tarefas de demonstração no papel Technical Support.",
+      "en-US": "Sample tasks in the Technical Support role."
+    },
+    "source_url": "https://www.nist.gov/itl/applied-cybersecurity/nice",
+    "source_label": "NICE Framework",
+    "tasks": [
+      {
+        "code": "T0237",
+        "title": {
+          "pt-BR": "Diagnóstico de hardware e software",
+          "en-US": "Troubleshooting hardware and software"
+        },
+        "evidence": {
+          "pt-BR": "Atendimento de chamados e verificação preventiva de estações de trabalho.",
+          "en-US": "Handling tickets and performing preventive workstation checks."
+        },
+        "evidence_ids": [
+          "exp-estagio-sul"
+        ]
+      }
+    ]
+  }
+}

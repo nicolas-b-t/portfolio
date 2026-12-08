@@ -1,0 +1,16 @@
+[
+  {
+    "code": "pt-BR",
+    "dir": "pt-BR",
+    "label": "Português (Brasil)",
+    "active": true,
+    "is_base": true
+  },
+  {
+    "code": "en-US",
+    "dir": "en",
+    "label": "English",
+    "active": true,
+    "is_base": false
+  }
+]
