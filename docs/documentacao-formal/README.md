@@ -1,6 +1,6 @@
 # Documentação formal do projeto
 
-> Índice da documentação formal · versão 1.0 · situação: revisão · base: 445ea45 · revisão: 2026-11-05 · responsável: operador
+> Índice da documentação formal · versão 2.0 · situação: vigente (em adoção incremental) · base: bba5215 · revisão: 2026-12-08 · responsável: operador
 
 Ponto de entrada para pessoas e agentes. Os dois documentos abaixo são a fonte canônica.
 Este arquivo não repete o conteúdo deles; apenas indica onde ler e como conferir.
@@ -8,11 +8,13 @@ Este arquivo não repete o conteúdo deles; apenas indica onde ler e como confer
 ## 1. Ordem de leitura
 
 1. `../../AGENTS.md`: regras que valem para todo o repositório.
-2. `../requisitos.md`: requisitos, pendências e limites.
-3. `../decisoes.md`: decisões de arquitetura.
-4. `../manutencao.md`: operação, publicação e incidente.
-5. `arquitetura.md`: estrutura do site e da publicação.
-6. `processos.md`: processos de mudança, edição de currículo e incidente.
+2. `../../GLOSSARY.md`: glossário da linguagem ubíqua (*Carreira e Publicação do Perfil*).
+3. `../../intake/README.md`: área de entrada replicável para documentos e preferências visuais.
+4. `../requisitos.md`: requisitos, pendências e limites.
+5. `../decisoes.md`: decisões de arquitetura (`0001`–`0023`).
+6. `../manutencao.md`: operação, publicação e incidente.
+7. `arquitetura.md`: estrutura do site, geração estática e publicação.
+8. `processos.md`: processos de mudança, edição de currículo e incidente.
 
 ## 2. Documentos
 
@@ -49,6 +51,8 @@ Verificação manual: abra o arquivo no GitHub e confira a renderização dos 9 
 | Assunto | Fonte canônica |
 | --- | --- |
 | Regras do projeto | [`AGENTS.md`](../../AGENTS.md) |
+| Glossário de domínio | [`GLOSSARY.md`](../../GLOSSARY.md) |
+| Área de entrada do usuário | [`intake/README.md`](../../intake/README.md) |
 | Requisitos e pendências | [`docs/requisitos.md`](../requisitos.md) |
 | Decisões de arquitetura | [`docs/decisoes.md`](../decisoes.md) |
 | Operação e publicação | [`docs/manutencao.md`](../manutencao.md) |
@@ -58,7 +62,7 @@ Verificação manual: abra o arquivo no GitHub e confira a renderização dos 9 
 
 ## 5. Invariantes
 
-- O site é estático. Não adicione JavaScript, formulário, iframe ou etapa de build.
+- O site publicado em `static/` é estático. Não adicione JavaScript, formulário ou iframe; geração e verificação local/CI usam apenas Python 3 stdlib (decisão `0023`).
 - Não altere `static/` sem autorização do responsável.
 - Preserve fatos, datas, locais, cargos e níveis. O vínculo empregatício não é registrado. Não infira o que não está escrito.
 - Um fato ausente é "não confirmado". Registre a lacuna; não invente a fonte.

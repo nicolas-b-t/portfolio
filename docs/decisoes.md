@@ -29,6 +29,7 @@ Uma decisão nova recebe o próximo número. Uma decisão substituída mantém o
 | 0020 | Menu centralizado de páginas experimentais e visão experimental de portfólio | Aceita |
 | 0021 | Unificação de documentação técnica ao portfólio experimental, criação do plano de carreira experimental e aposentadoria das prévias promovidas | Aceita |
 | 0022 | Seis propostas experimentais de estética e organização | Aceita para avaliação |
+| 0023 | Functional Core, Imperative Shell sem dependências, área `intake/` replicável e tema visual substituível (`theme.css`) | Aceita |
 
 ## 0001 — Site estático sem JavaScript
 
@@ -36,6 +37,7 @@ Uma decisão nova recebe o próximo número. Uma decisão substituída mantém o
 **Decisão:** HTML e CSS estáticos; sem JavaScript, formulário, iframe ou rastreador.
 **Consequências:** páginas rápidas, previsíveis e auditáveis; publicação direta de `static/`; sem interatividade, formulário ou analytics.
 **Confirmação:** nenhum `<script>`, `<form>` ou `<iframe>` nas 23 páginas; workflow sem etapa de build.
+**Nota (decisão 0023):** a cláusula *"sem etapa de build"* é parcialmente substituída pela decisão 0023 para a geração local/CI em Python 3 stdlib de `static/`; permanecem vigentes zero JavaScript em produção, zero framework, zero backend e publicação estática restrita a `static/`.
 
 ## 0002 — CSS único compartilhado
 
@@ -43,6 +45,7 @@ Uma decisão nova recebe o próximo número. Uma decisão substituída mantém o
 **Decisão:** um CSS comum em `static/assets/css/styles.css`, referenciado por todas as páginas.
 **Consequências:** uma alteração vale para todas as variantes; uma regressão também afeta todas.
 **Confirmação:** um único arquivo CSS e o mesmo caminho em todas as páginas; conferir impressão, temas e `prefers-reduced-motion`.
+**Nota (decisão 0023):** `static/assets/css/styles.css` permanece como base única compartilhada para estrutura semântica, acessibilidade, cópia ATS e impressão em `@layer`, complementado por `static/assets/css/theme.css` (~60–100 linhas em `@layer theme`) para personalização segura do tema visual.
 
 ## 0003 — Cinco variantes com base em pt-BR
 
@@ -222,3 +225,40 @@ Em 24/11/2026, o responsável aprovou um bloco recolhível abaixo do SFIA nas du
 **Consequências:** esta série é uma experiência apenas em `pt-BR`, seguindo o escopo das prévias existentes. Não modifica as homes oficiais nem seus resumos ocultos. Cada prévia apresenta os dados em HTML semântico e dispensa uma segunda cópia oculta dos mesmos trechos; a cópia estruturada completa continua na página oficial. Tradução, adoção como página principal e eventual consolidação dependem da escolha posterior do responsável. As seis cópias exigem sincronização quando a base factual mudar. As consultas ao Lovable não encontraram modelos ou sistemas de design reutilizáveis; nenhuma geração foi solicitada.
 
 **Verificação:** Chromium 151, sete páginas novas, 56 combinações de largura (320, 390, 768 e 1440 CSS px) e tema; sem transbordamento horizontal. Controles por teclado, links locais, âncoras, downloads e impressão conferidos. HTML-Validate 11.23.0 sem erros no perfil recomendado, com exceção documentada para `role="list"` em listas sem marcadores (preserva semântica no Safari) e regras editoriais de título/espaçamento. Axe-core 4.14.1 sem violações automáticas nos critérios selecionados de WCAG A/AA, nas sete páginas em ambos os temas com detalhes abertos. Esses ensaios não certificam acessibilidade. A captura da home oficial em 1440 px permaneceu idêntica antes e depois. Leitor de tela, Safari, Firefox e dispositivos físicos não foram ensaiados.
+
+## 0023 — Functional Core, Imperative Shell sem dependências, área `intake/` replicável e tema visual substituível (`theme.css`)
+
+**Contexto:** desde a linha de base de 05/11/2026 (24 páginas HTML, 858 linhas de CSS e 8 decisões), o portfólio cresceu para 57 arquivos HTML em `static/` e 3.624 linhas em `static/assets/css/styles.css` (além de 144 linhas em `planejamento.css`). Cada atualização factual passou a exigir sincronização manual em mais de 15 alvos (homes em `pt-BR` e `en`, cópia oculta `#dados-curriculo`, blocos de impressão, perfis experimentais, seis estudos visuais, listas de tags e edições de currículo), enquanto seguiam abertas a automatização de verificações em CI (`P-07`) e a conversão do site em template reutilizável sem dados pessoais (`P-08`).
+
+**Decisão:** adotar arquitetura em perfil **Functional Core, Imperative Shell com Zero Dependências** (`Python 3 stdlib`), somada à área replicável [`intake/`](../intake/README.md) e ao isolamento de **Tema Visual** em `static/assets/css/theme.css`, usando a linguagem ubíqua de [`GLOSSARY.md`](../GLOSSARY.md):
+
+1. **Área de entrada replicável (`intake/`) e dados estruturados com `LocalizedText` (`content/`):**
+   - Manter [`intake/`](../intake/README.md) como **camada anticorrupção (*Anti-Corruption Layer*)** de autoria para `P-08`: o usuário deposita documentos brutos em `intake/documentos/` e preferências opcionais em `intake/preferencias-visuais.md` (ambos ignorados pelo Git via `.gitignore`), e qualquer agente de IA segue [`intake/INSTRUCOES-AGENTE.md`](../intake/INSTRUCOES-AGENTE.md) para extrair apenas fatos comprovados com **Evidências** reais para `content/` e ajustar o estilo apenas em `static/assets/css/theme.css` — sem acoplar LLM ao gerador em `src/`.
+   - Consolidar os dados do `PerfilProfissional` fora de `static/` em **`content/profile/*.json`** usando **`LocalizedText = str | dict[str, str]`** (`str` para termos invariantes como `"Python"`, `"TCP/IP"` ou `"Fatec"`, evitando duplicação; `dict[str, str]` para campos traduzidos, exigindo chave não vazia para cada **Variante** ativa), acompanhado do manifesto declarativo **`content/locales.json`** (`LocaleConfig`: `code` BCP-47 genérico, `dir` em segmento único `^[A-Za-z0-9-]+$`, `active` e `is_base` com `type(v) is bool`, exatamente 1 `is_base=True` ativo, `>= 1` `active=True`, e `code`/`dir` únicos) e **`content/ui/*.json`** apenas para rótulos fixos de interface (~40 chaves planas).
+   - Para reativar uma **Variante** suspensa (`pt-PT`, `es-419` ou `es-ES`) ou adicionar novas **Variantes**, basta criar `content/ui/<locale>.json`, preencher as traduções nos campos `LocalizedText` e marcar `"active": true` em `content/locales.json`, com **zero alteração no código Python**.
+   - Manter `content/sample/` com dados fictícios (`P-08`), com marcação `"is_sample": true` em `content/sample/profile/profile.json` que trafega em `ValidatedSite` e bloqueia fisicamente a gravação em `static/` diretamente em `src/files.py:write_site(...)` (além da exigência de `--out-dir` explícito em `src/cli.py` sempre que `--content-dir` diferir de `content/`).
+   - Definir que [`docs/conteudo-e-fontes.md`](conteudo-e-fontes.md) permanece exclusivamente no contexto **Governança e QA** como registro auditável de procedência e evidências, sem competir como fonte de renderização.
+
+2. **Functional Core em 3 módulos profundos (`src/audit.py`, `src/content/`, `src/render/`) com teto `< 1.000` linhas/arquivo:**
+   - Implementar núcleo e shell exclusivamente com a biblioteca padrão do Python 3 (`dataclasses`, `datetime`, `html`, `json`, `os`, `pathlib`, `re`, `unittest`), com **zero pacotes externos** (`pip` ou `npm`) e **zero imports de I/O** no núcleo, respeitando a meta de **< 400 linhas** por arquivo Python e teto rígido **< 1.000 linhas**.
+   - **`src/audit.py` (autônomo, pronto na Onda 1):** expõe `audit_static_html(html_files, theme_css=None) -> tuple[AuditIssue, ...]` (tupla vazia = aprovado) sem importar `src/content/` nem tipo de erro compartilhado, auditando `1 h1`, landmarks semânticos, integridade estrutural ATS (`#dados-curriculo`, `#dados-projetos`) e blocos SFIA 9 / NICE, contraste WCAG AA (`>= 4.5:1`) em `theme.css` (claro e escuro), e falhando se `html_files` estiver vazio ou sem entradas obrigatórias (`pt-BR/index.html`, `en/index.html`, `404.html`).
+   - **`src/content/` (Onda 2 — pacote com `_models.py` e `_parse.py`):** expõe `parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors` (`len(issues) >= 1`), reunindo `PerfilProfissional`, todas as entidades reais do site (`Experiencia`, `Formacao`, `Projeto` com estados `concluido`/`em_andamento`/`planejado`, `Publicacao` com estados `publicada`/`em_andamento`/`planejada` e vínculo opcional a `Projeto`, `Curso`, `Licenca` aceitando `[]` com seção mantida em estado vazio neutro, `CompetenciaSFIA` e `TarefaNICE` com **Evidências** apontando para `Experiencia`/`Projeto`/`Formacao`/`Publicacao`/`Curso`, `ProficienciaIdioma`, `CertificacaoIdioma`, `Reconhecimento`, `Contato`), VOs (`DateRange` via `datetime.date`, `SfiaLevel` com `type(level) is int`, `SkillTag`), `LocaleConfig`, `is_sample` e lista fechada de URLs (`https://`, `mailto:` ou relativo sem `//`, bloqueando `javascript:`, `data:`, `vbscript:` e `http://` não autorizado).
+   - **`src/render/` (Onda 2 — pacote com `_layout.py`, `_index.py`, `_projects.py`, `_ats.py`):** expõe `render_site(site: ValidatedSite) -> dict[str, str]` (com `html.escape(..., quote=True)` e proibição de `str.format()` sobre strings de `content/`) e `check_sync(expected, actual) -> SyncResult` restrito às chaves gerenciadas; `build` aborta diante de `ContentErrors` ou `tuple[AuditIssue, ...]` não vazia.
+
+3. **Imperative Shell fino (`src/cli.py`, `src/files.py`) — 0 Portas / 0 `Protocol` e escrita atômica:**
+   - **CLI (`src/cli.py`):** comandos `validate`, `build`, `build --check` e flags `--content-dir` e `--out-dir`.
+   - **I/O isolado (`src/files.py`):** único módulo que acessa disco (evitando *import shadowing* do módulo `io` da stdlib), expondo `read_content_bundle`, `read_html_tree` e `write_site(files, out_dir, *, is_sample, protected_dir)` com `encoding="utf-8", newline="\n"`, contenção via `Path.resolve().is_relative_to(allowed_root.resolve())`, rejeição de symlinks e **escrita atômica em 2 fases** (pré-validação total + temporário irmão + `os.replace()`).
+   - **Testes pela interface observável:** `tests/unit/` cruza apenas a interface externa de cada módulo profundo validando resultados observáveis (`< 10 ms`), sem testar helpers internos.
+
+4. **Escopo 80/20 de geração restrito a páginas permanentes (`static/`):**
+   - Gerar estritamente os **4 HTML permanentes** movidos a dados espelhados: `static/{pt-BR,en}/index.html` e `static/{pt-BR,en}/projetos.html`.
+   - Preservar **27 HTML** estáticos (páginas editoriais únicas, documentação e experimentos não promovidos como `perfil-experimental/index.html`), os **26 redirecionamentos** e `docs/listas-de-tags/` fora do gerador, auditando todo o HTML estático via `audit_static_html` no CI (`P-07`) e mantendo zero JS em `static/` (decisão `0007`).
+
+5. **Guarda determinística e gate bloqueante no CI (`build --check` + `needs: verify`):**
+   - Em `.github/workflows/pages.yml`, o job `verify` (`unittest` + `validate` + `build --check` nas fases aplicáveis) atua como dependência obrigatória (`needs: verify`) antes de `upload-pages-artifact`.
+
+6. **Separação Estrutura × Tema Visual (`@layer` em `styles.css` + `static/assets/css/theme.css`):**
+   - Organizar `static/assets/css/styles.css` com `@layer base, components, pages, theme;` mantendo `@media print` e `prefers-reduced-motion` **fora de `@layer`** (*unlayered*), e isolar todos os tokens de **Tema Visual** em `static/assets/css/theme.css`.
+
+**Consequências:** substitui apenas a cláusula *"sem etapa de build"* da decisão `0001` e complementa a decisão `0002` separando estrutura de tema visual, mantendo zero JavaScript em produção, zero framework, zero backend, hospedagem gratuita no GitHub Pages e entrega limpa de `P-07` e `P-08`.
+**Confirmação:** execução por ondas incrementais com `python3 -m unittest`, `python3 -m src.cli validate`, `python3 -m src.cli build --check`, ausência de `<script>`, `<form>` ou `<iframe>` em `static/`, e `git diff --check`.

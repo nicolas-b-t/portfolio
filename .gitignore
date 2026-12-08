@@ -21,3 +21,9 @@ __pycache__/
 # Dados pessoais, cópias privadas e rascunhos, somente locais
 /dados-pessoais/
 *-local/
+
+# Área de entrada do usuário (documentos privados e rascunhos locais fora do Git)
+/intake/documentos/*
+!/intake/documentos/.gitkeep
+/intake/preferencias-visuais.md
+/intake/relatorio-extracao-local.md

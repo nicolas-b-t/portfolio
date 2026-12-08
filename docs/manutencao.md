@@ -1,7 +1,8 @@
 # Manutenção do portfólio
 
 Este é o guia operacional.
-As regras gerais estão em [AGENTS.md](../AGENTS.md).
+As regras gerais estão em [AGENTS.md](../AGENTS.md), a linguagem ubíqua está em [GLOSSARY.md](../GLOSSARY.md) e a área de entrada replicável está em [intake/README.md](../intake/README.md).
+A arquitetura em adoção incremental (ondas 0–3, decisão `0023`) está documentada em [Arquitetura formal](documentacao-formal/arquitetura.md).
 As tarefas em aberto estão em [Pendências](../static/pt-BR/documentacao/pendencias.html).
 O registro histórico está em [Histórico](historico/historico.md).
 
