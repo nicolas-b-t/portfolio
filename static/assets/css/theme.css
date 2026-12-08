@@ -1,0 +1,34 @@
+/* =========================================================
+   Tema Visual - Tokens de cores, tipografia e superficie
+   Camada @layer theme: personalizavel sem alterar HTML, ATS,
+   blocos SFIA/NICE ou regras de impressao em styles.css.
+   ========================================================= */
+
+@layer theme {
+  :root {
+    --bg: #fffdf5;
+    --ink: #0a0a0a;
+    --muted: #4a4a4a;
+    --accent: #2f4bff;
+    --button-text: #ffffff;
+    --panel: #ffffff;
+    --line: 3px;
+    --shadow: 6px 6px 0 var(--ink);
+    --shadow-sm: 4px 4px 0 var(--ink);
+    --gap: 1.5rem;
+    --radius: 0;
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101014;
+      --ink: #f4f4ef;
+      --muted: #b6b6b0;
+      --accent: #8ea2ff;
+      --button-text: #101014;
+      --panel: #18181f;
+    }
+  }
+}

@@ -13,7 +13,20 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Run unit tests
+        run: python3 -m unittest -v
+      - name: Audit static site and theme contrast
+        run: python3 -m src.cli validate
+
   build:
+    needs: verify
     runs-on: ubuntu-latest
     permissions:
       contents: read
