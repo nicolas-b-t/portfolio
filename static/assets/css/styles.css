@@ -2544,6 +2544,19 @@
   .lab-option-text {
     padding: 1.4rem;
   }
+  @media screen {
+    .lab-option {
+      display: grid;
+      grid-template-rows: auto 1fr;
+    }
+    .lab-option-text {
+      display: flex;
+      flex-direction: column;
+    }
+    .lab-open {
+      margin-block-start: auto;
+    }
+  }
   .lab-option-text > p {
     font-size: 0.9rem;
   }
@@ -2574,9 +2587,10 @@
     font-size: 2.4rem;
     font-weight: 500;
     letter-spacing: -0.05em;
-    line-height: 1.05;
+    line-height: 1.15;
     margin-top: 1.5rem;
-    max-width: 100%;
+    max-inline-size: 100%;
+    text-wrap: balance;
   }
   .lab-swatch-line {
     border-top: 1px solid currentColor;
@@ -2631,7 +2645,7 @@
     color: #344329;
   }
   .lab-swatch-campo .lab-swatch-name {
-    font: 700 2rem/1.1 var(--font-mono);
+    font: 700 2rem/1.15 var(--font-mono);
     text-transform: uppercase;
   }
   .lab-page a.lab-swatch-nato {
@@ -2649,7 +2663,7 @@
   .lab-page a.lab-swatch-construtivista {
     background: #a12e22;
     color: #fff4de;
-    border-left: 1rem solid #20201f;
+    border-inline-start: 1rem solid #20201f;
   }
   .lab-swatch-construtivista .lab-swatch-name {
     text-transform: uppercase;
@@ -2823,11 +2837,13 @@
       padding: 2.5rem 0;
     }
   }
-  @media (max-width: 32rem) {
+  @media (max-width: 38rem) {
     .lab-options {
       grid-template-columns: 1fr;
       gap: 1.5rem;
     }
+  }
+  @media (max-width: 32rem) {
     .lab-swatch {
       min-height: 15rem;
     }
@@ -2890,7 +2906,14 @@
     }
 
     .profile-preview:not(.profile-home) .profile-opening-actions .cv-download > summary.btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35em;
       padding-inline-end: calc(0.8rem - 2px);
+    }
+
+    .profile-preview:not(.profile-home) .profile-overview-panel .preview-context {
+      margin-block-start: 0.5rem;
     }
 
     .profile-opening-actions .cv-download-options {
@@ -2958,6 +2981,10 @@
       margin-bottom: 0.25rem;
     }
 
+    .profile-preview:not(.profile-home) .profile-panel :is(h2, h3) {
+      text-wrap: balance;
+    }
+
     .profile-panel > :last-child,
     .profile-rows > li > :last-child {
       margin-bottom: 0;
@@ -3019,6 +3046,13 @@
     .profile-activities > summary {
       color: var(--accent);
       font-weight: 650;
+    }
+
+    .profile-preview:not(.profile-home) .profile-activities > summary {
+      inline-size: fit-content;
+      max-inline-size: 100%;
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
     }
 
     .profile-expand-list > summary {
@@ -3256,6 +3290,27 @@
       font-family: var(--font-sans);
       font-size: 0.78125rem;
       padding-inline: 0.35rem;
+    }
+  }
+
+  @media screen {
+    .profile-preview:not(.profile-home) .section-shortcuts-wrap a {
+      flex: 0 1 auto;
+      font-size: 0.875rem;
+    }
+  }
+
+  @media screen and (max-width: 35rem) {
+    html:has(body.profile-preview:not(.profile-home) > .section-shortcuts-wrap) {
+      scroll-padding-block-start: 0;
+    }
+
+    .profile-preview:not(.profile-home) > .section-shortcuts-wrap {
+      position: static;
+    }
+
+    .profile-preview:not(.profile-home) .profile-panel {
+      padding-inline: 0;
     }
   }
 }
