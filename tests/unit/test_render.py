@@ -1,0 +1,60 @@
+"""Testes unitários do renderizador puro e verificação de sincronia (src/render)."""
+
+from __future__ import annotations
+
+from copy import deepcopy
+from pathlib import Path
+import unittest
+
+from src.content import ValidatedSite, parse_site
+from src.files import read_content_bundle
+from src.render import check_sync, render_site
+
+CONTENT_DIR = Path(__file__).resolve().parents[2] / "content"
+
+
+class RenderTests(unittest.TestCase):
+    def setUp(self) -> None:
+        bundle = read_content_bundle(CONTENT_DIR)
+        parsed = parse_site(bundle)
+        assert isinstance(parsed, ValidatedSite)
+        self.site = parsed
+
+    def test_render_index_renders_active_locales_and_escapes_html(self) -> None:
+        modified_profile = deepcopy(self.site.profile_raw)
+        modified_profile["name"] = 'Ana <script>alert("x")</script>'
+        modified_site = ValidatedSite(
+            is_sample=self.site.is_sample,
+            locales=self.site.locales,
+            ui_texts=self.site.ui_texts,
+            profile_raw=modified_profile,
+            skills_raw=self.site.skills_raw,
+            projects_raw=self.site.projects_raw,
+            perfil=self.site.perfil,
+        )
+        rendered = render_site(modified_site, include_projects=False)
+        self.assertEqual(set(rendered.keys()), {"pt-BR/index.html", "en/index.html"})
+        pt_html = rendered["pt-BR/index.html"]
+        self.assertIn('id="licencas-e-certificacoes"', pt_html)
+        self.assertIn('id="dados-curriculo"', pt_html)
+        self.assertNotIn("<script>", pt_html)
+        self.assertIn("Ana &lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;", pt_html)
+
+    def test_check_sync_ignores_manual_files_and_flags_drift(self) -> None:
+        rendered = render_site(self.site, include_projects=False)
+        actual = dict(rendered)
+        actual["404.html"] = "<h1>404</h1>"
+        actual["pt-BR/documentacao/guia-sistema.html"] = "<h1>Manual</h1>"
+        self.assertTrue(check_sync(rendered, actual).is_clean)
+
+        drifted = dict(actual)
+        drifted["pt-BR/index.html"] += "\n<!-- alterado -->"
+        del drifted["en/index.html"]
+        sync = check_sync(rendered, drifted)
+        self.assertFalse(sync.is_clean)
+        self.assertEqual(sync.changed, ("pt-BR/index.html",))
+        self.assertEqual(sync.missing, ("en/index.html",))
+
+
+if __name__ == "__main__":
+    unittest.main()

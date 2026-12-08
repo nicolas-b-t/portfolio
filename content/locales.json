@@ -1,0 +1,37 @@
+[
+  {
+    "code": "pt-BR",
+    "dir": "pt-BR",
+    "label": "Português (Brasil)",
+    "active": true,
+    "is_base": true
+  },
+  {
+    "code": "en-US",
+    "dir": "en",
+    "label": "English",
+    "active": true,
+    "is_base": false
+  },
+  {
+    "code": "pt-PT",
+    "dir": "pt-PT",
+    "label": "Português (Portugal)",
+    "active": false,
+    "is_base": false
+  },
+  {
+    "code": "es-419",
+    "dir": "es-419",
+    "label": "Español (América Latina)",
+    "active": false,
+    "is_base": false
+  },
+  {
+    "code": "es-ES",
+    "dir": "es-ES",
+    "label": "Español (España)",
+    "active": false,
+    "is_base": false
+  }
+]

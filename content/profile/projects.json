@@ -1,0 +1,1055 @@
+{
+  "featured": [
+    {
+      "icon": "code-2",
+      "meta": {
+        "pt-BR": "Código aberto · Node.js",
+        "en-US": "Open source · Node.js"
+      },
+      "title": "AI-agents_workbench",
+      "href": "projetos.html#ai-agents-workbench",
+      "summary": {
+        "pt-BR": "Ambiente portátil para configurar agentes de programação com IA. Reúne regras, skills e servidores MCP, com instalação guiada no navegador.",
+        "en-US": "A portable workspace for configuring AI coding agents. It brings together rules, skills, and MCP servers, with guided setup in the browser."
+      }
+    },
+    {
+      "icon": "building-2",
+      "meta": {
+        "pt-BR": "Pesquisa acadêmica · SaaS em desenvolvimento",
+        "en-US": "Academic research · SaaS in development"
+      },
+      "title": "SGCS — Sistema de Gestão de Chamados para Síndicos",
+      "href": {
+        "pt-BR": "projetos.html#proximos-projetos",
+        "en-US": "projetos.html#upcoming-projects"
+      },
+      "summary": {
+        "pt-BR": "A equipe da Fatec Franco da Rocha desenvolveu um protótipo funcional para a gestão de chamados condominiais.",
+        "en-US": "The Fatec Franco da Rocha team developed a working prototype for handling condominium service requests."
+      }
+    }
+  ],
+  "home_categories": [
+    {
+      "id": {
+        "pt-BR": "portfolio-pessoal",
+        "en-US": "personal-portfolio"
+      },
+      "icon": "code-2",
+      "title": {
+        "pt-BR": "Desenvolvimento web",
+        "en-US": "Web development"
+      },
+      "href": {
+        "pt-BR": "projetos.html#portfolio-pessoal",
+        "en-US": "projetos.html#personal-portfolio"
+      },
+      "link_label": {
+        "pt-BR": "Ver projetos de desenvolvimento web",
+        "en-US": "View web development projects"
+      }
+    },
+    {
+      "id": null,
+      "icon": "wrench",
+      "title": {
+        "pt-BR": "Ferramentas para desenvolvimento com IA",
+        "en-US": "AI developer tools"
+      },
+      "href": "projetos.html#ai-agents-workbench",
+      "link_label": {
+        "pt-BR": "Ver AI-agents_workbench",
+        "en-US": "View AI-agents_workbench"
+      }
+    },
+    {
+      "id": {
+        "pt-BR": "proximos-projetos",
+        "en-US": "upcoming-projects"
+      },
+      "icon": "building-2",
+      "title": {
+        "pt-BR": "Sistemas de gestão",
+        "en-US": "Management systems"
+      },
+      "href": {
+        "pt-BR": "projetos.html#proximos-projetos",
+        "en-US": "projetos.html#upcoming-projects"
+      },
+      "link_label": {
+        "pt-BR": "Ver projetos de sistemas de gestão",
+        "en-US": "View management systems projects"
+      }
+    },
+    {
+      "id": null,
+      "icon": "book-open",
+      "title": {
+        "pt-BR": "Pesquisa acadêmica e publicações",
+        "en-US": "Academic research and publications"
+      },
+      "href": {
+        "pt-BR": "projetos.html#publicacoes",
+        "en-US": "projetos.html#publications"
+      },
+      "link_label": {
+        "pt-BR": "Ver pesquisas e publicações",
+        "en-US": "View research and publications"
+      }
+    }
+  ],
+  "projetos": [
+    {
+      "id": "portfolio-pessoal",
+      "anchor_aliases": [
+        "personal-portfolio"
+      ],
+      "status": "concluido",
+      "icon": "code-2",
+      "meta": {
+        "pt-BR": "Projeto pessoal",
+        "en-US": "Personal project"
+      },
+      "title": {
+        "pt-BR": "Este portfólio",
+        "en-US": "This portfolio"
+      },
+      "href": "index.html",
+      "objective": {
+        "pt-BR": "Reunir currículo, projetos e produção acadêmica em um site pessoal.",
+        "en-US": "Bring together my resume, projects, and academic work on a personal website."
+      },
+      "contribution": {
+        "pt-BR": "Defini o escopo e coordenei os agentes de IA na implementação em HTML e CSS. Revisei o trabalho com foco em desempenho e acessibilidade.",
+        "en-US": "I defined the scope and orchestrated the work of the AI agents that implemented the site in HTML and CSS. I reviewed the changes for performance and accessibility."
+      },
+      "show_contribution_in_card": true,
+      "outcome": {
+        "pt-BR": "Site em português e inglês, com temas claro e escuro, impressão e publicação automatizada no GitHub Pages.",
+        "en-US": "The site is available in Portuguese and English, with light and dark themes and print styles. GitHub Actions automates publishing to GitHub Pages."
+      },
+      "links": [
+        {
+          "href": "https://github.com/nicolas-b-t/portfolio",
+          "label": {
+            "pt-BR": "Código deste portfólio",
+            "en-US": "Source code for this portfolio"
+          }
+        }
+      ],
+      "team_block": null,
+      "summary_label": {
+        "pt-BR": "Práticas e ferramentas",
+        "en-US": "Practices and tools"
+      },
+      "summary_aria": {
+        "pt-BR": "Práticas e ferramentas do portfólio",
+        "en-US": "Practices and tools for this portfolio"
+      },
+      "groups": [
+        {
+          "title": {
+            "pt-BR": "Palavras-chave",
+            "en-US": "Keywords"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Portfólio profissional"
+              },
+              {
+                "text": "Acessibilidade web"
+              },
+              {
+                "text": "HTML e CSS"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Professional portfolio"
+              },
+              {
+                "text": "Web accessibility"
+              },
+              {
+                "text": "HTML and CSS"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Tecnologias",
+            "en-US": "Technologies"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "HTML"
+              },
+              {
+                "text": "CSS"
+              },
+              {
+                "text": "Git"
+              },
+              {
+                "text": "GitHub"
+              },
+              {
+                "text": "GitHub Actions"
+              },
+              {
+                "text": "GitHub Pages"
+              },
+              {
+                "text": "Lucide Icons",
+                "lang": "en"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "HTML"
+              },
+              {
+                "text": "CSS"
+              },
+              {
+                "text": "Git"
+              },
+              {
+                "text": "GitHub"
+              },
+              {
+                "text": "GitHub Actions"
+              },
+              {
+                "text": "GitHub Pages"
+              },
+              {
+                "text": "Lucide Icons"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Desenvolvimento e qualidade",
+            "en-US": "Development and quality"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Desenvolvimento com agentes de IA"
+              },
+              {
+                "text": "Documentação técnica"
+              },
+              {
+                "text": "Acessibilidade web"
+              },
+              {
+                "text": "WCAG",
+                "abbr_title": "Web Content Accessibility Guidelines"
+              },
+              {
+                "text": "Design responsivo"
+              },
+              {
+                "text": "Otimização de desempenho"
+              },
+              {
+                "text": "Otimização de imagens"
+              },
+              {
+                "text": "Otimização para ATS",
+                "abbr_title": "Applicant Tracking System"
+              },
+              {
+                "text": "Sites multilíngues"
+              },
+              {
+                "text": "Testes de interface"
+              },
+              {
+                "text": "Validação HTML"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Development with AI agents"
+              },
+              {
+                "text": "Technical documentation"
+              },
+              {
+                "text": "Web accessibility"
+              },
+              {
+                "text": "WCAG",
+                "abbr_title": "Web Content Accessibility Guidelines"
+              },
+              {
+                "text": "Responsive design"
+              },
+              {
+                "text": "Performance optimization"
+              },
+              {
+                "text": "Image optimization"
+              },
+              {
+                "text": "ATS optimization"
+              },
+              {
+                "text": "Multilingual websites"
+              },
+              {
+                "text": "Interface testing"
+              },
+              {
+                "text": "HTML validation"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Gestão e colaboração",
+            "en-US": "Management and collaboration"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Gestão de escopo"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Scope management"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai-agents-workbench",
+      "anchor_aliases": [],
+      "status": "concluido",
+      "icon": "code-2",
+      "meta": {
+        "pt-BR": "Código aberto · Node.js",
+        "en-US": "Open source · Node.js"
+      },
+      "title": "AI-agents_workbench",
+      "href": "https://github.com/nicolas-b-t/AI-agents_workbench",
+      "objective": {
+        "pt-BR": "Manter regras, skills, perfis de agentes e servidores locais do Model Context Protocol (MCP) em uma base reutilizável para diferentes ferramentas de programação com IA.",
+        "en-US": "Maintain rules, skills, agent profiles, and local Model Context Protocol (MCP) servers in one reusable workspace for different AI coding tools."
+      },
+      "contribution": {
+        "pt-BR": "Desenvolvi e mantive a arquitetura modular e o instalador local de código aberto.",
+        "en-US": "Developed and maintained the open-source modular workspace and local installer."
+      },
+      "show_contribution_in_card": false,
+      "outcome": {
+        "pt-BR": "Gera configurações para Codex, Claude Code, OpenCode, Antigravity, DeepSeek Harness e ChatGPT. O instalador visual roda localmente, detecta o ambiente e permite escolher o destino e as ferramentas.",
+        "en-US": "Generates configurations for Codex, Claude Code, OpenCode, Antigravity, DeepSeek Harness, and ChatGPT. The visual installer runs locally, detects the environment, and lets users choose the destination and tools."
+      },
+      "links": [
+        {
+          "href": "https://github.com/nicolas-b-t/AI-agents_workbench/blob/main/docs/guides/installer.md",
+          "label": {
+            "pt-BR": "Guia de instalação",
+            "en-US": "Installation guide"
+          }
+        }
+      ],
+      "team_block": null,
+      "summary_label": {
+        "pt-BR": "Práticas e ferramentas",
+        "en-US": "Practices and tools"
+      },
+      "summary_aria": {
+        "pt-BR": "",
+        "en-US": ""
+      },
+      "groups": []
+    },
+    {
+      "id": "optigrow",
+      "anchor_aliases": [],
+      "status": "concluido",
+      "icon": "globe",
+      "meta": {
+        "pt-BR": "Ferramenta de marketing para óticas · Portugal",
+        "en-US": "Marketing tool for optical stores · Portugal"
+      },
+      "title": "Optigrow",
+      "href": "https://optigrow.vercel.app/",
+      "objective": {
+        "pt-BR": "Entender o mercado digital de óticas da região do Porto.",
+        "en-US": "Understand the digital market for optical stores in the Porto area."
+      },
+      "contribution": {
+        "pt-BR": "Pesquisei o mercado e desenvolvi o produto com Rodrigo Nascimento, na nossa primeira parceria.",
+        "en-US": "I collaborated with Rodrigo Nascimento on market research and product development. It was our first project together."
+      },
+      "show_contribution_in_card": true,
+      "outcome": {
+        "pt-BR": "Criamos uma ferramenta de marketing e tecnologia para óticas da região do Porto.",
+        "en-US": "We created a marketing and technology tool for optical stores in the Porto area."
+      },
+      "links": [
+        {
+          "href": "https://github.com/RodrigoNKC/optigrow",
+          "label": {
+            "pt-BR": "Repositório privado do Optigrow",
+            "en-US": "Optigrow private repository"
+          }
+        },
+        {
+          "href": "rede.html#rodrigo-nascimento",
+          "label": {
+            "pt-BR": "Conhecer Rodrigo Nascimento",
+            "en-US": "Meet Rodrigo Nascimento"
+          }
+        }
+      ],
+      "team_block": null,
+      "summary_label": {
+        "pt-BR": "Práticas e ferramentas",
+        "en-US": "Practices and tools"
+      },
+      "summary_aria": {
+        "pt-BR": "Práticas e ferramentas do Optigrow",
+        "en-US": "Practices and tools for Optigrow"
+      },
+      "groups": [
+        {
+          "title": {
+            "pt-BR": "Palavras-chave",
+            "en-US": "Keywords"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Marketing digital"
+              },
+              {
+                "text": "Óticas"
+              },
+              {
+                "text": "Pesquisa de mercado"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Digital marketing"
+              },
+              {
+                "text": "Optical stores"
+              },
+              {
+                "text": "Market research"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Tecnologias",
+            "en-US": "Technologies"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Google AI Studio"
+              },
+              {
+                "text": "Supabase"
+              },
+              {
+                "text": "Vercel"
+              },
+              {
+                "text": "GitHub"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Google AI Studio"
+              },
+              {
+                "text": "Supabase"
+              },
+              {
+                "text": "Vercel"
+              },
+              {
+                "text": "GitHub"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Desenvolvimento e qualidade",
+            "en-US": "Development and quality"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Documentação técnica"
+              },
+              {
+                "text": "Formulários web"
+              },
+              {
+                "text": "Preparação de infraestrutura"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Technical documentation"
+              },
+              {
+                "text": "Web forms"
+              },
+              {
+                "text": "Infrastructure preparation"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Gestão e pesquisa",
+            "en-US": "Management and research"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Desenvolvimento colaborativo"
+              },
+              {
+                "text": "Pesquisa de mercado"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Collaborative development"
+              },
+              {
+                "text": "Market research"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "proximos-projetos",
+      "anchor_aliases": [
+        "sgcs",
+        "upcoming-projects"
+      ],
+      "status": "em_andamento",
+      "icon": "building-2",
+      "meta": {
+        "pt-BR": "Pesquisa acadêmica · SaaS em desenvolvimento",
+        "en-US": "Academic research · SaaS in development"
+      },
+      "title": "SGCS — Sistema de Gestão de Chamados para Síndicos",
+      "href": "https://sgcs-seven.vercel.app/",
+      "objective": {
+        "pt-BR": "Facilitar o registro, a classificação e o acompanhamento de chamados por síndicos profissionais.",
+        "en-US": "Give professional condominium managers a simple, accessible way to log, classify, and track service requests."
+      },
+      "contribution": {
+        "pt-BR": "Gerenciei o projeto, coordenei a equipe e acompanhei prazos e entregas. Administrei e integrei as ferramentas de trabalho.",
+        "en-US": "I managed the project, coordinated the team, and tracked the schedule and deliverables. I administered and integrated the project tools."
+      },
+      "show_contribution_in_card": true,
+      "outcome": {
+        "pt-BR": "A equipe da Fatec Franco da Rocha desenvolveu um protótipo funcional. O trabalho recebeu menção honrosa no VI SIMBAJU, em 2026.",
+        "en-US": "Our team at Fatec Franco da Rocha developed a working prototype for condominium service request management. The project received an honorable mention at VI SIMBAJU in 2026. The software-as-a-service (SaaS) product is in development."
+      },
+      "links": [
+        {
+          "href": {
+            "pt-BR": "#publicacao-sgcs",
+            "en-US": "#sgcs-publication"
+          },
+          "label": {
+            "pt-BR": "Ler sobre o estudo de caso do SGCS",
+            "en-US": "View the SGCS case study"
+          }
+        }
+      ],
+      "team_block": {
+        "title": {
+          "pt-BR": "Equipe do trabalho premiado no VI SIMBAJU",
+          "en-US": "Award-winning project team at VI SIMBAJU"
+        },
+        "members": [
+          {
+            "name": "Ismael Jackson Barbosa Silveira",
+            "href": "rede.html#ismael-jackson"
+          },
+          {
+            "name": "Rikelme Fernandes Lopes",
+            "href": "rede.html#rikelme-fernandes-lopes"
+          },
+          {
+            "name": "Miller de Souza Reis",
+            "href": null
+          },
+          {
+            "name": "Nicolas Beraldes Tarifa",
+            "href": null
+          },
+          {
+            "name": "Rodrigo do Nascimento Kussano Carneiro",
+            "href": "rede.html#rodrigo-nascimento"
+          }
+        ],
+        "profiles_aria": {
+          "pt-BR": "Perfis públicos de Nicolas Beraldes Tarifa",
+          "en-US": "Public profiles for Nicolas Beraldes Tarifa"
+        },
+        "profiles": [
+          {
+            "href": "https://lattes.cnpq.br/1293729943180703",
+            "label": {
+              "pt-BR": "Lattes de Nicolas Beraldes Tarifa",
+              "en-US": "Nicolas Beraldes Tarifa’s Lattes CV"
+            }
+          },
+          {
+            "href": "https://www.linkedin.com/in/nicolas-t-a1ab74321/",
+            "label": {
+              "pt-BR": "LinkedIn de Nicolas Beraldes Tarifa",
+              "en-US": "Nicolas Beraldes Tarifa’s LinkedIn"
+            }
+          }
+        ]
+      },
+      "summary_label": {
+        "pt-BR": "Práticas, ferramentas e créditos",
+        "en-US": "Practices and tools"
+      },
+      "summary_aria": {
+        "pt-BR": "Práticas, ferramentas e créditos do SGCS",
+        "en-US": "Practices and tools for SGCS"
+      },
+      "groups": [
+        {
+          "title": {
+            "pt-BR": "Palavras-chave",
+            "en-US": "Keywords"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Gestão condominial"
+              },
+              {
+                "text": "Gestão de chamados"
+              },
+              {
+                "text": "Prototipação low-code"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Condominium management"
+              },
+              {
+                "text": "Service request management"
+              },
+              {
+                "text": "Low-code prototyping"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Tecnologias de desenvolvimento",
+            "en-US": "Development technologies"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Google AI Studio"
+              },
+              {
+                "text": "Firebase"
+              },
+              {
+                "text": "Vercel"
+              },
+              {
+                "text": "GitHub"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Google AI Studio"
+              },
+              {
+                "text": "Firebase"
+              },
+              {
+                "text": "Vercel"
+              },
+              {
+                "text": "GitHub"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Desenvolvimento de software",
+            "en-US": "Software development"
+          },
+          "note": {
+            "pt-BR": "A equipe levantou os requisitos funcionais e não funcionais do sistema.",
+            "en-US": null,
+            "link_href": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476659",
+            "link_label": {
+              "pt-BR": "PL 4739/2024",
+              "en-US": "under discussion in Brazil’s National Congress"
+            }
+          },
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Engenharia de software"
+              },
+              {
+                "text": "Modelagem de processos"
+              },
+              {
+                "text": "Documentação técnica"
+              },
+              {
+                "text": "Prototipação"
+              },
+              {
+                "text": "Avaliação de ferramentas"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Software engineering"
+              },
+              {
+                "text": "Requirements engineering"
+              },
+              {
+                "text": "Requirements elicitation"
+              },
+              {
+                "text": "Functional requirements"
+              },
+              {
+                "text": "Nonfunctional requirements"
+              },
+              {
+                "text": "Process modeling"
+              },
+              {
+                "text": "Technical documentation"
+              },
+              {
+                "text": "Prototyping"
+              },
+              {
+                "text": "Tool evaluation"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Pesquisa acadêmica",
+            "en-US": "Academic research"
+          },
+          "note": {
+            "pt-BR": "A pesquisa também considera a proposta de regulamentação da atividade de síndico profissional (PL 4739/2024).",
+            "en-US": null,
+            "link_href": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2476659",
+            "link_label": {
+              "pt-BR": "PL 4739/2024",
+              "en-US": "under discussion in Brazil’s National Congress"
+            }
+          },
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Pesquisa aplicada"
+              },
+              {
+                "text": "Pesquisa bibliográfica"
+              },
+              {
+                "text": "Estudo de caso"
+              },
+              {
+                "text": "Estudo de campo"
+              },
+              {
+                "text": "Entrevistas"
+              },
+              {
+                "text": "Questionários"
+              },
+              {
+                "text": "Análise de dados qualitativos"
+              },
+              {
+                "text": "Análise de conteúdo"
+              },
+              {
+                "text": "Diagrama de Ishikawa"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Applied research"
+              },
+              {
+                "text": "Literature research"
+              },
+              {
+                "text": "Case study"
+              },
+              {
+                "text": "Field study"
+              },
+              {
+                "text": "Interviews"
+              },
+              {
+                "text": "Questionnaires"
+              },
+              {
+                "text": "Qualitative data analysis"
+              },
+              {
+                "text": "Content analysis"
+              },
+              {
+                "text": "Ishikawa diagram"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Pesquisa de mercado",
+            "en-US": "Market research"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Pesquisa de mercado"
+              },
+              {
+                "text": "Definição de personas"
+              },
+              {
+                "text": "Mapa de empatia"
+              },
+              {
+                "text": "Análise de necessidades"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Market research"
+              },
+              {
+                "text": "Persona definition"
+              },
+              {
+                "text": "Empathy map"
+              },
+              {
+                "text": "Needs analysis"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Gestão e colaboração",
+            "en-US": "Management and collaboration"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Gestão de projetos"
+              },
+              {
+                "text": "Planejamento de atividades"
+              },
+              {
+                "text": "Gestão de escopo"
+              },
+              {
+                "text": "Integração de ferramentas"
+              },
+              {
+                "text": "Desenvolvimento colaborativo"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Project management"
+              },
+              {
+                "text": "Activity planning"
+              },
+              {
+                "text": "Scope management"
+              },
+              {
+                "text": "Team leadership"
+              },
+              {
+                "text": "Deliverable management"
+              },
+              {
+                "text": "Tool integration"
+              },
+              {
+                "text": "Collaborative development"
+              }
+            ]
+          }
+        },
+        {
+          "title": {
+            "pt-BR": "Ferramentas de gestão e pesquisa",
+            "en-US": "Management and research tools"
+          },
+          "note": null,
+          "items": {
+            "pt-BR": [
+              {
+                "text": "Google Drive"
+              },
+              {
+                "text": "Microsoft Word"
+              },
+              {
+                "text": "Microsoft Teams"
+              },
+              {
+                "text": "Trello"
+              },
+              {
+                "text": "Google Acadêmico"
+              },
+              {
+                "text": "ResearchGate"
+              },
+              {
+                "text": "WhatsApp"
+              },
+              {
+                "text": "Canva"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Google Drive"
+              },
+              {
+                "text": "Microsoft Word"
+              },
+              {
+                "text": "Microsoft Teams"
+              },
+              {
+                "text": "Trello"
+              },
+              {
+                "text": "Google Scholar"
+              },
+              {
+                "text": "ResearchGate"
+              },
+              {
+                "text": "WhatsApp"
+              },
+              {
+                "text": "Canva"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "publicacoes": [
+    {
+      "id": "publicacao-sgcs",
+      "anchor_aliases": [
+        "sgcs-publication"
+      ],
+      "status": "publicada",
+      "projeto_id": "proximos-projetos",
+      "meta": {
+        "pt-BR": "Capítulo de livro",
+        "en-US": "Book chapter"
+      },
+      "year": "2026",
+      "role": {
+        "pt-BR": "Coautoria",
+        "en-US": "Coauthored"
+      },
+      "title": "Gestão condominial com síndico profissional em múltiplos condomínios: estudo de caso sobre comunicação e atendimento de chamados",
+      "venue_title": "Ciências Humanas, Sociais e Sociais Aplicadas: Pesquisas e Estudos",
+      "citation_suffix": {
+        "pt-BR": "Aurum Editora, 2026, capítulo 39, p. 550–571.",
+        "en-US": "Aurum Editora, 2026, chapter 39, pp. 550–571."
+      },
+      "summary": {
+        "pt-BR": "A equipe estudou como síndicos e moradores registram e acompanham chamados. Usou entrevistas e questionários para identificar necessidades e definir os requisitos do protótipo do SGCS.",
+        "en-US": "The team studied how condominium managers and residents log and track service requests. Interviews and questionnaires helped identify user needs and define the requirements for the SGCS prototype."
+      },
+      "doi_url": "https://doi.org/10.63330/aurumpub.069-039",
+      "doi_label": {
+        "pt-BR": "Ler capítulo publicado",
+        "en-US": "Read the published chapter in Portuguese"
+      },
+      "project_link_label": {
+        "pt-BR": "Conhecer o protótipo SGCS",
+        "en-US": "View the SGCS prototype"
+      },
+      "index_link_label": {
+        "pt-BR": "Ver todas as pesquisas e publicações",
+        "en-US": "View all research and publications"
+      }
+    }
+  ]
+}

@@ -24,6 +24,8 @@ jobs:
         run: python3 -m unittest -v
       - name: Audit static site and theme contrast
         run: python3 -m src.cli validate
+      - name: Check generated static files
+        run: python3 -m src.cli build --check
 
   build:
     needs: verify

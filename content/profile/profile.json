@@ -1,0 +1,894 @@
+{
+  "is_sample": false,
+  "name": "Nicolas Beraldes Tarifa",
+  "copyright_year": "2026",
+  "meta_description": {
+    "index": {
+      "pt-BR": "Trabalho com tecnologia e curso Gestão da Tecnologia da Informação. Já atuei em suporte, redes e comércio eletrônico e hoje também desenvolvo projetos de software.",
+      "en-US": "I work in technology and am studying Information Technology Management. My experience includes IT support, networking, e-commerce, and software projects."
+    },
+    "projects": {
+      "pt-BR": "Projetos de Nicolas Beraldes Tarifa, incluindo AI-agents_workbench, Optigrow e SGCS, e uma publicação acadêmica sobre gestão condominial.",
+      "en-US": "Projects and academic publications by Nicolas Beraldes Tarifa, including AI-agents_workbench, Optigrow, and SGCS."
+    }
+  },
+  "kicker": {
+    "pt-BR": "Portfólio profissional",
+    "en-US": "Professional portfolio"
+  },
+  "lead": {
+    "pt-BR": "Curso Gestão da Tecnologia da Informação e já atuei em suporte, redes e comércio eletrônico.",
+    "en-US": "I’m studying Information Technology Management and have worked in IT support, networking, and e-commerce."
+  },
+  "ats_summary": {
+    "pt-BR": "Trabalho com tecnologia e curso Gestão da Tecnologia da Informação. Já atuei em suporte, redes e comércio eletrônico. Hoje também desenvolvo projetos de software e reúno neste site alguns trabalhos dessa trajetória.",
+    "en-US": "I work in technology and am studying Information Technology Management. I have worked in IT support, networking, and e-commerce. I also develop software projects and share some of that work on this site."
+  },
+  "currently": {
+    "start": "2026-01",
+    "text": {
+      "pt-BR": "gestor de tráfego pago na Aquecedores e Piscinas Mairiporã, desde",
+      "en-US": "paid traffic manager at Aquecedores e Piscinas Mairiporã since"
+    }
+  },
+  "downloads": {
+    "network_label": {
+      "pt-BR": "Minha rede",
+      "en-US": "My network"
+    },
+    "network_href": "rede.html",
+    "summary_label": {
+      "pt-BR": "Baixar currículo",
+      "en-US": "Download resume"
+    },
+    "files": {
+      "pt-BR": [
+        {
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf",
+          "filename": "CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf",
+          "label": "CV geral (PDF)",
+          "primary": false
+        },
+        {
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf",
+          "filename": "CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf",
+          "label": "CV em padrão LinkedIn (PDF)",
+          "primary": true
+        }
+      ],
+      "en-US": [
+        {
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-en-US.pdf",
+          "filename": "CV-NicolasBt-2026-12-01-padrao-en-US.pdf",
+          "label": "General resume (PDF)",
+          "primary": false
+        },
+        {
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-linkedin-en-US.pdf",
+          "filename": "CV-NicolasBt-2026-12-01-padrao-linkedin-en-US.pdf",
+          "label": "LinkedIn-style resume (PDF)",
+          "primary": true
+        }
+      ]
+    }
+  },
+  "ai_notice": {
+    "title": {
+      "pt-BR": "Aviso sobre uso de IA",
+      "en-US": "Notice on AI use"
+    },
+    "paragraphs": [
+      {
+        "pt-BR": "Comecei a usar IA em pequenos trechos de código em 2023. Desde 2026, delego a programação a agentes de IA e concentro meu trabalho no planejamento e nas decisões de engenharia.",
+        "en-US": "I began using AI for short stretches of code in 2023. Since 2026, I’ve delegated coding to AI agents and focused my work on planning and engineering decisions."
+      },
+      {
+        "pt-BR": "Em sistemas críticos, considero indispensável o desenvolvimento manual.",
+        "en-US": "For critical systems, I consider manual development essential."
+      }
+    ],
+    "quote": {
+      "pt-BR": "“Um computador nunca pode ser responsabilizado, portanto, nunca deve tomar uma decisão gerencial.”",
+      "en-US": "“A computer can never be held accountable, therefore a computer must never make a management decision.”"
+    }
+  },
+  "panel_doors": [
+    {
+      "icon": "briefcase",
+      "section_key": "experience",
+      "title": {
+        "pt-BR": "Experiência",
+        "en-US": "Experience"
+      },
+      "note": {
+        "pt-BR": "Suporte de TI, redes e tráfego pago",
+        "en-US": "IT support, networking, and paid traffic"
+      }
+    },
+    {
+      "icon": "sliders-horizontal",
+      "section_key": "skills",
+      "title": {
+        "pt-BR": "Competências",
+        "en-US": "Skills"
+      },
+      "note": {
+        "pt-BR": "Técnicas, sociais e práticas",
+        "en-US": "Technical, interpersonal, and practical"
+      }
+    },
+    {
+      "icon": "graduation-cap",
+      "section_key": "education",
+      "title": {
+        "pt-BR": "Formação acadêmica",
+        "en-US": "Education"
+      },
+      "note": {
+        "pt-BR": "Gestão de TI · conclusão prevista em 2027",
+        "en-US": "IT Management · expected completion in 2027"
+      }
+    }
+  ],
+  "panel_chips_title": {
+    "pt-BR": "Competências técnicas",
+    "en-US": "Technical skills"
+  },
+  "panel_chips": [
+    {
+      "icon": "sliders-horizontal",
+      "anchor": {
+        "pt-BR": "gestao-projetos",
+        "en-US": "project-management"
+      },
+      "label": {
+        "pt-BR": "Gestão de projetos",
+        "en-US": "Project management"
+      }
+    },
+    {
+      "icon": "megaphone",
+      "anchor": {
+        "pt-BR": "trafego-pago",
+        "en-US": "paid-traffic"
+      },
+      "label": {
+        "pt-BR": "Tráfego pago",
+        "en-US": "Paid traffic"
+      }
+    },
+    {
+      "icon": "monitor",
+      "anchor": {
+        "pt-BR": "sistemas-operacionais",
+        "en-US": "operating-systems"
+      },
+      "label": {
+        "pt-BR": "Sistemas operacionais",
+        "en-US": "Operating systems"
+      }
+    },
+    {
+      "icon": "code-2",
+      "anchor": {
+        "pt-BR": "programacao-dados",
+        "en-US": "programming-data"
+      },
+      "label": {
+        "pt-BR": "Programação e dados",
+        "en-US": "Programming and data"
+      }
+    },
+    {
+      "icon": "network",
+      "anchor": {
+        "pt-BR": "redes",
+        "en-US": "networks"
+      },
+      "label": {
+        "pt-BR": "Redes",
+        "en-US": "Networking"
+      }
+    },
+    {
+      "icon": "headset",
+      "anchor": {
+        "pt-BR": "suporte-ti",
+        "en-US": "it-support"
+      },
+      "label": {
+        "pt-BR": "Suporte de TI",
+        "en-US": "IT support"
+      }
+    }
+  ],
+  "development_principles": {
+    "title": {
+      "pt-BR": "Princípios de desenvolvimento",
+      "en-US": "Development principles"
+    },
+    "anchor_id": {
+      "pt-BR": "desenvolvimento-com-agentes-de-ia",
+      "en-US": "development-with-ai-agents"
+    },
+    "text": {
+      "pt-BR": "Antes de escolher a tecnologia, procuro entender como o trabalho acontece, quem vai usar a solução e o que precisa mudar. Em software, servidores, redes e cibersegurança, adoto uma postura \"seguro por padrão\", o que se alinha naturalmente a um desenvolvimento minimalista, estável e funcional.",
+      "en-US": "Before choosing technology, I seek to understand how the work happens, who will use the solution, and what needs to change. Across software, servers, networking, and cybersecurity, I follow a “secure by default” stance, which aligns naturally with minimalist, stable, and functional development."
+    }
+  },
+  "experiencias": [
+    {
+      "id": "aquecedores-mairipora",
+      "role": {
+        "pt-BR": "Gestor de tráfego pago - Prestação de serviços",
+        "en-US": "Paid Traffic Manager - Contractor"
+      },
+      "org": "Aquecedores e Piscinas Mairiporã",
+      "org_url": null,
+      "period": {
+        "start": "2026-01",
+        "end": null
+      },
+      "location": {
+        "pt-BR": "Mairiporã, SP, Brasil",
+        "en-US": "Mairiporã, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Implantei e gerencio o site, as páginas e os canais no Mercado Livre e Shopee. Planejo, executo e otimizo campanhas no Google Ads e Meta Ads.",
+          "en-US": "I launched and manage the website, company pages, and sales channels on Mercado Livre and Shopee. I plan, run, and optimize Google Ads and Meta Ads campaigns."
+        },
+        {
+          "pt-BR": "Treinei os sócios administradores em Facebook, Instagram e Meta e presto suporte de TI a serviços e contas digitais sob demanda.",
+          "en-US": "I trained the managing partners in Facebook, Instagram, and Meta tools and provide IT support for digital services and accounts on demand."
+        }
+      ]
+    },
+    {
+      "id": "realfort",
+      "role": {
+        "pt-BR": "Auxiliar de instalação de fibra óptica",
+        "en-US": "Fiber Optic Installation Assistant"
+      },
+      "org": "RealFort Sistemas",
+      "org_url": "https://realfortsistemas.com.br/",
+      "period": {
+        "start": "2026-08",
+        "end": "2026-09"
+      },
+      "location": {
+        "pt-BR": "São Paulo, SP, Brasil",
+        "en-US": "São Paulo, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.",
+          "en-US": "Installation and maintenance of FTTH networks and radio links. I laid drop cables and terminated SC/APC connectors. I joined fibers using connectors. I performed fusion splicing as an apprentice. I worked on overhead networks at commercial and residential sites."
+        },
+        {
+          "pt-BR": "Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.",
+          "en-US": "I assembled RJ45 connectors. I installed and configured ONUs, ONTs, and routers with PPPoE, Wi-Fi, and mesh networks."
+        },
+        {
+          "pt-BR": "Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.",
+          "en-US": "I diagnosed issues using measurements from an optical power meter and OTDR and checks with a VFL. I identified and resolved network problems."
+        }
+      ],
+      "more_link": {
+        "href": "galeria.html#redes",
+        "label": {
+          "pt-BR": "Galeria de trabalho",
+          "en-US": "Work gallery"
+        }
+      }
+    },
+    {
+      "id": "lukos",
+      "role": {
+        "pt-BR": "Técnico de suporte Help Desk",
+        "en-US": "Help Desk Support Technician"
+      },
+      "org": "Lukos Tecnologia",
+      "org_url": "https://lukos.com.br/",
+      "period": {
+        "start": "2025-09",
+        "end": "2025-12"
+      },
+      "location": {
+        "pt-BR": "São Paulo, SP, Brasil",
+        "en-US": "São Paulo, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Prestei suporte N1 a usuários de sistemas de gestão empresarial (ERP) e ponto de venda (PDV). Configurei os sistemas conforme os requisitos dos clientes. Escalonei chamados para outros níveis de suporte.",
+          "en-US": "I provided L1 support for enterprise resource planning (ERP) and point-of-sale (POS) system users. I configured the systems to meet customer requirements. I escalated tickets to other support levels."
+        },
+        {
+          "pt-BR": "Diagnostiquei e resolvi problemas no sistema proprietário, na rede e nos dispositivos dos clientes por acesso remoto. Treinei e orientei clientes no uso do sistema.",
+          "en-US": "I remotely diagnosed and resolved problems in the proprietary system, customer networks, and customer devices. I trained and guided customers in using the system."
+        },
+        {
+          "pt-BR": "Processei e analisei NF-e e NFC-e. Verifiquei a integridade dos dados e identifiquei inconsistências.",
+          "en-US": "I processed and analyzed NF-e and NFC-e, Brazilian electronic invoices. I checked data integrity and identified inconsistencies."
+        }
+      ]
+    },
+    {
+      "id": "instituto-alpha",
+      "role": {
+        "pt-BR": "Técnico de suporte de TI",
+        "en-US": "IT Support Technician"
+      },
+      "org": "Instituto Alpha de Saúde Integral",
+      "org_url": "https://alphainstituto.com.br/",
+      "period": {
+        "start": "2023-04",
+        "end": "2024-06"
+      },
+      "location": {
+        "pt-BR": "São Paulo, SP, Brasil",
+        "en-US": "São Paulo, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Prestei suporte N1 e N2 a sistemas hospitalares. Diagnostiquei, resolvi e acompanhei incidentes. Treinei e orientei usuários.",
+          "en-US": "I provided L1 and L2 support for hospital systems. I diagnosed, resolved, and tracked incidents. I trained and guided users."
+        },
+        {
+          "pt-BR": "Fiz manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos. Instalei, configurei e realizei manutenção de impressoras.",
+          "en-US": "I performed preventive and corrective maintenance on desktop computers, laptops, and peripherals. I installed, configured, and maintained printers."
+        },
+        {
+          "pt-BR": "Elaborei documentação técnica, relatórios internos, manuais de usuário e procedimentos operacionais padrão (POPs). Gerenciei e organizei ativos de TI. Realizei a gestão do Microsoft Active Directory.",
+          "en-US": "I wrote technical documentation, internal reports, user manuals, and standard operating procedures (SOPs). I managed and organized IT assets. I managed Microsoft Active Directory."
+        }
+      ]
+    },
+    {
+      "id": "jh-eletronico",
+      "role": {
+        "pt-BR": "Assistente de E-commerce - Prestação de serviços",
+        "en-US": "E-commerce Assistant - Contractor"
+      },
+      "org": "JH Eletrônico",
+      "org_url": "https://institucional.jheletronico.com.br/",
+      "period": {
+        "start": "2022-07",
+        "end": "2023-01"
+      },
+      "location": {
+        "pt-BR": "Mairiporã, SP, Brasil",
+        "en-US": "Mairiporã, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Cadastrei e atualizei produtos e gerenciei anúncios em plataformas de comércio eletrônico. Produzi imagens e organizei o catálogo de produtos e componentes eletrônicos.",
+          "en-US": "I created and updated product listings and managed ads on e-commerce platforms. I produced images and organized the catalog of electronic products and components."
+        },
+        {
+          "pt-BR": "Prospectei leads e prestei atendimento comercial a clientes B2C e B2B. Elaborei orçamentos e realizei vendas diretas por telefone e canais digitais.",
+          "en-US": "I prospected leads and provided sales support to B2C and B2B customers. I prepared quotations and made direct sales by phone and digital channels."
+        }
+      ]
+    }
+  ],
+  "formacoes": [
+    {
+      "id": "fatec-gti",
+      "institution": "Fatec Franco da Rocha – Giuliano Cecchettini",
+      "institution_url": "https://fatecfrancodarocha.cps.sp.gov.br/gestao-da-tecnologia-da-informacao/",
+      "degree": {
+        "pt-BR": "Curso superior de tecnologia em Gestão da Tecnologia da Informação",
+        "en-US": "Associate Degree in Information Technology Management"
+      },
+      "period": {
+        "start": "2024-07",
+        "end": "2027-07"
+      },
+      "planned": true,
+      "ppc_url": "https://drive.google.com/file/d/1O5X9gsj7BQaJ470DdjVFDnc6zIYAIHAI/view",
+      "ppc_label": {
+        "pt-BR": "Projeto pedagógico do curso (PPC)",
+        "en-US": "Course syllabus (PPC)"
+      },
+      "contents_title": {
+        "pt-BR": "Conteúdos previstos da graduação",
+        "en-US": "Planned degree coursework"
+      },
+      "contents": [
+        {
+          "group": {
+            "pt-BR": "Gestão e negócios",
+            "en-US": "Management and business"
+          },
+          "items": [
+            {
+              "pt-BR": "Avaliação de soluções",
+              "en-US": "Solution evaluation"
+            },
+            {
+              "pt-BR": "Gestão de pessoas",
+              "en-US": "People management"
+            },
+            {
+              "pt-BR": "Gestão de processos",
+              "en-US": "Process management"
+            },
+            {
+              "pt-BR": "Gestão de projetos de TI",
+              "en-US": "IT project management"
+            },
+            {
+              "pt-BR": "Gestão financeira",
+              "en-US": "Financial management"
+            },
+            {
+              "pt-BR": "Planejamento estratégico",
+              "en-US": "Strategic planning"
+            }
+          ]
+        },
+        {
+          "group": {
+            "pt-BR": "Pesquisa e competências sociais",
+            "en-US": "Research and interpersonal skills"
+          },
+          "items": [
+            {
+              "pt-BR": "Comunicação",
+              "en-US": "Communication"
+            },
+            {
+              "pt-BR": "Negociação",
+              "en-US": "Negotiation"
+            },
+            {
+              "pt-BR": "Gestão de conflitos",
+              "en-US": "Conflict management"
+            },
+            {
+              "pt-BR": "Pensamento crítico",
+              "en-US": "Critical thinking"
+            },
+            {
+              "pt-BR": "Pesquisa acadêmica",
+              "en-US": "Academic research"
+            },
+            {
+              "pt-BR": "Resolução de problemas",
+              "en-US": "Problem solving"
+            },
+            {
+              "pt-BR": "Trabalho em equipe",
+              "en-US": "Teamwork"
+            },
+            {
+              "pt-BR": "Visão sistêmica",
+              "en-US": "Systems thinking"
+            }
+          ]
+        },
+        {
+          "group": {
+            "pt-BR": "Tecnologia e sistemas",
+            "en-US": "Technology and systems"
+          },
+          "items": [
+            {
+              "pt-BR": "Bancos de dados",
+              "en-US": "Databases"
+            },
+            {
+              "pt-BR": "Diagnóstico de infraestrutura",
+              "en-US": "Infrastructure diagnostics"
+            },
+            {
+              "pt-BR": "Engenharia de software",
+              "en-US": "Software engineering"
+            },
+            {
+              "pt-BR": "Inteligência de negócios",
+              "en-US": "Business intelligence"
+            },
+            {
+              "pt-BR": "Programação para internet",
+              "en-US": "Web programming"
+            },
+            {
+              "pt-BR": "Redes de computadores",
+              "en-US": "Computer networks"
+            },
+            {
+              "pt-BR": "Sistemas operacionais",
+              "en-US": "Operating systems"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cursos": [
+    {
+      "id": "curso-1",
+      "title": "Gestão de projetos",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Escola Nacional de Administração Pública (Enap)",
+          "url": "https://www.enap.gov.br/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2026-11-26"
+    },
+    {
+      "id": "curso-2",
+      "title": "SCRUM: Gerenciando Projetos de Software com Agilidade",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul (IFRS)",
+          "url": null
+        }
+      ],
+      "hours": 40,
+      "completion_date": "2026-11-13"
+    },
+    {
+      "id": "curso-3",
+      "title": "Microsoft Office Specialist Associate",
+      "lang": "en",
+      "providers": [
+        {
+          "name": "SENAI São Paulo — Escola Hermenegildo Campos de Almeida",
+          "url": "https://www.sp.senai.br/unidade/guarulhos"
+        }
+      ],
+      "hours": 60,
+      "completion_date": "2026-07-25"
+    },
+    {
+      "id": "curso-4",
+      "title": "Formação White Belt Six Sigma",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "RL&Associados",
+          "url": "https://rlassociados.com.br/"
+        }
+      ],
+      "hours": 2,
+      "completion_date": "2026-04-17"
+    },
+    {
+      "id": "curso-5",
+      "title": "Como Controlar o Fluxo de Caixa",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Sebrae",
+          "url": "https://loja.sebrae.com.br/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2026-01-09"
+    },
+    {
+      "id": "curso-6",
+      "title": "Gestão Financeira",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Sebrae",
+          "url": "https://loja.sebrae.com.br/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2025-12-29"
+    },
+    {
+      "id": "curso-7",
+      "title": "Introdução à Matemática Financeira: Regimes de Capitalização",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Fundação Getulio Vargas — FGV Online",
+          "url": "https://educacao-executiva.fgv.br/"
+        }
+      ],
+      "hours": 8,
+      "completion_date": "2025-12-20"
+    },
+    {
+      "id": "curso-8",
+      "title": "Excel Básico",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "SENAI São Paulo — Escola Hermenegildo Campos de Almeida",
+          "url": "https://www.sp.senai.br/unidade/guarulhos"
+        }
+      ],
+      "hours": 40,
+      "completion_date": "2025-09-02"
+    },
+    {
+      "id": "curso-9",
+      "title": "Introdução à Gestão de Projetos",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Fundação Bradesco — Escola Virtual",
+          "url": "https://www.ev.org.br/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2025-03-18"
+    },
+    {
+      "id": "curso-10",
+      "title": "Inovação em Gestão de Projetos",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Sebrae",
+          "url": "https://loja.sebrae.com.br/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2025-01-19"
+    },
+    {
+      "id": "curso-11",
+      "title": "Indicadores Estratégicos - Descomplica",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Sebrae",
+          "url": "https://loja.sebrae.com.br/"
+        }
+      ],
+      "hours": 12,
+      "completion_date": "2024-11-27"
+    },
+    {
+      "id": "curso-12",
+      "title": "19ª Edição da Escola de Inovadores (2024-2)",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "INOVA CPS — Centro Paula Souza",
+          "url": "https://inova.cps.sp.gov.br/"
+        }
+      ],
+      "hours": 40,
+      "completion_date": "2024-11-11"
+    },
+    {
+      "id": "curso-13",
+      "title": "JavaScript Essentials 1",
+      "lang": "en",
+      "providers": [
+        {
+          "name": "Cisco Networking Academy",
+          "url": "https://www.netacad.com/"
+        },
+        {
+          "name": "OpenEDG JavaScript Institute",
+          "url": "https://jsinstitute.org/"
+        }
+      ],
+      "hours": 40,
+      "completion_date": "2026-05-16"
+    },
+    {
+      "id": "curso-14",
+      "title": "Modelagem de Dados",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Fundação Bradesco — Escola Virtual",
+          "url": "https://www.ev.org.br/"
+        }
+      ],
+      "hours": 8,
+      "completion_date": "2025-11-25"
+    },
+    {
+      "id": "curso-15",
+      "title": "Python Essentials 1",
+      "lang": "en",
+      "providers": [
+        {
+          "name": "Cisco Networking Academy",
+          "url": "https://www.netacad.com/"
+        },
+        {
+          "name": "OpenEDG Python Institute",
+          "url": "https://pythoninstitute.org/"
+        }
+      ],
+      "hours": 30,
+      "completion_date": "2025-03-22"
+    },
+    {
+      "id": "curso-16",
+      "title": "AI Fundamentals with IBM SkillsBuild",
+      "lang": "en",
+      "providers": [
+        {
+          "name": "Cisco Networking Academy",
+          "url": "https://www.netacad.com/"
+        },
+        {
+          "name": "IBM SkillsBuild",
+          "url": "https://skillsbuild.org/"
+        }
+      ],
+      "hours": 10,
+      "completion_date": "2024-11-05"
+    },
+    {
+      "id": "curso-17",
+      "title": "Redes de Computadores - Implantação de Redes Locais",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "SENAI São Paulo — Escola Hermenegildo Campos de Almeida",
+          "url": "https://www.sp.senai.br/unidade/guarulhos"
+        }
+      ],
+      "hours": 48,
+      "completion_date": "2026-05-13"
+    },
+    {
+      "id": "curso-18",
+      "title": "Computer Hardware Basics",
+      "lang": "en",
+      "providers": [
+        {
+          "name": "Cisco Networking Academy",
+          "url": "https://www.netacad.com/"
+        }
+      ],
+      "hours": 6,
+      "completion_date": "2025-02-18"
+    },
+    {
+      "id": "curso-19",
+      "title": "Planeje Suas Metas e Resultados",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Sebrae",
+          "url": "https://loja.sebrae.com.br/"
+        }
+      ],
+      "hours": 2,
+      "completion_date": "2024-11-25"
+    }
+  ],
+  "licencas": [],
+  "idiomas": [
+    {
+      "id": "idioma-pt",
+      "name": {
+        "pt-BR": "Português — nativo",
+        "en-US": "Portuguese — native"
+      },
+      "details": [],
+      "certificacoes": []
+    },
+    {
+      "id": "idioma-en",
+      "name": {
+        "pt-BR": "Inglês — conversacional",
+        "en-US": "English — conversational"
+      },
+      "details": [
+        {
+          "pt-BR": "QECR C1",
+          "en-US": "CEFR C1"
+        },
+        "STANAG 6001 nível 3 (Professional)"
+      ],
+      "certificacoes": [
+        {
+          "id": "toeic-2025",
+          "title": "TOEIC Listening & Reading · 910",
+          "title_suffix": {
+            "pt-BR": " pontos",
+            "en-US": " points"
+          },
+          "issuer_name": "ETS",
+          "issuer_url": "https://www.ets.org/toeic.html",
+          "partner_prefix": {
+            "pt-BR": "Aplicado pelo",
+            "en-US": "Administered by"
+          },
+          "partner_name": "Centro Paula Souza",
+          "partner_url": "https://www.cps.sp.gov.br/",
+          "score_breakdown": "Listening: 450 · Reading: 460",
+          "date": "2025-02-26",
+          "expires": "2027-02-26"
+        }
+      ]
+    }
+  ],
+  "reconhecimentos": [
+    {
+      "id": "simbaju-2026",
+      "title": {
+        "pt-BR": "Menção honrosa no VI SIMBAJU",
+        "en-US": "Honorable mention at VI SIMBAJU"
+      },
+      "year": "2026",
+      "note": {
+        "pt-BR": "Trabalho da equipe do SGCS",
+        "en-US": "SGCS project team"
+      },
+      "link_href": {
+        "pt-BR": "projetos.html#proximos-projetos",
+        "en-US": "projetos.html#upcoming-projects"
+      },
+      "link_label": {
+        "pt-BR": "Ver projeto SGCS",
+        "en-US": "View SGCS project"
+      }
+    }
+  ],
+  "interesses": [
+    {
+      "icon": "shield-check",
+      "href": "recomendacoes.html#iniciativas",
+      "label": {
+        "pt-BR": "Projetos e causas que endosso",
+        "en-US": "Projects and causes I support"
+      }
+    },
+    {
+      "icon": "users-round",
+      "href": "rede.html",
+      "label": {
+        "pt-BR": "Agradecimentos à minha rede",
+        "en-US": "Thanks to my network"
+      }
+    }
+  ],
+  "contatos": [
+    {
+      "id": "contato-email",
+      "icon": "mail",
+      "label": {
+        "pt-BR": "E-mail",
+        "en-US": "Email"
+      },
+      "href": "mailto:beraldesnicolas@gmail.com",
+      "display": "beraldesnicolas@gmail.com"
+    },
+    {
+      "id": "contato-linkedin",
+      "icon": "linkedin",
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/nicolas-t-a1ab74321/",
+      "display": "linkedin.com/in/nicolas-t-a1ab74321"
+    },
+    {
+      "id": "contato-github",
+      "icon": "github",
+      "label": "GitHub",
+      "href": "https://github.com/nicolas-b-t",
+      "display": "github.com/nicolas-b-t"
+    },
+    {
+      "id": "contato-lattes",
+      "icon": "book-open",
+      "label": {
+        "pt-BR": "Currículo Lattes",
+        "en-US": "Lattes CV"
+      },
+      "href": "https://lattes.cnpq.br/1293729943180703",
+      "display": "lattes.cnpq.br/1293729943180703"
+    }
+  ]
+}

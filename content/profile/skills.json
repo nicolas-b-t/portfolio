@@ -1,0 +1,2358 @@
+{
+  "grupos": [
+    {
+      "id": "tecnicas",
+      "icon": "code-2",
+      "title": {
+        "pt-BR": "Competências técnicas (Hard skills)",
+        "en-US": "Technical skills (Hard skills)"
+      },
+      "subgrupos": [
+        {
+          "id": "sub-0-0",
+          "title": {
+            "pt-BR": "Gestão administrativa e produtividade",
+            "en-US": "Administrative management and productivity"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Indicadores estratégicos"
+              },
+              {
+                "text": "Melhoria de processos"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Strategic indicators"
+              },
+              {
+                "text": "Process improvement"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Canva"
+              },
+              {
+                "text": "Google Drive"
+              },
+              {
+                "text": "LibreOffice"
+              },
+              {
+                "text": "Trello"
+              },
+              {
+                "text": "White Belt Six Sigma",
+                "note": "introdutório"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Canva"
+              },
+              {
+                "text": "Google Drive"
+              },
+              {
+                "text": "LibreOffice"
+              },
+              {
+                "text": "Trello"
+              },
+              {
+                "text": "White Belt Six Sigma",
+                "note": "introductory"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "KPI"
+              },
+              {
+                "text": "KPIs"
+              },
+              {
+                "text": "Análise de indicadores-chave de desempenho (KPI)"
+              },
+              {
+                "text": "Process improvement",
+                "lang": "en"
+              },
+              {
+                "text": "Planilhas"
+              },
+              {
+                "text": "Six Sigma",
+                "note": "White Belt introdutório"
+              },
+              {
+                "text": "Lean Six Sigma White Belt",
+                "lang": "en",
+                "note": "introductory"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-1",
+          "title": {
+            "pt-BR": "Finanças",
+            "en-US": "Finance"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Capitalização"
+              },
+              {
+                "text": "Fluxo de caixa"
+              },
+              {
+                "text": "Gestão financeira"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Compounding"
+              },
+              {
+                "text": "Cash flow"
+              },
+              {
+                "text": "Financial management"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Cash flow",
+                "lang": "en"
+              },
+              {
+                "text": "Financial management",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-2",
+          "title": {
+            "pt-BR": "Ferramentas Microsoft",
+            "en-US": "Microsoft tools"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Microsoft Excel"
+              },
+              {
+                "text": "Microsoft Office"
+              },
+              {
+                "text": "Microsoft Teams"
+              },
+              {
+                "text": "Microsoft Word"
+              },
+              {
+                "text": "Microsoft 365"
+              },
+              {
+                "text": "OneDrive"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Microsoft Excel"
+              },
+              {
+                "text": "Microsoft Office"
+              },
+              {
+                "text": "Microsoft Teams"
+              },
+              {
+                "text": "Microsoft Word"
+              },
+              {
+                "text": "Microsoft 365"
+              },
+              {
+                "text": "OneDrive"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Excel"
+              },
+              {
+                "text": "Pacote Office"
+              },
+              {
+                "text": "Microsoft Office software",
+                "lang": "en"
+              },
+              {
+                "text": "Microsoft Office Suite",
+                "lang": "en"
+              },
+              {
+                "text": "Word"
+              },
+              {
+                "text": "Office 365"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Office 365"
+              }
+            ]
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "gestao-projetos",
+            "en-US": "project-management"
+          },
+          "title": {
+            "pt-BR": "Gestão de projetos",
+            "en-US": "Project management"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Gestão de projetos"
+              },
+              {
+                "text": "Metodologias ágeis"
+              },
+              {
+                "text": "Planejamento de metas"
+              },
+              {
+                "text": "Scrum"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Project management"
+              },
+              {
+                "text": "Agile methodologies"
+              },
+              {
+                "text": "Goal planning"
+              },
+              {
+                "text": "Scrum"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Project Management",
+                "lang": "en"
+              },
+              {
+                "text": "Agile",
+                "lang": "en"
+              },
+              {
+                "text": "Agile and Scrum methodologies",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "trafego-pago",
+            "en-US": "paid-traffic"
+          },
+          "title": {
+            "pt-BR": "Marketing digital e comércio eletrônico",
+            "en-US": "Digital marketing and e-commerce"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Gestão de tráfego pago"
+              },
+              {
+                "text": "Comércio eletrônico"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Paid traffic management"
+              },
+              {
+                "text": "E-commerce"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Atendimento B2C e B2B"
+              },
+              {
+                "text": "Bling ERP"
+              },
+              {
+                "text": "Cadastro de produtos"
+              },
+              {
+                "text": "Conferência pré-expedição"
+              },
+              {
+                "text": "Elaboração de orçamentos"
+              },
+              {
+                "text": "Facebook"
+              },
+              {
+                "text": "Gestão de catálogo"
+              },
+              {
+                "text": "Gestão de pedidos"
+              },
+              {
+                "text": "Google Ads"
+              },
+              {
+                "text": "Google Ads Editor"
+              },
+              {
+                "text": "Instagram"
+              },
+              {
+                "text": "Mercado Livre"
+              },
+              {
+                "text": "Meta Ads"
+              },
+              {
+                "text": "Meta Ads Manager"
+              },
+              {
+                "text": "Meta Business Suite"
+              },
+              {
+                "text": "Otimização de campanhas"
+              },
+              {
+                "text": "Prospecção de leads"
+              },
+              {
+                "text": "Shopee"
+              },
+              {
+                "text": "Vendas diretas"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "B2C and B2B customer service"
+              },
+              {
+                "text": "Bling ERP"
+              },
+              {
+                "text": "Campaign optimization"
+              },
+              {
+                "text": "Catalog management"
+              },
+              {
+                "text": "Direct sales"
+              },
+              {
+                "text": "Facebook"
+              },
+              {
+                "text": "Google Ads"
+              },
+              {
+                "text": "Google Ads Editor"
+              },
+              {
+                "text": "Instagram"
+              },
+              {
+                "text": "Lead prospecting"
+              },
+              {
+                "text": "Mercado Livre"
+              },
+              {
+                "text": "Meta Ads"
+              },
+              {
+                "text": "Meta Ads Manager"
+              },
+              {
+                "text": "Meta Business Suite"
+              },
+              {
+                "text": "Order management"
+              },
+              {
+                "text": "Pre-shipment checks"
+              },
+              {
+                "text": "Price quotations"
+              },
+              {
+                "text": "Product registration"
+              },
+              {
+                "text": "Shopee"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Acompanhamento de pedidos"
+              },
+              {
+                "text": "Atendimento comercial"
+              },
+              {
+                "text": "B2B sales",
+                "lang": "en"
+              },
+              {
+                "text": "B2C sales",
+                "lang": "en"
+              },
+              {
+                "text": "Bling",
+                "lang": "en"
+              },
+              {
+                "text": "Campanhas publicitárias"
+              },
+              {
+                "text": "Catalog management",
+                "lang": "en"
+              },
+              {
+                "text": "Catálogo de produtos"
+              },
+              {
+                "text": "Coordinate advertising campaigns",
+                "lang": "en"
+              },
+              {
+                "text": "Digital advertising",
+                "lang": "en"
+              },
+              {
+                "text": "Direct sales",
+                "lang": "en"
+              },
+              {
+                "text": "E-commerce",
+                "lang": "en"
+              },
+              {
+                "text": "E-Commerce",
+                "lang": "en"
+              },
+              {
+                "text": "Ecommerce",
+                "lang": "en"
+              },
+              {
+                "text": "Electronic commerce",
+                "lang": "en"
+              },
+              {
+                "text": "ERP Bling"
+              },
+              {
+                "text": "Facebook Ads",
+                "lang": "en"
+              },
+              {
+                "text": "Gerenciador de Anúncios"
+              },
+              {
+                "text": "Google AdWords",
+                "lang": "en"
+              },
+              {
+                "text": "Lead generation",
+                "lang": "en"
+              },
+              {
+                "text": "Lead prospecting",
+                "lang": "en"
+              },
+              {
+                "text": "Marketplace"
+              },
+              {
+                "text": "Marketplaces"
+              },
+              {
+                "text": "Mídia paga"
+              },
+              {
+                "text": "Orçamentos comerciais"
+              },
+              {
+                "text": "Order fulfillment",
+                "lang": "en"
+              },
+              {
+                "text": "Order management",
+                "lang": "en"
+              },
+              {
+                "text": "Order tracking",
+                "lang": "en"
+              },
+              {
+                "text": "Paid media",
+                "lang": "en"
+              },
+              {
+                "text": "Paid traffic",
+                "lang": "en"
+              },
+              {
+                "text": "PPC"
+              },
+              {
+                "text": "Price quotation",
+                "lang": "en"
+              },
+              {
+                "text": "Product cataloging",
+                "lang": "en"
+              },
+              {
+                "text": "Product registration",
+                "lang": "en"
+              },
+              {
+                "text": "Prospecção comercial"
+              },
+              {
+                "text": "Publicidade digital"
+              },
+              {
+                "text": "Redes sociais"
+              },
+              {
+                "text": "Revisão pré-expedição"
+              },
+              {
+                "text": "SEM"
+              },
+              {
+                "text": "Sistemas de comércio eletrônico"
+              },
+              {
+                "text": "Social media",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "sistemas-operacionais",
+            "en-US": "operating-systems"
+          },
+          "title": {
+            "pt-BR": "Sistemas operacionais",
+            "en-US": "Operating systems"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Microsoft Windows"
+              },
+              {
+                "text": "Microsoft Windows Server"
+              },
+              {
+                "text": "Linux"
+              },
+              {
+                "text": "Debian"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Microsoft Windows"
+              },
+              {
+                "text": "Microsoft Windows Server"
+              },
+              {
+                "text": "Linux"
+              },
+              {
+                "text": "Debian"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Ubuntu"
+              },
+              {
+                "text": "Windows 10"
+              },
+              {
+                "text": "Windows 11"
+              },
+              {
+                "text": "Windows Server 2008 R2"
+              },
+              {
+                "text": "Windows Server 2016"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Ubuntu"
+              },
+              {
+                "text": "Windows 10"
+              },
+              {
+                "text": "Windows 11"
+              },
+              {
+                "text": "Windows Server 2008 R2"
+              },
+              {
+                "text": "Windows Server 2016"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Windows"
+              },
+              {
+                "text": "Sistema operacional Windows"
+              },
+              {
+                "text": "Windows Server"
+              },
+              {
+                "text": "Sistema operacional Linux"
+              },
+              {
+                "text": "Operating systems",
+                "lang": "en"
+              },
+              {
+                "text": "System Administration (Linux, Windows)",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "programacao-dados",
+            "en-US": "programming-data"
+          },
+          "title": {
+            "pt-BR": "Programação e dados",
+            "en-US": "Programming and data"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Inteligência artificial (IA)"
+              },
+              {
+                "text": "JavaScript"
+              },
+              {
+                "text": "Lógica de programação"
+              },
+              {
+                "text": "Modelagem de dados"
+              },
+              {
+                "text": "Python"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Machine learning"
+              },
+              {
+                "text": "Artificial intelligence (AI)"
+              },
+              {
+                "text": "JavaScript"
+              },
+              {
+                "text": "Programming logic"
+              },
+              {
+                "text": "Data modeling"
+              },
+              {
+                "text": "Python"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Aprendizado de máquina"
+              },
+              {
+                "text": "Machine learning",
+                "lang": "en"
+              },
+              {
+                "text": "Machine Learning (AI)",
+                "lang": "en"
+              },
+              {
+                "text": "Artificial intelligence",
+                "lang": "en"
+              },
+              {
+                "text": "AI"
+              },
+              {
+                "text": "IA"
+              },
+              {
+                "text": "Javascript",
+                "lang": "en"
+              },
+              {
+                "text": "javascript",
+                "lang": "en"
+              },
+              {
+                "text": "JS"
+              },
+              {
+                "text": "Programming logic",
+                "lang": "en"
+              },
+              {
+                "text": "Data modeling",
+                "lang": "en"
+              },
+              {
+                "text": "Modelos de dados"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-7",
+          "title": {
+            "pt-BR": "Desenvolvimento com IA",
+            "en-US": "Development with AI"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "OpenAI ChatGPT"
+              },
+              {
+                "text": "Codex (OpenAI)"
+              },
+              {
+                "text": "Claude"
+              },
+              {
+                "text": "Claude Code"
+              },
+              {
+                "text": "Desenvolvimento com agentes de IA"
+              },
+              {
+                "text": "OpenCode"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "OpenAI ChatGPT"
+              },
+              {
+                "text": "Codex (OpenAI)"
+              },
+              {
+                "text": "Claude"
+              },
+              {
+                "text": "Claude Code"
+              },
+              {
+                "text": "Development with AI agents"
+              },
+              {
+                "text": "OpenCode"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "ChatGPT"
+              },
+              {
+                "text": "OpenAI"
+              },
+              {
+                "text": "Anthropic Claude"
+              },
+              {
+                "text": "Agentes de IA"
+              },
+              {
+                "text": "AI agents",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-8",
+          "title": {
+            "pt-BR": "Desenvolvimento de software",
+            "en-US": "Software development"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Desenvolvimento ágil"
+              },
+              {
+                "text": "Desenvolvimento em cascata"
+              },
+              {
+                "text": "Desenvolvimento orientado por especificações"
+              },
+              {
+                "text": "Prototipação"
+              },
+              {
+                "text": "Produto mínimo viável (MVP)"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Agile development"
+              },
+              {
+                "text": "Waterfall development"
+              },
+              {
+                "text": "Specification-driven development"
+              },
+              {
+                "text": "Prototyping"
+              },
+              {
+                "text": "Minimum viable product (MVP)"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Desenvolvimento ágil de software"
+              },
+              {
+                "text": "Agile development",
+                "lang": "en"
+              },
+              {
+                "text": "Waterfall",
+                "lang": "en"
+              },
+              {
+                "text": "Spec-driven development",
+                "lang": "en"
+              },
+              {
+                "text": "Prototyping",
+                "lang": "en"
+              },
+              {
+                "text": "Minimum viable product",
+                "lang": "en"
+              },
+              {
+                "text": "MVP"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-9",
+          "title": {
+            "pt-BR": "Bancos de dados",
+            "en-US": "Databases"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Consultas SQL"
+              },
+              {
+                "text": "PostgreSQL"
+              },
+              {
+                "text": "SQLite"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "SQL queries"
+              },
+              {
+                "text": "PostgreSQL"
+              },
+              {
+                "text": "SQLite"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "SQL",
+                "lang": "en"
+              },
+              {
+                "text": "Banco de dados"
+              },
+              {
+                "text": "Database",
+                "lang": "en"
+              },
+              {
+                "text": "Relational databases",
+                "lang": "en"
+              },
+              {
+                "text": "RDBMS",
+                "lang": "en"
+              },
+              {
+                "text": "Postgres"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "SQL",
+                "lang": "en"
+              }
+            ]
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "redes",
+            "en-US": "networks"
+          },
+          "title": {
+            "pt-BR": "Redes",
+            "en-US": "Networks"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "FTTH"
+              },
+              {
+                "text": "Redes locais (LAN)"
+              },
+              {
+                "text": "OTDR"
+              },
+              {
+                "text": "Fusão de fibra óptica",
+                "note": "aprendiz"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "FTTH"
+              },
+              {
+                "text": "Local area networks (LAN)"
+              },
+              {
+                "text": "OTDR"
+              },
+              {
+                "text": "Fiber optic fusion splicing",
+                "note": "apprentice"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Cabeamento de redes"
+              },
+              {
+                "text": "Cabo drop"
+              },
+              {
+                "text": "Comutadores de rede"
+              },
+              {
+                "text": "Conexões a rádio"
+              },
+              {
+                "text": "Configuração de roteadores"
+              },
+              {
+                "text": "Manutenção de caixas de terminação óptica (CTO)"
+              },
+              {
+                "text": "Medidor de potência óptica (power meter)"
+              },
+              {
+                "text": "ONT"
+              },
+              {
+                "text": "ONU"
+              },
+              {
+                "text": "Organização de cabos"
+              },
+              {
+                "text": "PoE"
+              },
+              {
+                "text": "PPPoE"
+              },
+              {
+                "text": "Preparação de postes para passagem de fibra"
+              },
+              {
+                "text": "Redes mesh"
+              },
+              {
+                "text": "RJ45"
+              },
+              {
+                "text": "SC/APC"
+              },
+              {
+                "text": "Servidores"
+              },
+              {
+                "text": "VFL"
+              },
+              {
+                "text": "Wi-Fi"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Cable management"
+              },
+              {
+                "text": "Drop cable"
+              },
+              {
+                "text": "Mesh networks"
+              },
+              {
+                "text": "Network cabling"
+              },
+              {
+                "text": "Network switches"
+              },
+              {
+                "text": "ONT"
+              },
+              {
+                "text": "ONU"
+              },
+              {
+                "text": "Optical power meter"
+              },
+              {
+                "text": "Optical termination box (CTO) maintenance"
+              },
+              {
+                "text": "PoE"
+              },
+              {
+                "text": "Pole preparation for fiber installation"
+              },
+              {
+                "text": "PPPoE"
+              },
+              {
+                "text": "Radio links"
+              },
+              {
+                "text": "RJ45"
+              },
+              {
+                "text": "Router configuration"
+              },
+              {
+                "text": "SC/APC"
+              },
+              {
+                "text": "Servers"
+              },
+              {
+                "text": "VFL"
+              },
+              {
+                "text": "Wi-Fi"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Infraestrutura de redes"
+              },
+              {
+                "text": "Network infrastructure",
+                "lang": "en"
+              },
+              {
+                "text": "Cabeamento"
+              },
+              {
+                "text": "Cabeamento estruturado"
+              },
+              {
+                "text": "Passagem de cabos"
+              },
+              {
+                "text": "Network cabling",
+                "lang": "en"
+              },
+              {
+                "text": "Roteadores"
+              },
+              {
+                "text": "Implementação de roteador"
+              },
+              {
+                "text": "Fiber to the Home (FTTH)",
+                "lang": "en"
+              },
+              {
+                "text": "Fibra óptica"
+              },
+              {
+                "text": "Fibra ótica"
+              },
+              {
+                "text": "Fiber optics",
+                "lang": "en"
+              },
+              {
+                "text": "Fibre optics",
+                "lang": "en"
+              },
+              {
+                "text": "Optical power meter",
+                "lang": "en"
+              },
+              {
+                "text": "Optical Time-Domain Reflectometer (OTDR)",
+                "lang": "en"
+              },
+              {
+                "text": "Power over Ethernet (PoE)",
+                "lang": "en"
+              },
+              {
+                "text": "LAN"
+              },
+              {
+                "text": "Local Area Network (LAN)",
+                "lang": "en"
+              },
+              {
+                "text": "Visual Fault Locator (VFL)",
+                "lang": "en"
+              },
+              {
+                "text": "Wireless",
+                "lang": "en"
+              },
+              {
+                "text": "Redes sem fio"
+              },
+              {
+                "text": "Cable management",
+                "lang": "en"
+              },
+              {
+                "text": "Switch de rede"
+              },
+              {
+                "text": "Switches",
+                "lang": "en"
+              },
+              {
+                "text": "Network switches",
+                "lang": "en"
+              },
+              {
+                "text": "Diagnóstico e solução de problemas de rede"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Switches",
+                "lang": "en"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sub-0-11",
+          "title": {
+            "pt-BR": "Sistemas para redes",
+            "en-US": "Network systems"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "OpenWrt"
+              },
+              {
+                "text": "OPNsense"
+              },
+              {
+                "text": "pfSense"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "OpenWrt"
+              },
+              {
+                "text": "OPNsense"
+              },
+              {
+                "text": "pfSense"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Firewall"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": {
+            "pt-BR": "suporte-ti",
+            "en-US": "it-support"
+          },
+          "title": {
+            "pt-BR": "Suporte de TI",
+            "en-US": "IT support"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Suporte a ERP",
+                "note": "N1"
+              },
+              {
+                "text": "Suporte técnico hospitalar",
+                "note": "N1/N2"
+              },
+              {
+                "text": "Manutenção de computadores"
+              },
+              {
+                "text": "Resolução de incidentes"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "ERP support",
+                "note": "L1"
+              },
+              {
+                "text": "Hospital IT support",
+                "note": "L1/L2"
+              },
+              {
+                "text": "Computer maintenance"
+              },
+              {
+                "text": "Incident resolution"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Configuração de contas digitais"
+              },
+              {
+                "text": "Documentação técnica"
+              },
+              {
+                "text": "Escalonamento de chamados"
+              },
+              {
+                "text": "Gestão de ativos de TI"
+              },
+              {
+                "text": "Manuais de usuário"
+              },
+              {
+                "text": "Manutenção corretiva"
+              },
+              {
+                "text": "Manutenção de impressoras"
+              },
+              {
+                "text": "Manutenção de periféricos"
+              },
+              {
+                "text": "Manutenção preventiva"
+              },
+              {
+                "text": "Microsoft Active Directory"
+              },
+              {
+                "text": "NF-e"
+              },
+              {
+                "text": "NFC-e"
+              },
+              {
+                "text": "Orientação de usuários"
+              },
+              {
+                "text": "Procedimentos operacionais padrão (POPs)"
+              },
+              {
+                "text": "Suporte a PDV",
+                "note": "N1"
+              },
+              {
+                "text": "Suporte de help desk",
+                "note": "N1"
+              },
+              {
+                "text": "Suporte remoto"
+              },
+              {
+                "text": "Treinamento de usuários"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Help desk support",
+                "note": "L1"
+              },
+              {
+                "text": "Microsoft Active Directory"
+              },
+              {
+                "text": "IT asset management"
+              },
+              {
+                "text": "NF-e"
+              },
+              {
+                "text": "NFC-e"
+              },
+              {
+                "text": "Peripheral maintenance"
+              },
+              {
+                "text": "POS support",
+                "note": "L1"
+              },
+              {
+                "text": "Printer maintenance"
+              },
+              {
+                "text": "Standard operating procedures (SOPs)"
+              },
+              {
+                "text": "Technical documentation"
+              },
+              {
+                "text": "Ticket escalation"
+              },
+              {
+                "text": "User guidance"
+              },
+              {
+                "text": "User manuals"
+              },
+              {
+                "text": "Digital account configuration"
+              },
+              {
+                "text": "Corrective maintenance"
+              },
+              {
+                "text": "Preventive maintenance"
+              },
+              {
+                "text": "Remote support"
+              },
+              {
+                "text": "User training"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Technical documentation",
+                "lang": "en"
+              },
+              {
+                "text": "IT Asset Management (ITAM)",
+                "lang": "en"
+              },
+              {
+                "text": "Provide user documentation",
+                "lang": "en"
+              },
+              {
+                "text": "Hardware de computadores"
+              },
+              {
+                "text": "Computer hardware",
+                "lang": "en"
+              },
+              {
+                "text": "Maintain computer hardware",
+                "lang": "en"
+              },
+              {
+                "text": "Configuração de hardware"
+              },
+              {
+                "text": "Configuração de periféricos"
+              },
+              {
+                "text": "Nota Fiscal Eletrônica (NF-e)"
+              },
+              {
+                "text": "User training",
+                "lang": "en"
+              },
+              {
+                "text": "POP"
+              },
+              {
+                "text": "Standard Operating Procedures (SOP)",
+                "lang": "en"
+              },
+              {
+                "text": "Gestão de incidentes"
+              },
+              {
+                "text": "Incident management",
+                "lang": "en"
+              },
+              {
+                "text": "Solução de problemas técnicos"
+              },
+              {
+                "text": "Diagnóstico e solução de problemas"
+              },
+              {
+                "text": "Troubleshooting",
+                "lang": "en"
+              },
+              {
+                "text": "ERP",
+                "note": "suporte N1"
+              },
+              {
+                "text": "Sistema ERP",
+                "note": "suporte N1"
+              },
+              {
+                "text": "Enterprise resource planning ERP software",
+                "lang": "en",
+                "note": "N1 support"
+              },
+              {
+                "text": "PDV",
+                "note": "suporte N1"
+              },
+              {
+                "text": "POS",
+                "note": "suporte N1"
+              },
+              {
+                "text": "Point of sale POS software",
+                "lang": "en",
+                "note": "N1 support"
+              },
+              {
+                "text": "Help Desk",
+                "lang": "en",
+                "note": "N1"
+              },
+              {
+                "text": "Help desk support",
+                "lang": "en",
+                "note": "N1"
+              },
+              {
+                "text": "Service Desk",
+                "lang": "en",
+                "note": "N1"
+              },
+              {
+                "text": "IT support",
+                "lang": "en",
+                "note": "N1"
+              },
+              {
+                "text": "Suporte de TI"
+              },
+              {
+                "text": "Suporte técnico"
+              },
+              {
+                "text": "Suporte N1"
+              },
+              {
+                "text": "Suporte N2"
+              },
+              {
+                "text": "Suporte Técnico N1 e N2"
+              },
+              {
+                "text": "Technical support",
+                "lang": "en",
+                "note": "N1/N2"
+              },
+              {
+                "text": "Acesso remoto"
+              },
+              {
+                "text": "Remote support",
+                "lang": "en"
+              },
+              {
+                "text": "Active Directory"
+              },
+              {
+                "text": "Active directory software",
+                "lang": "en"
+              },
+              {
+                "text": "AD"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Provide user documentation",
+                "lang": "en"
+              },
+              {
+                "text": "IT support",
+                "lang": "en",
+                "note": "L1"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sub-0-13",
+          "title": "Web",
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Acessibilidade web"
+              },
+              {
+                "text": "CSS"
+              },
+              {
+                "text": "Git"
+              },
+              {
+                "text": "GitHub"
+              },
+              {
+                "text": "GitHub Actions"
+              },
+              {
+                "text": "GitHub Pages"
+              },
+              {
+                "text": "HTML"
+              },
+              {
+                "text": "Sites multilíngues"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Web accessibility"
+              },
+              {
+                "text": "CSS"
+              },
+              {
+                "text": "Git"
+              },
+              {
+                "text": "GitHub"
+              },
+              {
+                "text": "GitHub Actions"
+              },
+              {
+                "text": "GitHub Pages"
+              },
+              {
+                "text": "HTML"
+              },
+              {
+                "text": "Multilingual websites"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Web accessibility",
+                "lang": "en"
+              },
+              {
+                "text": "WCAG"
+              },
+              {
+                "text": "CSS3"
+              },
+              {
+                "text": "CI/CD"
+              },
+              {
+                "text": "HTML5"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-0-14",
+          "title": {
+            "pt-BR": "Servidores web",
+            "en-US": "Web servers"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Apache HTTP Server"
+              },
+              {
+                "text": "NGINX"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Apache HTTP Server"
+              },
+              {
+                "text": "NGINX"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Apache"
+              },
+              {
+                "text": "Nginx web server",
+                "lang": "en"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Nginx web server",
+                "lang": "en"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sub-0-15",
+          "title": {
+            "pt-BR": "Plataformas de desenvolvimento e hospedagem",
+            "en-US": "Development and hosting platforms"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Amazon Web Services (AWS)"
+              },
+              {
+                "text": "Firebase"
+              },
+              {
+                "text": "Microsoft Azure"
+              },
+              {
+                "text": "Supabase"
+              },
+              {
+                "text": "Vercel"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Amazon Web Services (AWS)"
+              },
+              {
+                "text": "Firebase"
+              },
+              {
+                "text": "Microsoft Azure"
+              },
+              {
+                "text": "Supabase"
+              },
+              {
+                "text": "Vercel"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "AWS"
+              },
+              {
+                "text": "Amazon Web Services AWS software",
+                "lang": "en"
+              },
+              {
+                "text": "Azure"
+              },
+              {
+                "text": "Microsoft Azure software",
+                "lang": "en"
+              },
+              {
+                "text": "Cloud computing",
+                "lang": "en"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Amazon Web Services AWS software",
+                "lang": "en"
+              },
+              {
+                "text": "Microsoft Azure software",
+                "lang": "en"
+              }
+            ]
+          }
+        },
+        {
+          "id": "sub-0-16",
+          "title": {
+            "pt-BR": "Idiomas",
+            "en-US": "Languages"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Inglês — conversacional",
+                "note": "· TOEIC Listening & Reading 910"
+              },
+              {
+                "text": "Português brasileiro"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "English — conversational",
+                "note": "· TOEIC Listening & Reading 910"
+              },
+              {
+                "text": "Brazilian Portuguese"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Inglês · Autoavaliação (QECR C1 e STANAG 6001 nível 3, Professional)",
+                "note": "TOEIC Listening & Reading 910"
+              },
+              {
+                "text": "English",
+                "lang": "en",
+                "note": "TOEIC Listening & Reading 910"
+              },
+              {
+                "text": "Inglês avançado",
+                "note": "TOEIC Listening & Reading 910"
+              },
+              {
+                "text": "TOEIC",
+                "note": "910"
+              },
+              {
+                "text": "Portuguese",
+                "lang": "en"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "English · Self-assessed proficiency (CEFR C1 and STANAG 6001 Level 3, Professional)",
+                "note": "TOEIC Listening & Reading 910"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sociais",
+      "icon": "users-round",
+      "title": {
+        "pt-BR": "Competências sociais (Soft skills)",
+        "en-US": "Interpersonal skills (Soft skills)"
+      },
+      "subgrupos": [
+        {
+          "id": "sub-1-0",
+          "title": {
+            "pt-BR": "Organização e desenvolvimento",
+            "en-US": "Organization and development"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Adaptabilidade"
+              },
+              {
+                "text": "Autonomia"
+              },
+              {
+                "text": "Pensamento analítico"
+              },
+              {
+                "text": "Resolução de problemas"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Adaptability"
+              },
+              {
+                "text": "Analytical thinking"
+              },
+              {
+                "text": "Autonomy"
+              },
+              {
+                "text": "Problem solving"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Adaptability",
+                "lang": "en"
+              },
+              {
+                "text": "Analytical thinking",
+                "lang": "en"
+              },
+              {
+                "text": "Problem-Solving",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-1-1",
+          "title": {
+            "pt-BR": "Relacionamento",
+            "en-US": "Relationships"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Comunicação"
+              },
+              {
+                "text": "Compreensão das necessidades do cliente"
+              },
+              {
+                "text": "Trabalho em equipe"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Communication"
+              },
+              {
+                "text": "Understanding customer needs"
+              },
+              {
+                "text": "Teamwork"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Communication",
+                "lang": "en"
+              },
+              {
+                "text": "Habilidade de comunicação"
+              },
+              {
+                "text": "Atendimento ao cliente"
+              },
+              {
+                "text": "Customer service",
+                "lang": "en"
+              },
+              {
+                "text": "Teamwork",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "praticas",
+      "icon": "wrench",
+      "title": {
+        "pt-BR": "Habilidades práticas e operacionais",
+        "en-US": "Practical and operational skills"
+      },
+      "subgrupos": [
+        {
+          "id": "sub-2-0",
+          "title": {
+            "pt-BR": "Campo e ferramentas",
+            "en-US": "Fieldwork and tools"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Máquina de fusão de fibra óptica"
+              },
+              {
+                "text": "Multímetro"
+              },
+              {
+                "text": "Ferramentas elétricas"
+              },
+              {
+                "text": "Trabalho em altura"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Fiber optic fusion splicer"
+              },
+              {
+                "text": "Multimeter"
+              },
+              {
+                "text": "Power tools"
+              },
+              {
+                "text": "Work at height"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [
+              {
+                "text": "Clivador"
+              },
+              {
+                "text": "Ferramentas manuais"
+              },
+              {
+                "text": "Fusimech"
+              },
+              {
+                "text": "Organização de ferramentas"
+              },
+              {
+                "text": "Organização de insumos"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Fiber cleaver"
+              },
+              {
+                "text": "Fusimech"
+              },
+              {
+                "text": "Hand tools"
+              },
+              {
+                "text": "Supply organization"
+              },
+              {
+                "text": "Tool organization"
+              }
+            ]
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Multimeter",
+                "lang": "en"
+              },
+              {
+                "text": "Working at heights",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        },
+        {
+          "id": "sub-2-1",
+          "title": {
+            "pt-BR": "Condução",
+            "en-US": "Driving"
+          },
+          "anchors": {
+            "pt-BR": [
+              {
+                "text": "Condução de carros"
+              },
+              {
+                "text": "Condução de motos"
+              },
+              {
+                "text": "CNH AB"
+              },
+              {
+                "text": "Permissão Internacional para Dirigir (PID)"
+              }
+            ],
+            "en-US": [
+              {
+                "text": "Car driving"
+              },
+              {
+                "text": "Motorcycle riding"
+              },
+              {
+                "text": "CNH AB"
+              },
+              {
+                "text": "International Driving Permit (PID, Brazil)"
+              }
+            ]
+          },
+          "more": {
+            "pt-BR": [],
+            "en-US": []
+          },
+          "ats_aliases": {
+            "pt-BR": [
+              {
+                "text": "Carteira Nacional de Habilitação (CNH)"
+              },
+              {
+                "text": "CNH Categoria A"
+              },
+              {
+                "text": "CNH Categoria B"
+              },
+              {
+                "text": "Driver's license",
+                "lang": "en"
+              }
+            ],
+            "en-US": []
+          }
+        }
+      ]
+    }
+  ],
+  "sfia": [
+    {
+      "code": "USUP",
+      "name": {
+        "pt-BR": "Gestão de incidentes",
+        "en-US": "Incident management"
+      },
+      "level": 3,
+      "evidence": {
+        "pt-BR": "Na Lukos Tecnologia, diagnostiquei problemas de ERP e PDV no suporte N1 e encaminhei chamados a outros níveis. No Instituto Alpha de Saúde Integral, atendi incidentes de sistemas hospitalares no N1 e no N2. Orientei usuários nas duas funções.",
+        "en-US": "I handle and diagnose L1/L2 incidents in ERP/POS systems and hospital environments, guide users, and escalate unresolved issues."
+      },
+      "evidence_ids": [
+        "lukos",
+        "instituto-alpha"
+      ]
+    },
+    {
+      "code": "NTAS",
+      "name": {
+        "pt-BR": "Suporte a redes",
+        "en-US": "Network support"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Instalo e mantenho redes FTTH e rádio, com cabo drop, SC/APC, ONU/ONT e roteadores; diagnostico com power meter, OTDR e VFL.",
+        "en-US": "I install and maintain FTTH networks and radio links using drop cables, SC/APC, ONUs/ONTs, and routers. I diagnose issues with an optical power meter, OTDR, and VFL."
+      },
+      "evidence_ids": [
+        "realfort"
+      ]
+    },
+    {
+      "code": "HSIN",
+      "name": {
+        "pt-BR": "Instalação e remoção de sistemas",
+        "en-US": "Systems installation and removal"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Instalo, configuro e mantenho estações, periféricos e ativos em ambiente corporativo e hospitalar.",
+        "en-US": "I install, configure, and maintain workstations, peripherals, and assets in corporate and hospital environments."
+      },
+      "evidence_ids": [
+        "instituto-alpha"
+      ]
+    },
+    {
+      "code": "ASUP",
+      "name": {
+        "pt-BR": "Suporte a aplicações",
+        "en-US": "Application support"
+      },
+      "level": 3,
+      "evidence": {
+        "pt-BR": "Presto suporte a ERP/PDV, configuro sistemas, diagnostico remotamente e oriento usuários em NF-e/NFC-e.",
+        "en-US": "I support ERP/POS systems, configure systems, diagnose issues remotely, and guide users on NF-e/NFC-e, Brazilian electronic invoices."
+      },
+      "evidence_ids": [
+        "lukos"
+      ]
+    },
+    {
+      "code": "ITOP",
+      "name": {
+        "pt-BR": "Operações de infraestrutura",
+        "en-US": "Infrastructure operations"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Apoio o monitoramento e a manutenção de infraestrutura, registro incidentes e executo rotinas de suporte.",
+        "en-US": "I assist with infrastructure monitoring and maintenance, record incidents, and carry out support routines."
+      },
+      "evidence_ids": [
+        "instituto-alpha"
+      ]
+    },
+    {
+      "code": "PROG",
+      "name": {
+        "pt-BR": "Programação/desenvolvimento de software",
+        "en-US": "Programming/software development"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Orquestro o trabalho dos agentes de IA que implementam este portfólio em HTML e CSS. Reviso as alterações. O projeto usa controle de versão e publicação automatizada.",
+        "en-US": "I orchestrate the work of the AI agents that implement this portfolio in HTML and CSS. I review their changes. The project uses version control and automated publishing."
+      },
+      "evidence_ids": [
+        "portfolio-pessoal"
+      ]
+    },
+    {
+      "code": "CHMG",
+      "name": {
+        "pt-BR": "Controle de mudanças",
+        "en-US": "Change control"
+      },
+      "level": 2,
+      "evidence": {
+        "pt-BR": "Avalio o impacto das mudanças no portfólio e reviso as alterações. Registro as mudanças em commits para acompanhar o histórico e permitir reversões.",
+        "en-US": "I assess the impact of portfolio changes and review them. I record changes in commits to track the history and support reverts."
+      },
+      "evidence_ids": [
+        "portfolio-pessoal"
+      ]
+    }
+  ],
+  "nice": {
+    "role_summary": {
+      "pt-BR": "Tarefas selecionadas do papel Technical Support (IO-WRL-007).",
+      "en-US": "Selected tasks from the Technical Support work role (IO-WRL-007)."
+    },
+    "source_url": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/nice-framework-current-versions",
+    "source_label": "NICE Framework Components v2.2.0",
+    "tasks": [
+      {
+        "code": "T0237",
+        "title": {
+          "pt-BR": "Diagnóstico de hardware e software",
+          "en-US": "Troubleshooting hardware and software"
+        },
+        "evidence": {
+          "pt-BR": "Na Lukos, diagnostiquei e resolvi problemas no ERP, na rede e nos dispositivos dos clientes por acesso remoto.",
+          "en-US": "At Lukos, I remotely diagnosed and resolved issues with the ERP system, networks, and customer devices."
+        },
+        "evidence_ids": [
+          "lukos"
+        ]
+      },
+      {
+        "code": "T1412",
+        "title": {
+          "pt-BR": "Treinamento técnico a clientes",
+          "en-US": "Technical training for customers"
+        },
+        "evidence": {
+          "pt-BR": "Na Lukos, treinei e orientei clientes no uso do sistema ERP e PDV.",
+          "en-US": "At Lukos, I trained and guided customers in using the ERP and POS system."
+        },
+        "evidence_ids": [
+          "lukos"
+        ]
+      },
+      {
+        "code": "T1567",
+        "title": {
+          "pt-BR": "Configuração de software e periféricos",
+          "en-US": "Configuring software and peripherals"
+        },
+        "evidence": {
+          "pt-BR": "Configurei sistemas para clientes da Lukos e impressoras no Instituto Alpha.",
+          "en-US": "I configured systems for Lukos customers and printers at Instituto Alpha."
+        },
+        "evidence_ids": [
+          "lukos",
+          "instituto-alpha"
+        ]
+      }
+    ]
+  }
+}
