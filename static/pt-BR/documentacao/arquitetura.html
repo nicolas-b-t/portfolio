@@ -31,14 +31,15 @@
     <section class="hero wrap">
       <p class="kicker noprint">Documentação</p>
       <h1>Arquitetura do portfólio</h1>
-      <p class="lead">Conheça as partes do site e o caminho dos arquivos até o navegador.</p>
+      <p class="lead">Vai mudar uma página? Descubra onde editar e como a alteração chega ao navegador.</p>
     </section>
 
     <section class="wrap" id="componentes">
       <h2>Componentes e dados</h2>
+      <p>As quatro páginas principais são geradas. A página inicial e a página de projetos de cada idioma usam dados de <code>content/</code>. As prévias dos perfis, as páginas de documentação e as outras páginas manuais são editadas em <code>static/</code>.</p>
       <dl class="project-summary">
-        <dt>Interface</dt><dd>Páginas HTML e folhas CSS compartilhadas: <code>styles.css</code> (estrutura semântica, acessibilidade e impressão em <code>@layer</code>), <code>theme.css</code> (tokens visuais claro/escuro em <code>@layer theme</code> para personalização) e <code>planejamento.css</code> complementar nas páginas de Pendências e Roadmap. Os links e os grupos recolhíveis usam controles nativos do navegador.</dd>
-        <dt>Conteúdo</dt><dd>Dados estruturados em JSON na pasta <code>content/</code> (<code>locales.json</code>, <code>ui/*.json</code> e <code>profile/*.json</code>), com dados fictícios de exemplo em <code>content/sample/</code> e área de entrada privada em <code>intake/</code> (fora do Git). O núcleo em Python sem dependências (<code>src/</code>) valida os dados e gera <code>index.html</code> e <code>projetos.html</code> em <code>pt-BR</code> e <code>en</code>; a versão brasileira orienta os fatos comuns.</dd>
+        <dt>Interface</dt><dd>O HTML organiza o conteúdo. Em <code>styles.css</code> ficam a estrutura, os estilos de foco e a impressão. Em <code>theme.css</code> ficam as variáveis de cor e fonte. <code>planejamento.css</code> complementa as páginas de planejamento. Links e detalhes que abrem e fecham usam recursos do próprio HTML.</dd>
+        <dt>Conteúdo</dt><dd>Use <code>content/profile/</code> para os fatos do perfil e dos projetos, <code>content/ui/</code> para os rótulos e <code>content/locales.json</code> para os idiomas. O Python em <code>src/</code> confere esses dados e gera o HTML. Para praticar, use os exemplos fictícios em <code>content/sample/</code>. Os documentos pessoais ficam na parte privada de <code>intake/</code> e não entram no Git.</dd>
         <dt>Recursos</dt><dd>As páginas usam imagens, ícones e PDFs locais. Os links externos levam a perfis, demonstrações e publicações.</dd>
       </dl>
     </section>
@@ -49,7 +50,7 @@
         <li>A raiz oferece português do Brasil e inglês.</li>
         <li>Cada versão ativa tem currículo, projetos, galeria, rede e recomendações.</li>
         <li>Português europeu e as duas variantes de espanhol levam ao aviso de preparação.</li>
-        <li>O painel e Projetos e pesquisas compõem a estrutura oficial em <code>pt-BR</code> e <code>en</code>; a documentação em <code>pt-BR/documentacao/</code> é vinculada no card do portfólio, e as prévias (<code>painel.html</code> e <code>projetos-experimental.html</code>) permanecem acessíveis para comparação pelo rodapé.</li>
+        <li>Os rodapés das páginas principais dão acesso ao <a href="../experimentais.html">menu experimental em português</a> ou à <a href="../../en/perfil-experimental/index.html">prévia em inglês</a>. A <a href="../portfolio-experimental.html#documentacao">entrada da documentação</a> reúne os guias técnicos.</li>
       </ul>
     </section>
 
@@ -58,13 +59,14 @@
       <ol>
         <li>O Git registra as mudanças no conteúdo estruturado, nos geradores, nos temas e nas páginas estáticas.</li>
         <li>Antes da entrega, o comando local <code>python3 -m src.cli serve</code> (ou <code>testar-local.bat</code> no Windows) valida e exibe o site em <code>127.0.0.1</code> com suporte a <code>/portfolio/</code> e <code>404.html</code>.</li>
-        <li>O GitHub Actions executa o job <code>verify</code> (testes unitários, auditoria estática de HTML/tema e checagem de sincronia <code>build --check</code>) antes de reunir somente <code>static/</code> para publicação.</li>
+        <li>O GitHub Actions executa <code>verify</code>, o conjunto de testes automáticos. Ele roda os testes de Python, confere HTML e tema e usa <code>build --check</code> para verificar que os arquivos gerados correspondem aos dados. Só depois o GitHub reúne <code>static/</code> para publicação.</li>
         <li>O GitHub Pages disponibiliza o site estático, que o navegador carrega por HTTPS.</li>
       </ol>
     </section>
 
     <section class="wrap" id="referencias">
       <h2>Decisões e guias no repositório</h2>
+      <p>Para praticar esse fluxo, siga o <a href="https://github.com/nicolas-b-t/portfolio/blob/main/README.md#primeira-altera%C3%A7%C3%A3o">roteiro da primeira alteração</a>.</p>
       <ul>
         <li><a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/decisoes.md#0023--functional-core-imperative-shell-sem-depend%C3%AAncias-%C3%A1rea-intake-replic%C3%A1vel-e-tema-visual-substitu%C3%ADvel-themecss">Decisão 0023</a>: núcleo em Python sem dependências, dados em <code>content/</code> e tema isolado em <code>theme.css</code>.</li>
         <li><a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/documentacao-formal/arquitetura.md">Arquitetura formal (DOC-ARQ-01)</a>: módulos, matriz das 57 páginas e ondas de adoção.</li>

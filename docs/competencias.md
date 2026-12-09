@@ -1,5 +1,7 @@
 # Competências e frameworks de referência
 
+Se você vai editar uma competência, descubra primeiro se ela é uma tag do currículo, uma habilidade SFIA (com nível de responsabilidade) ou uma tarefa NICE (uma atividade de trabalho em cibersegurança). As três coisas têm papéis diferentes no site.
+
 Este documento explica o SFIA e o NICE, sua utilidade e a forma de aplicação neste projeto.
 As declarações factuais continuam em `dados-pessoais/fontes/competencias-declaradas.json` (local, ignorado pelo Git).
 Consulte as [habilidades com comprovação pendente](../static/pt-BR/documentacao/pendencias.html#habilidades).

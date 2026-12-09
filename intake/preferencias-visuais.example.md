@@ -1,5 +1,7 @@
 # Preferências visuais (modelo copiável)
 
+Preencha só as escolhas que você já consegue descrever, como uma cor, contraste ou fonte. Comece por uma mudança pequena e confira o resultado na prévia.
+
 > Copie este arquivo para **`intake/preferencias-visuais.md`** (ignorado pelo Git) e preencha apenas o que quiser alterar. O agente aplicará as mudanças exclusivamente em `static/assets/css/theme.css` (`@layer theme`).
 
 ## 1. Preset gráfico sugerido

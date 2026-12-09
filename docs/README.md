@@ -1,5 +1,7 @@
 # Documentação do portfólio
 
+Primeira contribuição? Siga o roteiro do [README principal](../README.md). Depois, use as tabelas abaixo para encontrar a regra ou a referência da sua tarefa. Para acompanhar o trabalho pelo navegador, abra a [documentação em HTML](../static/pt-BR/documentacao/index.html).
+
 Consulte o guia relacionado à alteração.
 As regras gerais estão em [AGENTS.md](../AGENTS.md).
 As normas citadas são referências técnicas; o projeto não declara conformidade ou certificação.
@@ -16,7 +18,7 @@ As normas citadas são referências técnicas; o projeto não declara conformida
 | acompanhar os marcos e próximos passos do portfólio | [Roadmap](https://nicolas-b-t.github.io/portfolio/pt-BR/documentacao/roadmap.html) |
 | entender uma decisão | [Decisões](decisoes.md) |
 | escrever ou revisar um texto | [Manutenção](manutencao.md), seção Redação |
-| adicionar conteúdo novo | [Padrão de HTML](padrao-html.md) |
+| adicionar conteúdo novo | [Roteiro da primeira alteração](../README.md#primeira-alteração) e [Padrão de HTML](padrao-html.md) para conferir o resultado |
 
 ## Operação
 
@@ -50,7 +52,7 @@ Comece pelo [índice da documentação formal](documentacao-formal/README.md): o
 | Currículo publicado no site | [CV-NicolasBt-2026-12-01](curriculos/CV-NicolasBt-2026-12-01/README.md) | Edição publicada |
 | Europass, ATS, fontes externas e repertório técnico | [Referências](referencias/README.md) | Referência |
 | Listas e traduções de tags | [Listas de tags](listas-de-tags/README.md) | Referência |
-| Histórico de mudanças | [CHANGELOG](../CHANGELOG.md) | Referência |
+| Mudanças no Git e alterações locais | [Histórico de mudanças](../CHANGELOG.md) | Registro por data |
 
 ## Histórico
 

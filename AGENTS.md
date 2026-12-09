@@ -1,5 +1,7 @@
 # Orientações do projeto
 
+Leia estas regras antes de editar. Para ver onde mexer e quais comandos rodar, comece pelo [README](README.md).
+
 Estas regras se aplicam ao repositório inteiro.
 Este arquivo é auto-contido: não depende de instruções fora da raiz do projeto, para permitir sandboxing.
 

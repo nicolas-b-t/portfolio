@@ -1,11 +1,13 @@
 # Processos do projeto
 
+Este guia mostra como propor, verificar e registrar uma mudança. Nos diagramas, siga as setas da esquerda para a direita. Códigos como G0 e G1 indicam pontos em que se decide se o trabalho pode avançar.
+
 > DOC-PRC-01 · versão 1.1 · situação: vigente · base: b30404a · revisão: 2026-12-08 · responsável: operador
 
 ## 1. Objetivo e escopo
 
 Este documento descreve os processos de mudança, publicação, edição de currículo e incidente.
-Os diagramas usam Mermaid e uma notação adaptada de BPMN, sem conformidade com BPMN 2.0.
+Os diagramas usam Mermaid, uma forma de escrever diagramas com texto, e tomam emprestada parte da notação de processos BPMN. O projeto não declara conformidade com BPMN 2.0.
 As regras vêm de `manutencao.md`, `requisitos.md` e `decisoes.md`. Nenhum processo novo é criado.
 
 ## 2. Papéis
@@ -52,7 +54,11 @@ flowchart LR
   R1 --> A1 --> R2 --> A2 --> A3 --> R3 --> H1 --> H2 --> A4
 ```
 
-Passos: descrever pedido e fonte; analisar impacto; obter autorização; fazer mudança pequena (em `content/` + `src.cli build` quando aplicável); validar localmente com `python3 -m unittest -v`, `python3 -m src.cli validate`, `python3 -m src.cli build --check` e prévia local (`src.cli serve` / `testar-local.bat`); usar mensagem de commit clara; registrar no `CHANGELOG` e nos requisitos; deixar o job `verify` validar antes da publicação no Pages e conferir a página publicada.
+1. Registre o pedido e a fonte, revise o impacto e confirme o escopo com o responsável.
+2. Para páginas geradas, edite `content/` e rode `python3 -m src.cli build`. Para uma página manual, altere o HTML em `static/`.
+3. Rode os comandos da [primeira alteração](../../README.md#primeira-alteração) e teste na prévia.
+4. Registre a mudança no histórico e nos requisitos afetados. Use uma mensagem de commit que descreva o resultado.
+5. Depois da autorização de publicação, confira a execução de `verify` no GitHub Actions e abra a página publicada.
 
 ## 5. PRC-02 Edição de currículo
 

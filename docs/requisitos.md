@@ -1,5 +1,7 @@
 # Requisitos do site
 
+Escolha o requisito pela tarefa que está mudando. Requisitos funcionais descrevem o que o visitante consegue fazer. Os não funcionais descrevem qualidades como acessibilidade, tempo de carregamento e manutenção. Use o ID para ligar a alteração ao teste correspondente.
+
 Catálogo aceito em 02/11/2026, na fase 02 do [plano](historico/plano-12-fases.md).
 O catálogo das fontes normativas históricas fica em `docs/referencias/repertorio-tecnico-site/`; o conteúdo foi arquivado em `_arquivo/site-curriculo-portfolio/2026-11-03/repertorio-tecnico-site/`. As demais fontes são os documentos do projeto e as decisões registradas.
 Os requisitos marcados como vigentes descrevem o comportamento atual. O catálogo aceito é a linha de base.
@@ -95,7 +97,7 @@ As características de qualidade seguem o CPRE §3.8, páginas 29 e 30:
 | NFR-02 | O site não usa JavaScript, formulário, iframe ou rastreador. | Essencial | AGENTS.md; D-09. | Zero `<script>`, `<form>`, `<iframe>`, `style=` e código de analytics. | Vigente. |
 | NFR-03 | O site usa recursos locais e fontes do sistema. | Essencial | AGENTS.md; auditoria de 02/11/2026. | Nenhum recurso de fonte, imagem ou script é carregado de servidor externo. | Vigente. |
 | NFR-04 | O desempenho é avaliado por teste empírico, com economia de recursos. | Essencial | D-08; R07. | O teste fica registrado; não há meta numérica inventada. | Vigente. |
-| NFR-05 | O layout funciona de 320 CSS px até tela ampla, sem rolagem horizontal. | Essencial | WCAG 2.2; auditoria de 02/11/2026. | A 320 CSS px, o conteúdo fica legível e sem transbordamento horizontal. | Vigente. |
+| NFR-05 | A página funciona de 320 pixels CSS até uma tela ampla, sem rolagem horizontal na página inteira. | Essencial | WCAG 2.2 e auditoria de 02/11/2026. | A 320 pixels CSS, confira que o conteúdo continua legível. Se a faixa de atalhos rolar lateralmente, confira que todos os links continuam alcançáveis e que a página não se move para os lados. | Vigente. |
 | NFR-06 | O site respeita tema claro, tema escuro, impressão e `prefers-reduced-motion`. | Esperado | `static/assets/css/styles.css`; AGENTS.md. | As quatro condições funcionam nas páginas conferidas. | Vigente. |
 | NFR-07 | O HTML é semântico, com hierarquia de títulos e um `h1` por página. | Essencial | HTML Living Standard; AGENTS.md. | Cada página tem um `h1`; a hierarquia não salta níveis sem motivo; o HTML passa em uma validação declarada e registrada. | Parcial; validação pendente. |
 | NFR-08 | A publicação usa permissões mínimas, ações fixadas e nenhum segredo no repositório. | Essencial | NIST SSDF 800-218; auditoria de 02/11/2026. | Workflow com `contents: read`; ações por SHA; nenhum segredo; 2FA concluído; alterações na `main` autorizadas. | Vigente. O responsável confirmou o encerramento de [PR-04](../static/pt-BR/documentacao/pendencias.html#protecao-main) em 24/11/2026. |

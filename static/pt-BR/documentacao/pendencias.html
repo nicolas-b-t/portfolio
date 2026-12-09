@@ -30,8 +30,9 @@
 
   <main id="conteudo" tabindex="-1">
     <header class="wrap hero planning-hero">
-      <p class="meta">Revisão em <time datetime="2026-11-30">30 de novembro de 2026</time></p>
+      <p class="meta">Revisão em <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
       <h1>Pendências do portfólio</h1>
+      <p class="lead">Veja o que ainda precisa de teste ou evidência. Use o código da tarefa ao registrar um resultado.</p>
       <nav class="nav" aria-label="Nesta página">
         <a href="#tecnicas">Pendências vigentes</a>
         <a href="#organizacao-experimentais">Organização das páginas experimentais</a>
@@ -74,19 +75,19 @@
           <article class="card" id="ensaios-acessibilidade">
             <p class="meta">P-04 · Aberta · Agente e responsável</p>
             <h4 id="p-10">Testar zoom, tema escuro, impressão e leitor de tela</h4>
-            <p>Completar os ensaios de zoom real, tema escuro, impressão e leitor de tela. A auditoria registrou o contraste e a inspeção do CSS. Registrar os resultados e fechar TEST-01.</p>
+            <p>A prévia foi conferida em Chromium com teclado, impressão, tema escuro e zoom simulado. Os testes com axe não apontaram falhas de contraste nos dois perfis nem no menu nos cenários revistos. Verifique zoom pelo controle do navegador, leitor de tela e as etiquetas douradas no tema escuro das páginas de <a href="../portfolio-experimental.html">gestão do portfólio</a> e <a href="../carreira-experimental.html">plano de carreira</a>. Registre os resultados antes de fechar TEST-01.</p>
             <p class="task-source">Origem em TEST-01, NFR-01 e nos <a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/plano-auditoria-estetica-textual.md#limites-da-auditoria">limites da auditoria</a>.</p>
           </article>
           <article class="card" id="validacao-html">
             <p class="meta">P-05 · Parcial · Agente</p>
             <h4 id="p-11">Validar HTML e hierarquia de títulos</h4>
-            <p>Executar a validação formal do HTML conforme o HTML Living Standard e registrar o resultado. A auditoria no CI (<a href="#verificacoes-automatizadas">PR-10</a>) já verifica <code>h1</code>, hierarquia de títulos, links internos e contraste nas 57 páginas.</p>
+            <p>Executar a validação formal do HTML conforme o HTML Living Standard e registrar o resultado. O GitHub Actions (<a href="#verificacoes-automatizadas">PR-10</a>) já faz verificações estáticas de títulos, links internos e contraste do tema. A validação formal do HTML permanece neste item.</p>
             <p class="task-source">Origem em NFR-07 e nos <a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/plano-auditoria-estetica-textual.md#resultados-verificados">resultados da auditoria</a>.</p>
           </article>
           <article class="card" id="ensaio-navegador-celular">
             <p class="meta">P-06 · Parcial · Agente</p>
             <h4 id="p-12">Testar o site em navegador atual e em celular</h4>
-            <p>Registrar a versão do navegador, a largura da tela e o resultado em celular real. A auditoria conferiu 12 páginas a 320, 768 e 1280 CSS px em navegador interno.</p>
+            <p>A prévia da barra fixa foi conferida no Chromium entre 320 e 1440 pixels CSS, incluindo toque simulado. Para concluir, registre a versão do navegador, a largura da tela e o resultado em um celular físico.</p>
             <p class="task-source">Origem em NFR-11 e na <a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/plano-auditoria-estetica-textual.md">auditoria do site</a>.</p>
           </article>
         </div>
@@ -109,7 +110,7 @@
           <article class="card" id="menu-rapido-persistente">
             <p class="meta">P-10 · Em confirmação · Agente</p>
             <h4>Manter o menu de acesso rápido visível</h4>
-            <p>Oferecer links diretos às seções durante a rolagem. Avaliar uma barra compacta no topo ou na parte inferior da tela.</p>
+            <p>A barra fixa no topo foi verificada nas dez prévias que têm atalhos. Em tela estreita, role a faixa para os lados. Nos perfis, confira também se o atalho marcado segue a URL. Falta repetir os testes depois da publicação.</p>
             <p class="task-source">Referência de comportamento na <a href="../estudo-terminal.html">proposta 03, Terminal</a>.</p>
           </article>
           <article class="card" id="competencias-recolhiveis">
@@ -123,7 +124,7 @@
             <p>Usar blocos compactos para aproveitar melhor o espaço e facilitar a leitura de várias experiências com menos rolagem.</p>
           </article>
         </div>
-        <p class="task-source">Implementação conferida localmente. Falta confirmar as três mudanças nas prévias publicadas.</p>
+        <p class="task-source">P-10 a P-12 registram mudanças conferidas localmente. Confirme a barra, as listas que abrem e fecham e os cartões de experiência na versão publicada antes de mover os itens para <a href="#resolvidas">Pendências resolvidas</a>.</p>
       </section>
     </section>
 

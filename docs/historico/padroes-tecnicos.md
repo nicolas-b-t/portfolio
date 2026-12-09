@@ -1,5 +1,7 @@
 # Padrões técnicos aplicados ao portfólio
 
+Use este resumo para localizar o que cada fase decidiu, o que foi entregue e o que ficou de fora. Os números de arquivos e as ferramentas descritos pertencem à revisão de novembro de 2026.
+
 Resumo do registro das 12 fases, revisado em 03/11/2026.
 O texto integral de 61 KB foi arquivado em `_arquivo/site-curriculo-portfolio/2026-11-03/padroes-tecnicos-integral.md` e permanece no histórico Git.
 As regras vivas estão em [Manutenção](../manutencao.md) e [Requisitos](../requisitos.md).
@@ -11,7 +13,7 @@ Nenhuma fase declara conformidade, certificação ou equivalência com norma.
 ## 1. Gestão — fase 01
 
 **Decisão:** aplicar parcialmente o PM2 3.1.
-Mantidos ficha do projeto, partes interessadas, plano de trabalho, riscos, decisões e portas de fase.
+Mantidos ficha do projeto, partes interessadas, plano de trabalho, riscos, decisões e condições para avançar de fase.
 Dispensados caso de negócio, manual do projeto, externalização, transição e comitê diretivo.
 O responsável acumula as funções de decisão; o agente exerce PM e PCT.
 
@@ -25,12 +27,12 @@ O responsável acumula as funções de decisão; o agente exerce PM e PCT.
 
 **Resultado:** catálogo com 15 requisitos funcionais e 11 não funcionais, glossário de 11 termos, priorização e matriz de rastreabilidade; aceito em 02/11/2026.
 
-**Limite:** sem elicitação com usuários externos, ferramenta de requisitos ou conformidade com o CPRE.
+**Limite:** sem entrevistas para levantar necessidades com usuários externos, ferramenta de requisitos ou conformidade com o CPRE.
 
 ## 3. Processos e qualidade — fase 03
 
 **Decisão:** aplicar o ISTQB CTFL 4.0.1 de forma parcial.
-Foram adotados processo de teste, níveis adaptados, abordagem por risco, Definition of Done e registro de defeito.
+Foram adotados processo de teste, níveis adaptados, abordagem por risco, uma lista de condições para concluir uma tarefa (Definition of Done) e um registro de problemas.
 
 **Resultado:** o piloto D-001 corrigiu a numeração da seção de mudanças; `git diff --check` limpo.
 

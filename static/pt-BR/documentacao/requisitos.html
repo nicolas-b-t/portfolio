@@ -31,7 +31,7 @@
     <section class="hero wrap">
       <p class="kicker noprint">Documentação</p>
       <h1>Requisitos do portfólio</h1>
-      <p class="lead">Veja o que o site oferece e os critérios que orientam sua revisão.</p>
+      <p class="lead">Vai mudar uma tela? Encontre o comportamento esperado e saiba o que testar antes de entregar.</p>
       <nav class="section-nav" aria-label="Nesta página">
         <a class="btn ghost" href="#funcionais">Funcionais</a>
         <a class="btn ghost" href="#nao-funcionais">Não funcionais</a>
@@ -40,6 +40,7 @@
 
     <section class="wrap" id="funcionais">
       <h2>Requisitos funcionais</h2>
+      <p>São as tarefas que alguém consegue fazer no site. Use códigos como <code>FR-08</code> para ligar uma mudança ao teste que a confirma.</p>
       <dl class="project-summary">
         <dt id="FR-01"><code>FR-01</code> · Idiomas ativos</dt>
         <dd>Alternar entre português do Brasil e inglês. As variantes em preparação levam a um aviso com acesso aos idiomas ativos.</dd>
@@ -52,13 +53,13 @@
         <dt id="FR-05"><code>FR-05</code> · Contato</dt>
         <dd>Encontrar os canais de contato e identificar o destino de cada link.</dd>
         <dt id="FR-06"><code>FR-06</code> · Galeria de trabalho</dt>
-        <dd>Consultar imagens locais com legenda e texto alternativo.</dd>
+        <dd>Consultar imagens com legenda e com uma descrição textual para quem não vê a imagem.</dd>
         <dt id="FR-07"><code>FR-07</code> · Recomendações</dt>
         <dd>Encontrar a fonte de cada indicação e os créditos aplicáveis.</dd>
         <dt id="FR-08"><code>FR-08</code> · Download do currículo</dt>
         <dd>Baixar os PDFs padrão e com barra lateral no idioma escolhido.</dd>
         <dt id="FR-09"><code>FR-09</code> · Cópia estruturada</dt>
-        <dd>Manter os fatos das cópias estruturadas de currículo e projetos coerentes com a apresentação da página.</dd>
+        <dd>Manter os mesmos fatos na página visível e nos blocos de dados usados por ferramentas de leitura automática.</dd>
         <dt id="FR-10"><code>FR-10</code> · Organização de competências</dt>
         <dd>Conservar as categorias, subcategorias e níveis declarados. Usar listas expansíveis onde há mais itens.</dd>
         <dt id="FR-11"><code>FR-11</code> · Entrada por idioma</dt>
@@ -70,7 +71,7 @@
         <dt id="FR-14"><code>FR-14</code> · Ativação de outra variante</dt>
         <dd>Reutilizar a estrutura e a folha de estilos, com conteúdo, links e acessibilidade revisados antes de ativar uma variante.</dd>
         <dt id="FR-15"><code>FR-15</code> · Perfil SFIA</dt>
-        <dd>Consultar a autoavaliação de habilidades com nível e evidência.</dd>
+        <dd>Consultar a autoavaliação de habilidades no SFIA e ver o nível e o exemplo que sustenta cada habilidade.</dd>
         <dt id="FR-16"><code>FR-16</code> · Publicações acadêmicas</dt>
         <dd>Encontrar tipo, ano, título, crédito de autoria, veículo e DOI ou link. Relacionar a publicação à ficha do projeto quando aplicável.</dd>
       </dl>
@@ -78,6 +79,7 @@
 
     <section class="wrap" id="nao-funcionais">
       <h2>Requisitos não funcionais</h2>
+      <p>São qualidades que a página precisa manter, como foco visível e leitura sem rolar a página para os lados. Nos testes, um pixel CSS é a unidade de largura que o navegador usa para organizar o conteúdo.</p>
       <dl class="project-summary">
         <dt id="NFR-01"><code>NFR-01</code> · Acessibilidade</dt>
         <dd>Usar a WCAG 2.2 nível AA como alvo e verificar teclado, foco, nomes acessíveis e contraste.</dd>
@@ -88,7 +90,7 @@
         <dt id="NFR-04"><code>NFR-04</code> · Desempenho</dt>
         <dd>Comparar mudanças que afetam o carregamento com medições em condições equivalentes.</dd>
         <dt id="NFR-05"><code>NFR-05</code> · Telas pequenas</dt>
-        <dd>Verificar que o conteúdo e os controles ficam legíveis a partir de 320 CSS px sem rolagem horizontal.</dd>
+        <dd>A partir de 320 pixels CSS, conferir que a página fica legível sem rolar para os lados. A faixa de atalhos das prévias pode rolar por conta própria. Todos os seus links precisam continuar acessíveis.</dd>
         <dt id="NFR-06"><code>NFR-06</code> · Temas e impressão</dt>
         <dd>Respeitar o tema do sistema, a preferência de movimento reduzido e os estilos de impressão.</dd>
         <dt id="NFR-07"><code>NFR-07</code> · Semântica do HTML</dt>
@@ -100,6 +102,7 @@
         <dt id="NFR-11"><code>NFR-11</code> · Navegadores e celular</dt>
         <dd>Conferir as tarefas principais em navegadores atuais e em dispositivos móveis.</dd>
       </dl>
+      <p>Para consultar o catálogo com critérios de aceite e verificação, abra os <a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/requisitos.md">requisitos no repositório</a>. Veja em <a href="pendencias.html#tecnicas">Pendências</a> quais testes ainda faltam.</p>
     </section>
   </main>
 

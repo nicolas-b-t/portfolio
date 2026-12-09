@@ -1,5 +1,7 @@
 # Referências para manutenção
 
+Procure aqui a origem de uma regra ou texto citado. Cada entrada ajuda a identificar a fonte. Ao usar uma referência no site, confira se é preciso atribuir autoria ou preservar uma licença.
+
 Fontes úteis ao currículo, à leitura por ATS e à publicação.
 Cópias integrais de normas não acompanham o repositório.
 

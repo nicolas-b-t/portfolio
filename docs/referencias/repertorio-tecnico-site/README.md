@@ -1,5 +1,7 @@
 # Repertório técnico do site
 
+Consulte este arquivo para identificar o conteúdo guardado no acervo técnico. O catálogo ajuda a localizar a fonte e o índice explica a organização antiga.
+
 O conteúdo foi arquivado em 03/11/2026 em `_arquivo/site-curriculo-portfolio/2026-11-03/repertorio-tecnico-site/`.
 Este README, o catálogo e o índice permanecem como registro.
 Seleção realizada em 30/10/2026 para o portfólio estático HTML/CSS.

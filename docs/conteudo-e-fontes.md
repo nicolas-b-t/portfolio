@@ -1,5 +1,7 @@
 # Conteúdo, fontes e atribuições
 
+Antes de mudar um cargo, data, curso ou descrição de projeto, encontre o item neste documento e confira a fonte. Se a mudança for comum às duas versões, revise português e inglês na mesma entrega.
+
 Este documento concentra os fatos e limites necessários à manutenção do conteúdo.
 O texto vigente em pt-BR orienta as traduções. As declarações do responsável em `dados-pessoais/fontes/competencias-declaradas.json` preservam as confirmações recebidas.
 

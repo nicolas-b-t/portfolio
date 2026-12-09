@@ -1,5 +1,7 @@
 # Currículos gerais V3
 
+Esta pasta guarda a edição V3. Use a lista para escolher o PDF pelo idioma e formato. As datas e os vínculos registram o que constava no currículo na época.
+
 Edição: 15 de outubro de 2026.
 São dez PDFs de quatro páginas, com conteúdo baseado no site e dois formatos por idioma.
 

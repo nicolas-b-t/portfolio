@@ -1,5 +1,7 @@
 # Relatos profissionais em validação
 
+Este é um caderno de trabalho. Procure a fonte e a confirmação antes de aproveitar um relato no currículo. Use os itens em aberto para saber qual prova ainda precisa ser reunida.
+
 Registro de trabalho iniciado em 23/11/2026 a partir das declarações do responsável nesta conversa. Serve para preparar o perfil profissional e identificar evidências a reunir. **Relato pessoal, preferência, artefato de projeto e resultado medido são tipos diferentes de informação.** Este documento não autoriza transformar uma preferência em experiência comprovada nem publicar métricas sem registro.
 
 ## Perfil profissional aprovado para publicação

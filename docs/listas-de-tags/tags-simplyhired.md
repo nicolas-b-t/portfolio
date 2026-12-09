@@ -1,5 +1,7 @@
 # Tags do SimplyHired
 
+Use este levantamento para comparar como vagas semelhantes descrevem atividades e ferramentas. Antes de usar uma palavra no currículo, confirme se ela descreve uma experiência real documentada.
+
 Consulta: 26/10/2026. Mercado: Brasil. Idioma das páginas: português brasileiro, com rótulos técnicos também em inglês.
 
 Esta lista reúne **416 tags distintas**, extraídas da seção **Qualificações** de **90 anúncios distintos** do SimplyHired.

@@ -5,6 +5,31 @@ O site publicado usa HTML e CSS, sem JavaScript ou backend; a geração local e 
 
 [Site publicado](https://nicolas-b-t.github.io/portfolio/) · [Currículos](docs/curriculos/README.md) · [Documentação](docs/README.md)
 
+## Primeira alteração
+
+1. Abra um terminal na pasta do projeto, onde está o arquivo `README.md`. Confira se o Git e o Python estão disponíveis com `git --version` e `python --version`. Em sistemas que usam o comando `python3`, use esse nome nos exemplos.
+2. Abra a prévia local seguindo a seção [Executar](#executar).
+3. Escolha o arquivo de origem conforme a mudança:
+
+   | Quero mudar... | Onde editar |
+   | --- | --- |
+   | Dados do currículo ou dos projetos nas páginas principais | `content/profile/`. Use `content/ui/` para rótulos por idioma e `content/locales.json` para a configuração de idiomas. |
+   | Perfil experimental, página de documentação ou outra página manual | O arquivo HTML correspondente em `static/`. |
+   | Cores e fontes | `static/assets/css/theme.css`. |
+   | Espaçamento, estrutura e estilos de interação | `static/assets/css/styles.css`. |
+
+4. Se alterar os dados das páginas geradas, rode `python -m src.cli build` para atualizar as quatro saídas em `static/`. Rode somente quando quiser gravar as páginas. Para conferir a sincronia sem gravar, use `build --check`.
+5. Execute a mesma sequência de verificação usada na publicação:
+
+   ~~~sh
+   python -m unittest -v
+   python -m src.cli validate
+   python -m src.cli build --check
+   git diff --check
+   ~~~
+
+6. Confira as páginas afetadas na prévia e registre o resultado no [histórico de mudanças](CHANGELOG.md). O CI, ou integração contínua, roda as verificações no GitHub antes de publicar. Um *commit* é o registro de um conjunto de alterações no Git. Veja [Publicar e manter](#publicar-e-manter) para entender o passo seguinte.
+
 ## Executar
 
 No Windows, dê clique duplo em `testar-local.bat` (na raiz ou pelo atalho `Testar-Portfolio-Local.bat` no Desktop) ou execute no terminal:
@@ -15,15 +40,15 @@ No Windows, dê clique duplo em `testar-local.bat` (na raiz ou pelo atalho `Test
 .\testar-local.bat --rebuild
 ```
 
-Com Python 3 em qualquer sistema operacional, execute na raiz:
+Na raiz, execute com Python 3. Use `python3` se esse for o nome do comando no seu sistema:
 
 ```sh
-python3 -m src.cli serve
-python3 -m src.cli serve --sample
-python3 -m src.cli serve --port 8080 --no-open
+python -m src.cli serve
+python -m src.cli serve --sample
+python -m src.cli serve --port 8080 --no-open
 ```
 
-Por padrão, o comando executa `validate` e `build --check`, sobe o servidor local sem cache em `http://127.0.0.1:8001/` (com suporte a `/portfolio/` e `404.html`) e abre `http://127.0.0.1:8001/pt-BR/index.html`.
+Por padrão, a prévia valida o site e confere as quatro páginas geradas antes de abrir `http://127.0.0.1:8001/pt-BR/index.html`. O endereço começa com `127.0.0.1` porque o servidor só aceita conexões do próprio computador. Veja a URL que o terminal informar se a porta 8001 estiver ocupada. `--sample` mostra dados fictícios sem gravar em `static/`.
 As páginas ativas ficam em `/pt-BR/` e `/en/`.
 Cada variante ativa tem currículo e portfólio (`index.html`), projetos e pesquisas (`projetos.html`), galeria, agradecimentos e uma página de recomendações (`recomendacoes.html`).
 O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perfil reúne suas seções em `perfil-experimental/index.html`.
@@ -48,12 +73,11 @@ Use `--port` para informar outra porta inicial se necessário. Encerre o servido
 └── dados-pessoais/       # Currículos originais e rascunhos, fora do Git
 ```
 
-Use `Get-ChildItem -Recurse -Depth 3 -Force | Where-Object { $_.FullName -notmatch '\\\.git\\' }` para inspecionar a árvore completa.
 As regras estão em [AGENTS.md](AGENTS.md). Os procedimentos estão em [Manutenção](docs/manutencao.md).
 
 ## Publicar e manter
 
-O [workflow](.github/workflows/pages.yml) publica somente `static/` após push em `main`.
+O [workflow](.github/workflows/pages.yml) é a sequência que o GitHub Actions executa quando alguém envia um commit para a branch `main`. Se os testes passarem, o GitHub Pages publica apenas a pasta `static/`.
 No GitHub, configure **Settings → Pages → Source → GitHub Actions**.
 O site usa HTTPS com HSTS e o HTTP redireciona com 301.
 A página 404 personalizada fica em `static/404.html`.

@@ -1,7 +1,8 @@
 # Modelos de HTML
 
-Modelos para copiar e preencher ao adicionar conteúdo em `static/pt-BR/index.html`.
-A norma que explica as regras está em [Padrão de HTML](../padrao-html.md).
+Os exemplos abaixo mostram a estrutura de um trecho HTML. Nas quatro páginas principais geradas, altere primeiro os arquivos de origem. Use estes modelos para entender a saída ou como referência ao editar uma página manual.
+
+Os modelos mostram como o HTML final organiza tela, impressão e dados estruturados. Veja as regras em [Padrão de HTML](../padrao-html.md).
 
 ## Índice
 
@@ -18,8 +19,8 @@ A norma que explica as regras está em [Padrão de HTML](../padrao-html.md).
 
 ## Como usar
 
-1. Copie o bloco para a seção certa.
-2. Preencha todos os `{{CAMPO}}`.
+1. Confira primeiro se a página é gerada. Se for, edite `content/` e siga a [primeira alteração](../../README.md#primeira-alteração). Para HTML manual, copie o trecho do modelo para a seção certa.
+2. Substitua todos os campos no formato `{{CAMPO}}` por valores confirmados.
 3. Apague os blocos marcados como `OPCIONAL` que não tiverem fonte confirmada.
 4. Espelhe o mesmo conteúdo na cópia oculta e, quando existir, na impressão.
 5. Rode a conferência da seção 8 do [Padrão de HTML](../padrao-html.md).

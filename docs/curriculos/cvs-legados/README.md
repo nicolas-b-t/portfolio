@@ -1,5 +1,7 @@
 # Currículos legados
 
+Use este índice para recuperar currículos anteriores à série de edições mensais. Cada pasta explica o formato e a situação da sua edição.
+
 | Edição | Arquivos |
 | --- | --- |
 | V3 | [PDFs, índice e manifesto](v3/README.md) |

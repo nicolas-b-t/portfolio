@@ -1,5 +1,7 @@
 # CV NicolasBt · 2026-11 · versão 04
 
+Use esta pasta para identificar os PDFs de novembro que continuam disponíveis por link direto. Se um link vier de uma prévia, confira o nome completo do PDF antes de sugerir a troca.
+
 Quarta edição de novembro de 2026, arquivada após a publicação da [edição de dezembro](../CV-NicolasBt-2026-12-01/README.md). Os quatro modelos derivam da [versão 03](../CV-NicolasBt-2026-11-03/README.md). Os PDFs seguem disponíveis nos endereços originais.
 
 | Idioma e modelo | Editável | PDF publicado |

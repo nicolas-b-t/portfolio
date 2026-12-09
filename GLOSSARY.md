@@ -1,6 +1,8 @@
 # Carreira e Publicação do Perfil
 
-Linguagem ubíqua para descrever a trajetória profissional, as qualificações e as edições publicadas do site do profissional.
+Use este glossário quando estiver em dúvida sobre o nome de um dado em `content/` ou de uma seção na interface. Por exemplo, curso livre vai em **Curso** e graduação vai em **Formação**.
+
+As definições ajudam a usar o mesmo vocabulário nos dados, na interface e nos guias. Esse vocabulário comum também é chamado de linguagem ubíqua.
 
 ## Language
 

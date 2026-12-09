@@ -1,5 +1,7 @@
 # Currículos
 
+Use a tabela para achar a edição certa. As páginas principais usam a edição de dezembro. As prévias ainda podem apontar para um PDF de novembro, então confira o link da página específica antes de trocar um arquivo. O nome da edição identifica a versão do currículo.
+
 | Edição | Situação | Pasta |
 | --- | --- | --- |
 | Dezembro de 2026 · versão 01 | Vigente nas páginas principais | [CV-NicolasBt-2026-12-01](CV-NicolasBt-2026-12-01/README.md) |

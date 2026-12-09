@@ -1,10 +1,16 @@
 # Histórico do projeto
 
-Registros de 15 de outubro, 2 e 3 de novembro de 2026.
-Este documento preserva decisões, medições e evidências da época.
-Ele não é instrução vigente.
+Use este arquivo para entender como o projeto chegou à estrutura atual. Os caminhos antigos abaixo descrevem o acervo da época. Para o trabalho de hoje, use [Manutenção](../manutencao.md) e consulte o [Roadmap](../../static/pt-BR/documentacao/roadmap.html).
+
+O registro reúne a reorganização de outubro e novembro e a atualização de dezembro de 2026. As medições e decisões mais antigas descrevem como o projeto funcionava naquele momento.
 
 Instruções atuais: [Manutenção](../manutencao.md), [Requisitos](../requisitos.md) e [Competências](../competencias.md).
+
+## Atualização de dezembro de 2026
+
+Em 8 de dezembro, os commits [0c2426e](https://github.com/nicolas-b-t/portfolio/commit/0c2426e) e [0d6d26e](https://github.com/nicolas-b-t/portfolio/commit/0d6d26e) registraram os primeiros ajustes de interface nos estudos visuais e nos perfis experimentais. A galeria ganhou controles mais claros, e os perfis foram reorganizados para telas estreitas.
+
+Em 9 de dezembro, o [histórico de mudanças](../../CHANGELOG.md#versão-de-9-de-dezembro-de-2026) passou a reunir a rodada local de ajustes. Ela abrange a barra fixa, o contraste, o acesso pelo teclado, a ordem do conteúdo dos perfis, o redirecionamento do SGCS e a revisão dos guias. Veja os próximos testes no [Roadmap](../../static/pt-BR/documentacao/roadmap.html#proximos).
 
 ## Organização e recuperação
 

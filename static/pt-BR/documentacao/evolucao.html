@@ -31,7 +31,7 @@
     <section class="hero wrap">
       <p class="kicker noprint">Documentação</p>
       <h1>Evolução do portfólio</h1>
-      <p class="lead">Acompanhe as entregas publicadas e as mudanças que podem ser comparadas nas prévias.</p>
+      <p class="lead">Acompanhe as entregas do site, as alterações registradas no Git e a revisão das páginas experimentais.</p>
     </section>
 
     <section class="wrap" id="publicado">
@@ -42,6 +42,27 @@
         <li>Rodada de acessibilidade, desempenho e paridade bilíngue promovida às páginas principais em <code>pt-BR</code> e <code>en</code> (foco visível, contraste WCAG AA, SVGs inline no CSS, <code>content-visibility: auto</code> e marcação <code>lang</code>/<code>hreflang</code>). <a href="../projetos.html#publicacao-sgcs">Ver publicação</a></li>
         <li>Arquitetura replicável e automação de qualidade entregues e publicadas em <time datetime="2026-12-08">08/12/2026</time> (<a href="https://github.com/nicolas-b-t/portfolio/blob/main/docs/decisoes.md#0023--functional-core-imperative-shell-sem-depend%C3%AAncias-%C3%A1rea-intake-replic%C3%A1vel-e-tema-visual-substitu%C3%ADvel-themecss">Decisão 0023</a>, <a href="https://github.com/nicolas-b-t/portfolio/blob/main/GLOSSARY.md">Glossário</a>): fonte única em JSON (<code>content/</code>), núcleo de validação e geração determinística em Python sem dependências (<code>src/</code>) para <code>index.html</code> e <code>projetos.html</code>, tema visual isolado em <code>theme.css</code> (<code>@layer theme</code>), área <code>intake/</code>, dados fictícios em <code>content/sample/</code>, prévia local desktop (<code>src.cli serve</code>) e verificação bloqueante no <a href="https://github.com/nicolas-b-t/portfolio/blob/main/.github/workflows/pages.yml">CI</a> (execução verde <a href="https://github.com/nicolas-b-t/portfolio/actions/runs/48116222024">#48116222024</a>; encerramento de <a href="pendencias.html#verificacoes-automatizadas">PR-10</a> e <a href="pendencias.html#template-reutilizavel">PR-11</a>).</li>
       </ul>
+    </section>
+
+    <section class="wrap" id="ajustes-experimentais-git">
+      <h2>Ajustes experimentais registrados no Git</h2>
+      <ul>
+        <li><time datetime="2026-12-08">8 de dezembro de 2026</time> · Melhora a indicação de foco nos cartões dos estudos e ajusta os atalhos e o botão do currículo. <a href="https://github.com/nicolas-b-t/portfolio/commit/0c2426e">Ver commit 0c2426e</a>.</li>
+        <li><time datetime="2026-12-08">8 de dezembro de 2026</time> · Ajusta a galeria e os perfis em telas pequenas. Restaura certificações, aviso de uso de IA e ícones no perfil em inglês. <a href="https://github.com/nicolas-b-t/portfolio/commit/0d6d26e">Ver commit 0d6d26e</a>.</li>
+      </ul>
+    </section>
+
+    <section class="wrap" id="ajustes-locais">
+      <h2>Ajustes das prévias de dezembro</h2>
+      <p>Registro de <time datetime="2026-12-09">9 de dezembro de 2026</time>. Os pontos abaixo foram conferidos na prévia local antes do envio ao Git. Consulte o <a href="https://github.com/nicolas-b-t/portfolio/actions/workflows/pages.yml">histórico de publicação no GitHub Actions</a>.</p>
+      <ul>
+        <li>A barra de atalhos acompanha a rolagem. Em telas estreitas, role apenas a barra para ver os outros links. Nos perfis, o atalho marcado acompanha o trecho da URL depois de <code>#</code>.</li>
+        <li>Os dois perfis mantêm o aviso completo de uso de IA e os ícones. Em tela menor, as informações e os atalhos do perfil vêm primeiro. O cabeçalho volta ao portfólio no idioma selecionado.</li>
+        <li>Os cartões ganharam títulos mais fáceis de localizar e ícones alinhados. Nos estudos, o foco de teclado fica visível ao chegar à seção, os links de volta ao topo são maiores, o estudo NATO mantém os detalhes junto do título e o Terminal exibe o nome do estudo só na faixa de comparação da abertura.</li>
+        <li>O menu e os perfis tiveram o contraste das etiquetas douradas corrigido. O endereço antigo do SGCS em inglês leva ao cartão do projeto.</li>
+        <li>O histórico, o roadmap e os guias ganharam um caminho de leitura para quem está fazendo a primeira contribuição.</li>
+      </ul>
+      <p>Os testes locais usaram Chromium e axe para teclado, contraste, tamanhos de tela e impressão. O toque e o zoom foram simulados. Consulte o <a href="roadmap.html#proximos">Roadmap</a> para os próximos testes e as <a href="pendencias.html#ensaios-acessibilidade">pendências de acessibilidade</a>.</p>
     </section>
 
     <section class="wrap" id="em-avaliacao">

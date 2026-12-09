@@ -1,5 +1,7 @@
 # Documentação formal do projeto
 
+Comece pela arquitetura se você quer localizar um arquivo e pelos processos se quer saber em que ordem fazer uma alteração. Os códigos dos documentos servem para localizar referências entre guias.
+
 > Índice da documentação formal · versão 2.0 · situação: vigente · base: b30404a · revisão: 2026-12-08 · responsável: operador
 
 Ponto de entrada para pessoas e agentes. Os dois documentos abaixo são a fonte canônica.

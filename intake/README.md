@@ -1,5 +1,7 @@
 # Área de entrada do usuário (`intake/`)
 
+Para testar o processo pela primeira vez, use os dados fictícios. Use os documentos pessoais somente depois de conferir onde eles ficam e quais arquivos podem fazer parte do site.
+
 Use esta pasta quando quiser gerar o seu próprio currículo e portfólio sem editar JSON ou CSS manualmente.
 
 ## Como funciona (3 passos)

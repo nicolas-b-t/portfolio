@@ -1,5 +1,7 @@
 # Regras técnicas do portfólio
 
+Use este guia para revisar uma alteração antes da entrega. As seções indicam o que conferir no conteúdo, no HTML, no CSS e no Git.
+
 Detalhe das regras resumidas em `AGENTS.md`. Vale para o repositório inteiro.
 
 ## Projeto e conteúdo

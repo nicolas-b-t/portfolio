@@ -1721,11 +1721,11 @@
     outline: 3px solid var(--accent);
     outline-offset: 4px;
   }
-  .lab-page :is(section, main)[tabindex="-1"]:focus {
-    outline: none;
+  .lab-page :is(section, main)[tabindex="-1"]:focus-visible {
+    outline-offset: -3px;
   }
   .lab-page :is(section, main) {
-    scroll-margin-top: 1.5rem;
+    scroll-margin-block-start: 1.5rem;
   }
   .lab-page .lab-sr {
     position: absolute;
@@ -1767,11 +1767,12 @@
   }
   .lab-variants a span {
     color: var(--muted);
-    margin-right: 0.3rem;
+    margin-inline-end: 0.3rem;
   }
   .lab-variants a[aria-current] {
     background: var(--lab-strong);
     color: var(--lab-on-strong);
+    text-decoration: underline;
   }
   .lab-variants a[aria-current] span {
     color: inherit;
@@ -1779,7 +1780,6 @@
   @media (hover: hover) {
     .lab-variants a[aria-current]:hover {
       color: var(--lab-on-strong);
-      text-decoration: underline;
     }
   }
   .lab-frame {
@@ -1838,8 +1838,8 @@
   }
   .lab-current {
     font-size: 0.85rem;
-    border-left: 2px solid var(--accent);
-    padding-left: 1rem;
+    border-inline-start: 2px solid var(--accent);
+    padding-inline-start: 1rem;
     color: var(--muted);
   }
   .lab-brief {
@@ -1851,13 +1851,13 @@
   }
   .lab-brief > div {
     padding: 1rem;
-    border-right: 1px solid var(--lab-border);
+    border-inline-end: 1px solid var(--lab-border);
   }
   .lab-brief > div:first-child {
-    padding-left: 0;
+    padding-inline-start: 0;
   }
   .lab-brief > div:last-child {
-    border-right: 0;
+    border-inline-end: 0;
   }
   .lab-page dt {
     font: 0.75rem/1.6 var(--font-mono);
@@ -1977,7 +1977,7 @@
     background: var(--panel);
     padding: 1.5rem;
     margin-top: 1rem;
-    border-left: 3px solid var(--accent);
+    border-inline-start: 3px solid var(--accent);
   }
   .lab-publication .meta {
     font: 0.75rem/1.5 var(--font-mono);
@@ -2056,6 +2056,14 @@
     font: 0.75rem/1.5 var(--font-mono);
     margin-top: 1.5rem;
   }
+  @media screen {
+    .lab-return > a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 24px;
+      min-inline-size: 24px;
+    }
+  }
   .lab-note {
     font-size: 0.85rem;
     color: var(--muted);
@@ -2109,8 +2117,8 @@
     border: 0;
   }
   .lab-minimalista .lab-content {
-    border-left: 1px solid var(--lab-border);
-    padding-left: 4vw;
+    border-inline-start: 1px solid var(--lab-border);
+    padding-inline-start: 4vw;
   }
   .lab-minimalista .lab-project {
     grid-template-columns: 2rem minmax(0, 1fr);
@@ -2200,8 +2208,9 @@
     padding-top: 2rem;
   }
   .lab-terminal .lab-hero {
-    padding: 1.5rem 2rem 2rem 0;
-    border-right: 1px solid var(--lab-border);
+    padding-block: 1.5rem 2rem;
+    padding-inline-end: 2rem;
+    border-inline-end: 1px solid var(--lab-border);
   }
   .lab-terminal h1 {
     font-size: clamp(2rem, 3vw, 3rem);
@@ -2213,7 +2222,7 @@
     font-size: 0.85rem;
   }
   .lab-terminal .lab-content {
-    padding-left: 2rem;
+    padding-inline-start: 2rem;
   }
   .lab-terminal .lab-section:first-child {
     padding-top: 1.5rem;
@@ -2260,7 +2269,7 @@
     gap: 1rem;
   }
   .lab-terminal .lab-current {
-    border-left-style: dashed;
+    border-inline-start-style: dashed;
   }
 
   /* 04 / Field manual: compact reference panels and olive ink. */
@@ -2289,7 +2298,7 @@
   }
   .lab-campo .lab-hero-code {
     display: inline;
-    margin-left: 1rem;
+    margin-inline-start: 1rem;
   }
   .lab-campo .lab-lead {
     align-self: center;
@@ -2361,7 +2370,7 @@
   }
   .lab-nato .lab-hero-code {
     display: inline;
-    margin-left: 1.5rem;
+    margin-inline-start: 1.5rem;
   }
   .lab-nato .lab-brief {
     display: block;
@@ -2434,8 +2443,8 @@
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
     gap: 0 2rem;
-    border-left: 1.1rem solid var(--accent);
-    padding-left: 2rem;
+    border-inline-start: 1.1rem solid var(--accent);
+    padding-inline-start: 2rem;
     margin-top: 2rem;
   }
   .lab-construtivista h1 {
@@ -2463,7 +2472,7 @@
   }
   .lab-construtivista .lab-hero-code {
     display: inline;
-    margin-left: 1rem;
+    margin-inline-start: 1rem;
   }
   .lab-construtivista .lab-section-heading {
     align-items: center;
@@ -2675,7 +2684,7 @@
     border-top: 1px solid var(--lab-border);
   }
   .lab-evaluate ol {
-    padding-left: 1.3rem;
+    padding-inline-start: 1.3rem;
   }
   .lab-evaluate li {
     padding: 0.35rem 0;
@@ -2753,14 +2762,15 @@
     }
     .lab-nato .lab-project {
       display: grid;
-      grid-template-columns: 2rem minmax(0, 0.8fr) minmax(0, 1.2fr);
+      grid-template-columns: 2rem minmax(0, 1fr);
     }
     .lab-nato .lab-project-number {
       border: 0;
+      margin-block-end: 0;
+      padding-block-end: 0;
     }
     .lab-nato .lab-project-facts {
-      border: 0;
-      padding: 0;
+      grid-column: 2;
     }
   }
   @media (max-width: 50rem) {
@@ -2770,11 +2780,11 @@
     .lab-page .lab-hero {
       display: block;
       padding: 2.5rem 0 1.5rem;
-      border-right: 0;
+      border-inline-end: 0;
     }
     .lab-page .lab-content {
-      padding-left: 0;
-      border-left: 0;
+      padding-inline-start: 0;
+      border-inline-start: 0;
     }
     .lab-page .lab-brief {
       display: grid;
@@ -2814,8 +2824,8 @@
       gap: 1rem;
     }
     .lab-construtivista .lab-hero {
-      padding-left: 1.25rem;
-      border-left-width: 0.5rem;
+      padding-inline-start: 1.25rem;
+      border-inline-start-width: 0.5rem;
     }
     .lab-construtivista .lab-principios {
       display: block;
@@ -3048,6 +3058,10 @@
       font-weight: 650;
     }
 
+    .profile-preview:not(.profile-home) .card .profile-disclosure > .meta a:focus-visible {
+      outline-color: var(--pt-label-ink);
+    }
+
     .profile-preview:not(.profile-home) .profile-activities > summary {
       inline-size: fit-content;
       max-inline-size: 100%;
@@ -3145,6 +3159,61 @@
     }
   }
 
+  .experimental-menu .nav [aria-current="page"] {
+    font-weight: 700;
+  }
+
+  @media screen {
+    :is(.experimental-menu, .profile-preview:not(.profile-home)) main .card .meta {
+      color: var(--pt-label-ink);
+    }
+
+    :is(.experimental-menu, .profile-preview:not(.profile-home)) main .card .meta a {
+      color: inherit;
+    }
+
+    :is(.experimental-menu #experimentais, .profile-preview:not(.profile-home) .panel-projects) .card > h3[data-icon] {
+      display: grid;
+      grid-template-columns: 1em minmax(0, 1fr);
+      align-items: start;
+      gap: 0.45em;
+      text-wrap: balance;
+    }
+
+    :is(.experimental-menu #experimentais, .profile-preview:not(.profile-home) .panel-projects) .card > h3[data-icon]::before {
+      margin: 0;
+      margin-block-start: 0.12em;
+    }
+
+    :is(.experimental-menu #experimentais, .profile-preview:not(.profile-home) .panel-projects) .card > .meta {
+      padding-inline: 0.5rem;
+    }
+
+    .profile-preview:not(.profile-home) .panel-projects .card > .meta {
+      text-wrap: balance;
+    }
+
+    .profile-preview:not(.profile-home) .profile-panel > h2 {
+      padding-block: 0.625rem;
+    }
+
+    .profile-preview:not(.profile-home) :is(.panel-projects .card > p:not(.meta), :is(#cursos, #courses) .profile-affiliation, :is(#contato, #contact) .profile-muted) {
+      text-wrap: pretty;
+    }
+  }
+
+  /* Keep the hidden skip link inside the viewport in both directions. */
+  @media screen {
+    :where(.experimental-menu, .lab-page, .planning, .profile-preview:not(.profile-home)) > .skip-link {
+      left: auto;
+      inset-inline-start: 0;
+    }
+
+    :where(.experimental-menu, .lab-page, .planning, .profile-preview:not(.profile-home)) > .skip-link:not(:focus) {
+      clip-path: inset(50%);
+    }
+  }
+
   /* ---------- Section shortcuts on experimental pages ---------- */
 
   @media screen {
@@ -3183,10 +3252,6 @@
 
     .section-shortcuts a:focus-visible {
       outline-offset: -2px;
-    }
-
-    :where(.lab-page, .preview-page:not(.profile-home)) > .section-shortcuts {
-      overscroll-behavior-x: contain;
     }
 
     @media (hover: hover) {
@@ -3269,6 +3334,14 @@
       grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
     }
 
+    .profile-preview:not(.profile-home) .profile-opening > .profile-ai-notice {
+      grid-area: 1 / 2;
+    }
+
+    .profile-preview:not(.profile-home) .profile-opening > .panel-nav {
+      grid-column: 1 / -1;
+    }
+
     .profile-overview-panel .panel-more .btn {
       inline-size: auto;
     }
@@ -3294,21 +3367,121 @@
   }
 
   @media screen {
-    .profile-preview:not(.profile-home) .section-shortcuts-wrap a {
-      flex: 0 1 auto;
+    html:has(body > .section-shortcuts-scroll) {
+      scroll-padding-block-start: var(--section-shortcuts-offset, 4rem);
+    }
+
+    .section-shortcuts.section-shortcuts-scroll {
+      display: block;
+      overflow: visible;
+      padding: 0;
+    }
+
+    .section-shortcuts-track,
+    .section-shortcuts-hint {
+      max-inline-size: var(--lab-width, 74rem);
+      margin-inline: auto;
+      padding-inline: 0.6rem;
+    }
+
+    .section-shortcuts-track {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      overflow-x: auto;
+      overflow-y: hidden;
+      overscroll-behavior-inline: contain;
+      scroll-padding-inline: 0.6rem;
+      padding-block: 0.2rem;
+    }
+
+    .section-shortcuts-wrap .section-shortcuts-track {
+      justify-content: safe center;
+    }
+
+    .section-shortcuts-track > a {
+      flex: none;
+      max-inline-size: none;
+      min-inline-size: 24px;
+      min-block-size: max(24px, 1.75rem);
       font-size: 0.875rem;
+      white-space: nowrap;
+    }
+
+    /* Match the fragment selected by a shortcut or a direct link. */
+    body.profile-preview:has(#experiencia:target) .section-shortcuts-scroll a[href="#experiencia"],
+    body.profile-preview:has(#experience:target) .section-shortcuts-scroll a[href="#experience"],
+    body.profile-preview:has(#formacao:target) .section-shortcuts-scroll a[href="#formacao"],
+    body.profile-preview:has(#education:target) .section-shortcuts-scroll a[href="#education"],
+    body.profile-preview:has(#competencias:target) .section-shortcuts-scroll a[href="#competencias"],
+    body.profile-preview:has(#skills:target) .section-shortcuts-scroll a[href="#skills"],
+    body.profile-preview:has(#cursos:target) .section-shortcuts-scroll a[href="#cursos"],
+    body.profile-preview:has(#courses:target) .section-shortcuts-scroll a[href="#courses"],
+    body.profile-preview:has(#licencas-e-certificacoes:target) .section-shortcuts-scroll a[href="#licencas-e-certificacoes"],
+    body.profile-preview:has(#licenses-and-certifications:target) .section-shortcuts-scroll a[href="#licenses-and-certifications"],
+    body.profile-preview:has(#projetos:target) .section-shortcuts-scroll a[href="#projetos"],
+    body.profile-preview:has(#projects:target) .section-shortcuts-scroll a[href="#projects"],
+    body.profile-preview:has(#publicacoes:target) .section-shortcuts-scroll a[href="#publicacoes"],
+    body.profile-preview:has(#publications:target) .section-shortcuts-scroll a[href="#publications"],
+    body.profile-preview:has(#reconhecimentos:target) .section-shortcuts-scroll a[href="#reconhecimentos"],
+    body.profile-preview:has(#honors:target) .section-shortcuts-scroll a[href="#honors"],
+    body.profile-preview:has(#idiomas:target) .section-shortcuts-scroll a[href="#idiomas"],
+    body.profile-preview:has(#languages:target) .section-shortcuts-scroll a[href="#languages"],
+    body.profile-preview:has(#interesses:target) .section-shortcuts-scroll a[href="#interesses"],
+    body.profile-preview:has(#interests:target) .section-shortcuts-scroll a[href="#interests"],
+    body.profile-preview:has(#contato:target) .section-shortcuts-scroll a[href="#contato"],
+    body.profile-preview:has(#contact:target) .section-shortcuts-scroll a[href="#contact"] {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+      box-shadow: inset 0 0 0 1px currentColor;
+    }
+
+    .section-shortcuts-hint {
+      display: var(--section-shortcuts-hint-display, none);
+      margin-block: 0;
+      padding-block-end: 0.2rem;
+      font-size: 0.75rem;
+      line-height: 1.35;
+    }
+  }
+
+  @media screen and (max-width: 48rem) {
+    .section-shortcuts-scroll .section-shortcuts-track > a {
+      padding-inline: 0.35rem;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+    }
+  }
+
+  @media screen and (max-width: 25rem) {
+    html:has(body.planning > .section-shortcuts-scroll) {
+      --section-shortcuts-offset: 5.5rem;
+      --section-shortcuts-hint-display: block;
+    }
+  }
+
+  @media screen and (max-width: 36rem) {
+    html:has(body.lab-page > .section-shortcuts-scroll) {
+      --section-shortcuts-offset: 5.5rem;
+      --section-shortcuts-hint-display: block;
+    }
+  }
+
+  @media screen and (max-width: 44rem) {
+    html:has(body > .section-shortcuts-wide-labels) {
+      --section-shortcuts-offset: 5.5rem;
+      --section-shortcuts-hint-display: block;
+    }
+  }
+
+  @media screen and (max-width: 72rem) {
+    html:has(body > .section-shortcuts-wrap.section-shortcuts-scroll) {
+      --section-shortcuts-offset: 5.5rem;
+      --section-shortcuts-hint-display: block;
     }
   }
 
   @media screen and (max-width: 35rem) {
-    html:has(body.profile-preview:not(.profile-home) > .section-shortcuts-wrap) {
-      scroll-padding-block-start: 0;
-    }
-
-    .profile-preview:not(.profile-home) > .section-shortcuts-wrap {
-      position: static;
-    }
-
     .profile-preview:not(.profile-home) .profile-panel {
       padding-inline: 0;
     }

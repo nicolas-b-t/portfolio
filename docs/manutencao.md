@@ -1,5 +1,7 @@
 # Manutenção do portfólio
 
+Se é sua primeira manutenção, comece pelo [roteiro da primeira alteração](../README.md#primeira-alteração). Depois, localize o tipo de mudança neste guia e use a lista de testes antes de entregar.
+
 Este é o guia operacional.
 As regras gerais estão em [AGENTS.md](../AGENTS.md), a linguagem ubíqua está em [GLOSSARY.md](../GLOSSARY.md) e a área de entrada replicável está em [intake/README.md](../intake/README.md).
 A arquitetura em adoção incremental (ondas 0–3, decisão `0023`) está documentada em [Arquitetura formal](documentacao-formal/arquitetura.md).
@@ -8,7 +10,7 @@ O registro histórico está em [Histórico](historico/historico.md).
 
 ## Conteúdo e idiomas
 
-Use `static/pt-BR/index.html` como base factual.
+Use português do Brasil como base dos fatos comuns. Para as páginas principais, edite os dados em `content/` e regenere com `python -m src.cli build`. O HTML gerado em `static/` serve para conferir o resultado. Nas prévias e páginas de documentação, edite o HTML em `static/` diretamente.
 Estado atual: somente `pt-BR` e `en` são publicados. As pastas `pt-PT`, `es-419` e `es-ES` redirecionam para `static/wip.html` até a conclusão da base e da tradução.
 Quando a base pt-BR estiver concluída, atualize as traduções e reative os links de idioma.
 Cada variante ativa mantém `index.html`, `galeria.html`, `rede.html`, `recomendacoes.html` e `projetos.html`.
@@ -35,7 +37,7 @@ As páginas oficiais `pt-BR/index.html` e `en/index.html` abrem com o painel `se
 Mantenha no painel as três portas e os seis atalhos de competência. Tanto em `pt-BR` quanto em `en`, o painel destaca dois cartões de projeto (Optigrow e SGCS).
 Cada cartão de `pt-BR` repete uma frase do cartão correspondente em `projetos.html`; ao alterar a ficha, sincronize o painel.
 Os seis atalhos apontam para os `h4.skill-subheading` de cada idioma. Em pt-BR, use `gestao-projetos`, `trafego-pago`, `sistemas-operacionais`, `programacao-dados`, `redes` e `suporte-ti`. Verifique que a navegação por fragmento abre a categoria recolhida e revela o destino.
-Não inclua contagens no painel, porque não há build para mantê-las sincronizadas.
+Evite números fixos no painel. Use uma contagem apenas se ela for calculada a partir dos dados que o painel exibe.
 Na impressão, os atalhos e os cartões ficam ocultos; a identidade e as seções completas continuam impressas.
 
 Nas duas variantes ativas, os cartões em destaque e as categorias da seção Projetos apontam para as fichas correspondentes em `projetos.html`. Preserve as âncoras públicas anteriores, como `#habilidades` e `#projects`.
@@ -49,7 +51,7 @@ Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-font
 
 As prévias registram as versões experimentais. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
-O perfil experimental usa o painel de abertura da página principal, com os mesmos estilos de cabeçalho, botões, cartões e destaques. Use os nomes das seções do perfil para rotular os atalhos correspondentes.
+Nas prévias, o cabeçalho leva à página principal do mesmo idioma. Mantenha os botões de currículo e rede, os cartões de visão geral e os projetos em destaque. Em tela pequena, os atalhos de visão geral vêm antes do aviso de uso de IA. Em desktop, o aviso fica ao lado da apresentação. Preserve o texto completo e os ícones nos dois idiomas.
 
 Use a abertura para dar uma visão de conjunto antes da rolagem. Inclua identidade, atuação atual, caminhos para experiência, competências e formação, atalhos técnicos e projetos em destaque. Aponte os links para as seções da própria página quando os detalhes estiverem no perfil experimental.
 
@@ -207,14 +209,14 @@ As páginas usam o mesmo `styles.css`, com regras restritas a `.lab-page` e clas
 
 Confira teclado, temas, reflow, impressão com detalhes abertos e fechados e links relativos antes de publicar. A adoção de uma proposta como principal depende de novo pedido do responsável. A validação de 27/11/2026 está registrada na decisão 0022.
 
-As seis propostas, o perfil experimental, Portfólio e documentação e Plano de carreira usam a barra `.section-shortcuts` para os links de seção da própria página. O próximo elemento após a barra contém os destinos. Verifique se cada título aparece abaixo da barra ao ativar o atalho.
+As seis propostas, os dois perfis experimentais e as duas páginas de planejamento têm uma barra que acompanha a rolagem. Em tela estreita, os atalhos ficam em uma linha com rolagem horizontal e rótulos completos. Em cada perfil experimental, o atalho marcado segue o fragmento da URL, como `#experiencia`. Rolar a página à mão não troca a marca. Ao alterar a barra, teste Tab, Shift+Tab, as setas, links diretos e o botão Voltar. O título de destino deve aparecer abaixo da barra.
 
 ### Regras comuns
 
 Todas as páginas usam `static/assets/css/styles.css`.
 Calcule os caminhos relativos conforme a profundidade de cada página. A página 404 é a exceção: usa caminhos absolutos sob `/portfolio/` para funcionar em URLs aninhadas.
 Preserve fontes do sistema, recursos locais e as imagens WebP/JPEG em `static/media/realfort/`.
-Não adicione JavaScript, backend, frameworks, rastreadores ou etapa de build.
+Mantenha as páginas publicadas em HTML e CSS, sem JavaScript, backend, frameworks ou rastreadores. O Python gera as quatro páginas principais antes da publicação.
 
 Convenções de HTML:
 
@@ -238,8 +240,7 @@ Convenções de CSS:
 ### Padrão de HTML e modelos
 
 A norma de montagem da página principal está em [Padrão de HTML](padrao-html.md). Os modelos para copiar estão em [modelos](modelos/README.md).
-Para adicionar conteúdo, copie o modelo da seção, preencha os campos `{{CAMPO}}` e apague os blocos `OPCIONAL` sem fonte confirmada.
-Espelhe o mesmo fato na cópia oculta e, quando existir, na impressão.
+Nas páginas geradas, altere primeiro `content/`. Use os modelos para entender o resultado. Em HTML manual, copie apenas a seção necessária, preencha `{{CAMPO}}` e apague os blocos `OPCIONAL` sem fonte. Confira que o mesmo fato aparece na tela, no bloco estruturado e na impressão quando ela tiver versão própria.
 Campo sem fonte confirmada é omitido por inteiro, na tela e na cópia oculta. Não escreva "não informado".
 Ordem das experiências: data de término decrescente, com a experiência atual primeiro. Competências: âncoras na ordem aprovada e demais tags alfabéticas dentro do `details`. Cursos: data de conclusão decrescente dentro da subcategoria.
 
@@ -299,7 +300,7 @@ Não há SLA nem monitoramento contínuo. Incidente: resposta em até um dia.
 - Confira que nenhum marcador `{{` permanece em `static/`.
 - Confira que a soma das tags visíveis com as listas expansíveis é igual à da cópia oculta. No perfil experimental e nas seis propostas, confira se a impressão inclui competências e atividades que estavam recolhidas na tela.
 - Execute `git diff --check`.
-- Atualize o `CHANGELOG.md`, a lista de [Pendências](../static/pt-BR/documentacao/pendencias.html) e os requisitos afetados.
+- Atualize o [histórico de mudanças](../CHANGELOG.md), as [Pendências](../static/pt-BR/documentacao/pendencias.html), o [Roadmap](../static/pt-BR/documentacao/roadmap.html) e os requisitos afetados. Registre separadamente o que foi testado localmente e o que foi conferido na página publicada.
 
 ### Definition of Done
 

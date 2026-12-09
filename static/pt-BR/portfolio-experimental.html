@@ -7,9 +7,9 @@
   <title>Gestão de portfólio e documentação técnica (experimental) — Nicolas Beraldes Tarifa</title>
   <meta name="description" content="Página experimental unificada com gestão de portfólio, governança leve, documentação técnica do site e priorização Valor × Complexidade.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261207-revisao">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261208-atalhos-fixos">
   <link rel="stylesheet" href="../assets/css/theme.css?v=20261207-revisao">
-  <link rel="stylesheet" href="../assets/css/planejamento.css">
+  <link rel="stylesheet" href="../assets/css/planejamento.css?v=20261208-acessibilidade-experimental">
 </head>
 <body class="preview-page planning">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
@@ -25,23 +25,26 @@
     </div>
   </header>
 
-  <nav class="section-shortcuts" aria-label="Nesta página">
-    <a href="#governanca">Enquadramento e governança</a>
-    <a href="#documentacao">Documentação técnica</a>
-    <a href="#artefatos">Mapa de artefatos</a>
-    <a href="#priorizacao">Priorização Valor × Complexidade</a>
+  <nav class="section-shortcuts section-shortcuts-scroll section-shortcuts-wide-labels" aria-label="Nesta página">
+    <div class="section-shortcuts-track">
+      <a href="#governanca">Enquadramento e governança</a>
+      <a href="#documentacao">Documentação técnica</a>
+      <a href="#artefatos">Mapa de artefatos</a>
+      <a href="#priorizacao">Priorização Valor × Complexidade</a>
+    </div>
+    <p class="section-shortcuts-hint">Role para os lados para ver mais atalhos</p>
   </nav>
 
   <main id="conteudo" tabindex="-1">
     <header class="wrap hero planning-hero">
-      <p class="meta">Prévia experimental · Revisão em <time datetime="2026-12-08">8 de dezembro de 2026</time></p>
+      <p class="meta">Prévia experimental · Revisão em <time datetime="2026-12-09">9 de dezembro de 2026</time></p>
       <h1>Gestão de portfólio e documentação técnica</h1>
-      <p class="lead">Unifica a visão leve de gestão de portfólio (<span lang="en">tailoring</span>), a documentação técnica do site e a priorização das pendências vigentes em um único ponto experimental.</p>
+      <p class="lead">Use esta página para encontrar os guias do site, acompanhar as tarefas e entender por que algumas mudanças vêm antes de outras.</p>
     </header>
 
     <section class="wrap planning-section" id="governanca" tabindex="-1">
       <h2>Enquadramento e governança</h2>
-      <p>Enquanto a <strong>gestão de projetos</strong> concentra-se em entregar cada iniciativa com qualidade, prazo e escopo definidos (<em>fazer do jeito certo</em>), a <strong>gestão de portfólio</strong> concentra-se em selecionar, priorizar e balancear o conjunto de iniciativas frente aos objetivos e à capacidade disponível (<em>fazer as coisas certas</em>).</p>
+      <p>A <strong>gestão de projetos</strong> organiza o trabalho de cada iniciativa. A <strong>gestão de portfólio</strong> decide quais iniciativas devem receber atenção primeiro, de acordo com os objetivos e o tempo disponível.</p>
       <dl class="project-summary">
         <dt>Escopo do portfólio</dt>
         <dd>Reúne este site de currículo e portfólio, iniciativas de produto em parceria (<a href="projetos.html#optigrow">Optigrow</a>), pesquisa e protótipo acadêmico (<a href="projetos.html#proximos-projetos">SGCS</a>) e estudos técnicos contínuos.</dd>
@@ -56,7 +59,7 @@
 
     <section class="wrap planning-section" id="documentacao" tabindex="-1">
       <h2>Documentação técnica do portfólio</h2>
-      <p>Documentos técnicos mantidos em ambiente experimental (<code>noindex</code>) para registrar requisitos, jornadas, arquitetura, histórico de evolução, pendências e roadmap.</p>
+      <p>Se você está chegando ao projeto, siga o <a href="https://github.com/nicolas-b-t/portfolio/blob/main/README.md#primeira-altera%C3%A7%C3%A3o">roteiro da primeira alteração</a> e abra <a href="documentacao/arquitetura.html">Arquitetura</a> para descobrir onde editar. Use <a href="documentacao/roadmap.html">Roadmap</a> para saber o que vem depois.</p>
       <div class="grid">
         <article class="card">
           <h3 data-icon="list-checks"><a href="documentacao/requisitos.html">Requisitos</a></h3>
@@ -87,7 +90,7 @@
 
     <section class="wrap planning-section" id="artefatos" tabindex="-1">
       <h2>Mapa de artefatos do portfólio</h2>
-      <p>Correspondência entre os artefatos usuais de gestão de portfólio e os documentos mantidos neste repositório.</p>
+      <p>Veja onde encontrar a decisão, a tarefa ou a referência que explica uma mudança do site.</p>
       <div class="grid">
         <article class="card">
           <p class="meta">Inventário</p>
@@ -130,7 +133,8 @@
 
     <section class="wrap planning-section" id="priorizacao" tabindex="-1">
       <h2>Priorização Valor × Complexidade</h2>
-      <p>Classificação experimental das sete pendências técnicas vigentes (<a href="documentacao/pendencias.html#tecnicas">P-01 a P-06 e P-09</a>) para apoiar a ordem de execução sem alterar a numeração oficial. <a href="documentacao/pendencias.html#verificacoes-automatizadas">P-07 (PR-10)</a> e <a href="documentacao/pendencias.html#template-reutilizavel">P-08 (PR-11)</a> já foram concluídas.</p>
+      <p>Ordem sugerida para as sete pendências técnicas principais (<a href="documentacao/pendencias.html#tecnicas">P-01 a P-06 e P-09</a>) para apoiar a ordem de execução sem alterar a numeração oficial. <a href="documentacao/pendencias.html#verificacoes-automatizadas">P-07 (PR-10)</a> e <a href="documentacao/pendencias.html#template-reutilizavel">P-08 (PR-11)</a> já foram concluídas.</p>
+      <p>Para continuar a revisão das prévias, confira a <a href="documentacao/pendencias.html#menu-rapido-persistente">barra de atalhos (P-10)</a> depois da publicação. Os testes que faltam em acessibilidade, como contraste nas páginas de planejamento, ficam em <a href="documentacao/pendencias.html#ensaios-acessibilidade">P-04</a>.</p>
 
       <section class="task-group">
         <h3>Vitórias rápidas — Alto valor · Baixa complexidade</h3>

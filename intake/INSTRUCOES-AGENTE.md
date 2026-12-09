@@ -1,5 +1,7 @@
 # Instruções para o agente de IA (`intake/` -> `content/` e `theme.css`)
 
+Leia este guia para revisar o trabalho do agente ou preparar uma nova entrada. Confirme que cada dado veio de uma fonte aceita e que os arquivos privados permanecem fora do Git.
+
 Este documento define o contrato obrigatório para qualquer agente que leia documentos brutos do usuário em `intake/documentos/` e atualize o repositório. Trate `intake/` como uma **camada anticorrupção (*Anti-Corruption Layer*)**: nunca deixe ruído de PDFs, LinkedIn ou rascunhos corromper a estrutura do site nem vazar dados privados para o Git.
 
 ---

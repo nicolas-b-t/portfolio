@@ -1,7 +1,9 @@
 # Decisões de arquitetura
 
+Abra este registro para entender por que o site funciona de determinada maneira. Um ADR é um registro de decisão de arquitetura. Cada entrada explica o problema, a escolha e suas consequências. O número identifica a decisão em outros documentos.
+
 Decisões registradas desde 02/11/2026.
-O formato é uma síntese de MADR; o texto completo de cada ADR permanece no histórico Git.
+O formato segue o MADR de maneira resumida. MADR é um modelo para escrever decisões de arquitetura em Markdown. Para pesquisar a versão integral de uma decisão, consulte o histórico do arquivo no Git.
 Uma decisão nova recebe o próximo número. Uma decisão substituída mantém o registro e recebe o status `superseded`.
 
 | ID | Decisão | Status |

@@ -1,5 +1,7 @@
 # Listas de consulta do currículo
 
+As listas ajudam a localizar termos do currículo. Use o arquivo em alfabeto latino para comparar com a versão brasileira e as listas traduzidas apenas para consultar palavras correspondentes.
+
 A [lista em alfabeto latino](lista-geral-alfabeto-latino.txt) preserva uma exportação dos dados públicos do currículo pt-BR.
 Os demais TXT contêm traduções editoriais das tags, sem traduzir o currículo completo.
 

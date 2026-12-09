@@ -1,5 +1,7 @@
 # Currículo geral V4
 
+Esta pasta guarda o PDF da edição V4 e seus rascunhos. Para citar a edição oficial, confira o PDF e o manifesto. Use os arquivos de trabalho apenas para consulta.
+
 Edição: 4 de novembro de 2026. Esta edição contém apenas o currículo em português brasileiro, com uma coluna e duas páginas.
 
 [Abrir o PDF V4](V4-geral-uma_coluna-pt-BR.pdf)

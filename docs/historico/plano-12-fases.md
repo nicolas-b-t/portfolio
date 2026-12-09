@@ -1,5 +1,7 @@
 # PLANO DE APLICAÇÃO DOS PADRÕES TÉCNICOS — BASE LOCAL
 
+Este plano mostra como a revisão de 2026 foi organizada. Em cada fase, leia **Fonte**, **Aplicar**, **Verificar** e **Saída** para entender a referência, a tarefa, o teste e o registro esperado. Para planejar mudanças atuais, consulte o [Roadmap](../../static/pt-BR/documentacao/roadmap.html).
+
 Data: 2 de novembro de 2026.
 Projeto: portfólio estático HTML/CSS em cinco variantes linguísticas.
 Registro histórico; movido para `docs/historico/` em 3 de novembro de 2026.
@@ -11,7 +13,7 @@ Este é o registro histórico das 12 fases. A versão enxuta para planejamento f
 
 ## 1. Premissa
 
-A base local cobre cinco pastas de forma direta, quatro de forma parcial, duas sem fonte e uma com referência externa.
+Das 12 pastas, cinco tinham material para toda a tarefa prevista e quatro cobriam apenas parte dela. Duas estavam sem fonte local e uma dependia de referência externa.
 
 | Situação | Pastas |
 | --- | --- |
@@ -20,7 +22,7 @@ A base local cobre cinco pastas de forma direta, quatro de forma parcial, duas s
 | Referência externa | `11` |
 | Sem fonte local | `06`, `12` |
 
-Quando a pasta não tem fonte local, a fase registra a lacuna. Ela não simula aplicação de norma.
+Quando falta uma fonte local, anote o material que seria necessário para seguir. Uma fase com fonte ausente não conta como aplicação de uma norma.
 
 ## 2. Cobertura da base por pasta
 
@@ -55,7 +57,7 @@ Quando a pasta não tem fonte local, a fase registra a lacuna. Ela não simula a
 ### Fase 01 — `01_GESTAO_DE_PROJETOS`
 
 - **Fonte:** `docs/referencias/repertorio-tecnico-site/gestao-requisitos-testes/Comissao Europeia - PM2 Metodologia de Gestao de Projetos (PT) - v3.1.pdf`.
-- **Aplicar:** ficha do projeto com escopo, interessados, entregas, critérios de aceite, marcos e riscos iniciais. Tailoring do PM2 proporcional ao porte. Gates deste plano.
+- **Aplicar:** ficha do projeto com escopo, interessados, entregas, critérios de aceite, marcos e riscos iniciais. Adaptar o método PM2 ao tamanho do projeto e definir o que precisa estar pronto para avançar de fase.
 - **Verificar:** ficha aprovada. Cada fase com responsável, data e critério de saída.
 - **Saída:** seção “Gestão” em `docs/historico/padroes-tecnicos.md`.
 - **Esforço:** P.

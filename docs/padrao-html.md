@@ -1,7 +1,8 @@
 # Padrão de HTML
 
-Norma de montagem da página principal em `pt-BR`.
-O objetivo é a replicabilidade: conteúdo novo é copiado de um modelo em `docs/modelos/` e preenchido.
+Use este guia para identificar como uma seção aparece na tela, na impressão e na cópia estruturada. Se estiver mudando dados de uma página gerada, comece em `content/` e use este padrão para conferir o HTML resultante.
+
+Este guia descreve o HTML da página principal em `pt-BR`. Os modelos em `docs/modelos/` mostram trechos completos para consulta e para páginas manuais.
 Não há etapa de build. A conferência da seção 8 substitui o build.
 
 ## 1. Escopo
@@ -221,17 +222,16 @@ Confira também, no navegador:
 
 ## 9. Fluxo para adicionar conteúdo
 
-1. Escolha o modelo em `docs/modelos/`.
-2. Copie para a seção e preencha os campos.
-3. Apague os blocos opcionais sem fonte confirmada.
-4. Espelhe na cópia oculta.
-5. Se for curso ou SFIA, espelhe na impressão.
-6. Rode a conferência da seção 8.
-7. Registre no `CHANGELOG.md`.
+1. Em uma página gerada, altere os dados em `content/` e rode `python -m src.cli build`. Em HTML manual, escolha o trecho em `docs/modelos/` e preencha os campos.
+2. Inclua dados opcionais apenas quando houver uma fonte confirmada.
+3. Confira se os mesmos fatos aparecem no HTML visível e na cópia oculta.
+4. Para cursos ou SFIA, confira também a impressão.
+5. Siga a lista de verificação da seção 8.
+6. Registre a mudança no [histórico](../CHANGELOG.md).
 
 ## 10. Limites
 
-- O modelo é copiado à mão; não há geração automática.
+- Os exemplos desta pasta são trechos manuais. O gerador em `src/` produz as quatro páginas principais a partir de `content/`.
 - O padrão não valida fatos. Fonte e atribuição continuam em [Conteúdo e fontes](conteudo-e-fontes.md).
 - Os modelos não cobrem a redação de `en/`; a versão inglesa segue as regras de idioma de [Manutenção](manutencao.md).
 - A declaração de conformidade com norma continua fora de escopo.

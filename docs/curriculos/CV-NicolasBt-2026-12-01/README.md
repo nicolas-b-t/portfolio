@@ -1,5 +1,7 @@
 # CV NicolasBt · 2026-12 · versão 01
 
+Esta é a edição usada nas páginas principais. Comece pela tabela para escolher o idioma e o formato. O manifesto ajuda a verificar se o PDF corresponde ao arquivo registrado.
+
 Primeira edição de dezembro de 2026. Os quatro currículos usam como referência as páginas principais em pt-BR e en-US.
 
 | Idioma e modelo | Editável | PDF |
