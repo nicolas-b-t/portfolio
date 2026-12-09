@@ -44,28 +44,28 @@
     "files": {
       "pt-BR": [
         {
-          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf",
-          "filename": "CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf",
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-02-padrao-pt-BR.pdf",
+          "filename": "CV-NicolasBt-2026-12-02-padrao-pt-BR.pdf",
           "label": "CV geral (PDF)",
           "primary": false
         },
         {
-          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf",
-          "filename": "CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf",
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-02-padrao-linkedin-pt-BR.pdf",
+          "filename": "CV-NicolasBt-2026-12-02-padrao-linkedin-pt-BR.pdf",
           "label": "CV em padrão LinkedIn (PDF)",
           "primary": true
         }
       ],
       "en-US": [
         {
-          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-en-US.pdf",
-          "filename": "CV-NicolasBt-2026-12-01-padrao-en-US.pdf",
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-02-padrao-en-US.pdf",
+          "filename": "CV-NicolasBt-2026-12-02-padrao-en-US.pdf",
           "label": "General resume (PDF)",
           "primary": false
         },
         {
-          "href": "../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-linkedin-en-US.pdf",
-          "filename": "CV-NicolasBt-2026-12-01-padrao-linkedin-en-US.pdf",
+          "href": "../assets/curriculos/CV-NicolasBt-2026-12-02-padrao-linkedin-en-US.pdf",
+          "filename": "CV-NicolasBt-2026-12-02-padrao-linkedin-en-US.pdf",
           "label": "LinkedIn-style resume (PDF)",
           "primary": true
         }

@@ -1,0 +1,77 @@
+{
+  "edicao": "2026-12-02",
+  "data": "2026-12-09",
+  "idiomas": [
+    "pt-BR",
+    "en-US"
+  ],
+  "modelos": [
+    "padrao",
+    "padrao-linkedin"
+  ],
+  "fonte": {
+    "edicao_anterior": "docs/curriculos/CV-NicolasBt-2026-12-01/manifesto.json",
+    "paginas": [
+      "static/pt-BR/index.html",
+      "static/en/index.html"
+    ],
+    "registro": "docs/conteudo-e-fontes.md"
+  },
+  "conteudo": {
+    "experiencias": 6,
+    "cursos": 19,
+    "projetos": 3,
+    "publicacoes": 1,
+    "habilidades_sfia": 7
+  },
+  "arquivos": [
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-pt-BR.docx",
+      "bytes": 40483,
+      "sha256": "f322ab7a2a1ce883ea002d5c3f7215cecc8ac6996233664fba009aa2ac57acbf"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-pt-BR.pdf",
+      "bytes": 192547,
+      "sha256": "bd1bf2269826454e165c51ec12cec76f5e369aaff3e59d55d83fedf9bc11f511",
+      "paginas": 2,
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-12-02-padrao-pt-BR.pdf"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-linkedin-pt-BR.docx",
+      "bytes": 40738,
+      "sha256": "8ee7995bdcf423be93167c2288f3221538dc46465428acbda44a1f63902fd268"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-linkedin-pt-BR.pdf",
+      "bytes": 192271,
+      "sha256": "304a119c96c92d8028bacca63867d0781a4ad9a0dc9188f1cc95c3d28c0fb122",
+      "paginas": 2,
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-12-02-padrao-linkedin-pt-BR.pdf"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-en-US.docx",
+      "bytes": 40433,
+      "sha256": "6f24838404b851d2a379cc3c295b98894fcadc8d1a915463b34cbdf7f6228a6b"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-en-US.pdf",
+      "bytes": 180159,
+      "sha256": "348e07d05fa686e46e279820e7dfb731a624ac0f98176905123cbdbc211b70ea",
+      "paginas": 2,
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-12-02-padrao-en-US.pdf"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-linkedin-en-US.docx",
+      "bytes": 40722,
+      "sha256": "431805a04ac1431e83d02ba8c7f00bc21098a5b1fd1b7327cb7bef777a19b16a"
+    },
+    {
+      "arquivo": "CV-NicolasBt-2026-12-02-padrao-linkedin-en-US.pdf",
+      "bytes": 179964,
+      "sha256": "9e872ef331a940289794b67423d6caa4d351f7132dbc5f127b62e93f67bc2304",
+      "paginas": 2,
+      "publicado_em": "static/assets/curriculos/CV-NicolasBt-2026-12-02-padrao-linkedin-en-US.pdf"
+    }
+  ]
+}

@@ -4,7 +4,8 @@ Use a tabela para achar a edição certa. As páginas principais usam a edição
 
 | Edição | Situação | Pasta |
 | --- | --- | --- |
-| Dezembro de 2026 · versão 01 | Vigente nas páginas principais | [CV-NicolasBt-2026-12-01](CV-NicolasBt-2026-12-01/README.md) |
+| Dezembro de 2026 · versão 02 | Vigente nas páginas principais | [CV-NicolasBt-2026-12-02](CV-NicolasBt-2026-12-02/README.md) |
+| Dezembro de 2026 · versão 01 | Arquivada e disponível por link direto | [CV-NicolasBt-2026-12-01](CV-NicolasBt-2026-12-01/README.md) |
 | Novembro de 2026 · versão 04 | Arquivada e disponível por link direto | [CV-NicolasBt-2026-11-04](CV-NicolasBt-2026-11-04/README.md) |
 | Novembro de 2026 · versão 03 | Anterior | [CV-NicolasBt-2026-11-03](CV-NicolasBt-2026-11-03/README.md) |
 | Novembro de 2026 · versão 02 | Anterior | [CV-NicolasBt-2026-11-02](CV-NicolasBt-2026-11-02/README.md) |

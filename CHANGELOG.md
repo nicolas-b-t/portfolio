@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Currículos com a experiência na Desktop
+
+- Atualiza os quatro currículos das páginas principais em português e inglês, nos formatos geral e LinkedIn. A [versão 02 de dezembro de 2026](docs/curriculos/CV-NicolasBt-2026-12-02/README.md) incorpora a Desktop com início em 07/12/2026 e preserva os links diretos da edição anterior.
+
 ## Promoção do perfil e início na Desktop
 
 - As páginas principais em português e inglês adotam o leiaute aprovado do perfil experimental. A barra fixa, a ordem da abertura no celular, o aviso de uso de IA e os ajustes de cartões e contraste passam a fazer parte do gerador. As prévias continuam disponíveis para comparação.

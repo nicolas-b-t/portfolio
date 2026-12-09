@@ -193,7 +193,7 @@ Preserve títulos oficiais, instituições, datas, cargas horárias e atributos 
 Confira cada curso uma única vez na impressão, com o controle recolhível aberto e fechado.
 As cargas horárias e a origem das datas estão em [Cursos](conteudo-e-fontes.md#cursos-complementares).
 
-Os [PDFs da edição 2026-12-01](curriculos/CV-NicolasBt-2026-12-01/README.md) estão disponíveis no menu de download das páginas principais pt-BR e en. Consulte o [índice de currículos](curriculos/README.md) para acessar as edições arquivadas. Cada edição é revisada e exportada separadamente.
+Os [PDFs da edição 2026-12-02](curriculos/CV-NicolasBt-2026-12-02/README.md) estão disponíveis no menu de download das páginas principais pt-BR e en. Consulte o [índice de currículos](curriculos/README.md) para acessar as edições arquivadas. Cada edição é revisada e exportada separadamente.
 Ao gerar uma nova edição, confira o conteúdo, a extração textual, as margens e a paginação do DOCX e do PDF.
 Na edição 2026-11-04, o modelo com barra lateral usa o identificador `padrao-linkedin`. As cópias com o nome anterior em `static/assets/curriculos/` atendem aos links diretos já divulgados. Confira no manifesto se ambas apontam para o mesmo PDF.
 Atualize o manifesto da edição e mantenha somente os arquivos necessários.
