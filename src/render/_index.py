@@ -31,8 +31,8 @@ def _render_overview(site: ValidatedSite, locale: LocaleConfig, ui: dict[str, An
         for c in prof["panel_chips"]
     )
     featured = "\n".join(
-        f'          <article class="card"><p class="meta">{esc(tr(f["meta"], code))}</p>'
-        f'<h3 data-icon="{esc(f["icon"])}"><a href="{esc(tr(f["href"], code))}">{esc(tr(f["title"], code))}</a></h3>'
+        f'          <article class="card"><h3 data-icon="{esc(f["icon"])}"><a href="{esc(tr(f["href"], code))}">{esc(tr(f["title"], code))}</a></h3>'
+        f'<p class="meta">{esc(tr(f["meta"], code))}</p>'
         f'<p>{esc(tr(f["summary"], code))}</p></article>'
         for f in proj["featured"]
     )
@@ -48,38 +48,38 @@ def _render_overview(site: ValidatedSite, locale: LocaleConfig, ui: dict[str, An
             <p class="kicker">{esc(tr(prof["kicker"], code))}</p>
             <h1 id="profile-name"><span id="{name_span_id}">{esc(prof["name"])}</span></h1>
             <p class="lead">{esc(tr(prof["lead"], code))}</p>
-            <p class="panel-now"><strong>{esc("Atualmente:" if code == "pt-BR" else "Currently:")}</strong> {esc(tr(cur["text"], code))} <time datetime="{esc(cur["start"])}">{format_date(cur["start"], code)}</time>.</p>
+            <p class="panel-now"><strong>{esc("Atualmente:" if code == "pt-BR" else "Currently:")}</strong> {esc(tr(cur["text"], code))} <time datetime="{esc(cur["start"])}">{format_date(cur["start"], code, spell_day=True)}</time>.</p>
             <div class="hero-actions profile-opening-actions">
               <a class="btn ghost" href="{esc(prof["downloads"]["network_href"])}">{esc(tr(prof["downloads"]["network_label"], code))}</a>
               <details class="cv-download">
-                <summary class="btn ghost">{esc(tr(prof["downloads"]["summary_label"], code))}</summary>
+                <summary class="btn">{esc(tr(prof["downloads"]["summary_label"], code))}</summary>
                 <ul class="cv-download-options">
 {dl_items}
                 </ul>
               </details>
             </div>
           </div>
+          <nav class="panel-nav" aria-label="{esc(ui["panel_shortcuts_aria"])}">
+            <ul class="panel-doors" role="list">
+{doors}
+            </ul>
+            <p class="panel-label" id="{chips_label_id}">{esc(tr(prof["panel_chips_title"], code))}</p>
+            <ul class="panel-chips" role="list" aria-labelledby="{chips_label_id}">
+{chips}
+            </ul>
+          </nav>
           <aside class="card profile-ai-notice" aria-labelledby="{ai_heading_id}">
             <h2 id="{ai_heading_id}">{esc(tr(prof["ai_notice"]["title"], code))}</h2>
             {ai_ps}
             <blockquote>{esc(tr(prof["ai_notice"]["quote"], code))}</blockquote>
           </aside>
         </div>
-        <nav class="panel-nav" aria-label="{esc(ui["panel_shortcuts_aria"])}">
-          <ul class="panel-doors" role="list">
-{doors}
-          </ul>
-          <p class="panel-label" id="{chips_label_id}">{esc(tr(prof["panel_chips_title"], code))}</p>
-          <ul class="panel-chips" role="list" aria-labelledby="{chips_label_id}">
-{chips}
-          </ul>
-        </nav>
         <div class="panel-projects">
           <h2 data-icon="folder-code">{esc(ui["projects_featured_title"])}</h2>
           <div class="grid">
 {featured}
           </div>
-          <p class="panel-more"><a class="btn" href="projetos.html"><span>{esc(ui["projects_all_link"])}</span><span aria-hidden="true">→</span></a></p>
+          <p class="panel-more"><a class="btn ghost" href="projetos.html"><span>{esc(ui["projects_all_link"])}</span><span aria-hidden="true">→</span></a></p>
         </div>
       </div>
     </section>"""
@@ -92,6 +92,14 @@ def _render_exp_card(exp: dict[str, Any], code: str, ui: dict[str, Any]) -> str:
     p = exp["period"]
     end_html = f'<time datetime="{esc(p["end"])}">{format_date(p["end"], code)}</time>' if p.get("end") else esc(ui["present_label"])
     acts = "".join(f"<p>{esc(tr(a, code))}</p>" for a in exp["activities"])
+    role_skills = exp.get("role_skills", [])
+    skills_html = ""
+    if role_skills:
+        items = "".join(f"<li>{esc(tr(skill, code))}</li>" for skill in role_skills)
+        skills_html = (
+            f'<h4 class="skill-subheading">{esc(ui["role_skills_label"])}</h4>'
+            f'<ul class="skill-list" role="list">{items}</ul>'
+        )
     more_html = (
         f'<p class="profile-more"><a href="{esc(exp["more_link"]["href"])}">{esc(tr(exp["more_link"]["label"], code))}<span aria-hidden="true"> →</span></a></p>'
         if exp.get("more_link")
@@ -100,9 +108,9 @@ def _render_exp_card(exp: dict[str, Any], code: str, ui: dict[str, Any]) -> str:
     return (
         f'<li class="card" id="{esc(exp["id"])}" tabindex="-1"><h3>{esc(role)}</h3>'
         f'<p class="profile-affiliation">{org_html}</p>'
-        f'<p class="profile-muted"><time datetime="{esc(p["start"])}">{format_date(p["start"], code)}</time> – {end_html}<br>{esc(tr(exp["location"], code))}</p>'
+        f'<p class="profile-muted"><time datetime="{esc(p["start"])}">{format_date(p["start"], code, spell_day=True)}</time> – {end_html}<br>{esc(tr(exp["location"], code))}</p>'
         f'<details class="profile-activities"><summary aria-label="{esc(ui["view_activities_aria_prefix"] + role)}">{esc(ui["view_activities"])}</summary>'
-        f'{acts}{more_html}</details></li>'
+        f'{acts}{skills_html}{more_html}</details></li>'
     )
 
 
@@ -354,7 +362,7 @@ def render_index_page(site: ValidatedSite, locale: LocaleConfig) -> str:
         active_locales=active_locales,
     )
     lang_sw = render_lang_switch(locale, active_locales, "index.html", ui)
-    shortcuts = "\n    ".join(
+    shortcuts = "\n      ".join(
         f'<a href="#{esc(sids[k])}">{esc(slabels[k])}</a>'
         for k in ("experience", "education", "skills", "courses", "licenses", "projects", "publications", "honors", "languages", "interests", "contact")
     )
@@ -374,8 +382,11 @@ def render_index_page(site: ValidatedSite, locale: LocaleConfig) -> str:
             f"      {lang_sw}",
             "    </div>",
             "  </header>",
-            f'  <nav class="section-shortcuts section-shortcuts-wrap" aria-label="{esc(ui["quick_access_aria"])}">',
-            f"    {shortcuts}",
+            f'  <nav class="section-shortcuts section-shortcuts-wrap section-shortcuts-scroll" aria-label="{esc(ui["quick_access_aria"])}">',
+            '    <div class="section-shortcuts-track">',
+            f"      {shortcuts}",
+            "    </div>",
+            f'    <p class="section-shortcuts-hint">{esc(ui["shortcut_scroll_hint"])}</p>',
             "  </nav>",
             '  <main id="main" tabindex="-1">',
             _render_overview(site, locale, ui),

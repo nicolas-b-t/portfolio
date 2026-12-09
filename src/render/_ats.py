@@ -48,8 +48,15 @@ def render_dados_curriculo(site: ValidatedSite, locale: LocaleConfig, ui: dict[s
     )
     exp_items = "\n        ".join(
         f'<li><h4>{esc(tr(e["role"], code))} — {esc(tr(e["org"], code))}</h4>'
-        f'<p>{format_date(e["period"]["start"], code)} – {format_date(e["period"]["end"], code) if e["period"].get("end") else esc(ui["present_label"])} · {esc(tr(e["location"], code))}</p>'
+        f'<p>{format_date(e["period"]["start"], code, spell_day=True)} – {format_date(e["period"]["end"], code) if e["period"].get("end") else esc(ui["present_label"])} · {esc(tr(e["location"], code))}</p>'
         + "".join(f"<p>{esc(tr(a, code))}</p>" for a in e["activities"])
+        + (
+            f'<h5>{esc(ui["role_skills_label"])}</h5><ul>'
+            + "".join(f"<li>{esc(tr(skill, code))}</li>" for skill in e["role_skills"])
+            + "</ul>"
+            if e.get("role_skills")
+            else ""
+        )
         + "</li>"
         for e in prof["experiencias"]
     )

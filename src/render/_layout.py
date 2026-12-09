@@ -31,7 +31,7 @@ def tr(value: Any, code: str) -> str:
     return "" if value is None else str(value)
 
 
-def format_date(iso: str, code: str) -> str:
+def format_date(iso: str, code: str, *, spell_day: bool = False) -> str:
     """Formata data ISO (YYYY, YYYY-MM ou YYYY-MM-DD) mantendo <time> semântico."""
     parts = iso.strip().split("-")
     if len(parts) == 1:
@@ -43,6 +43,10 @@ def format_date(iso: str, code: str) -> str:
         return f"{_MONTHS_EN[month]} {year}"
     if len(parts) == 3:
         year, month, day = parts[0], parts[1], parts[2]
+        if spell_day:
+            if code.startswith("pt"):
+                return f"{int(day)} de {_MONTHS_PT[int(month)]} de {year}"
+            return f"{_MONTHS_EN[int(month)]} {int(day)}, {year}"
         return f"{day}/{month}/{year}"
     return esc(iso)
 

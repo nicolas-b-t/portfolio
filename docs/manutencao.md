@@ -41,7 +41,7 @@ Evite números fixos no painel. Use uma contagem apenas se ela for calculada a p
 Na impressão, os atalhos e os cartões ficam ocultos; a identidade e as seções completas continuam impressas.
 
 Nas duas variantes ativas, os cartões em destaque e as categorias da seção Projetos apontam para as fichas correspondentes em `projetos.html`. Preserve as âncoras públicas anteriores, como `#habilidades` e `#projects`.
-Mantenha a barra fixa, com rótulos curtos e quebra em múltiplas linhas em telas estreitas. Os cartões de experiência e curso compartilham a altura por linha e exibem inicialmente dois itens, com expansão no mesmo endereço.
+Mantenha a barra fixa com uma linha de atalhos. Em tela estreita, a faixa rola para os lados e mantém os rótulos completos. A marca de seção segue o fragmento da URL. Os cartões de experiência e curso compartilham a altura por linha e exibem inicialmente dois itens, com expansão no mesmo endereço.
 
 ### Perfil experimental
 
@@ -51,7 +51,7 @@ Use os registros da home, dos projetos e de [Conteúdo e fontes](conteudo-e-font
 
 As prévias registram as versões experimentais. Exiba as três categorias de competências recolhidas. Em cada experiência, exiba cargo, empresa, período e local antes do controle de atividades. Use os controles da própria página para exibir a lista restante de experiências e de cursos.
 
-Nas prévias, o cabeçalho leva à página principal do mesmo idioma. Mantenha os botões de currículo e rede, os cartões de visão geral e os projetos em destaque. Em tela pequena, os atalhos de visão geral vêm antes do aviso de uso de IA. Em desktop, o aviso fica ao lado da apresentação. Preserve o texto completo e os ícones nos dois idiomas.
+Nas prévias, o cabeçalho leva à página principal do mesmo idioma. As páginas principais adotam o leiaute da prévia e continuam geradas a partir de `content/`. A mudança de experiência deve aparecer nos dois idiomas, na ficha e na cópia estruturada das páginas principais e no destaque quando for a atuação atual. Mantenha os botões de currículo e rede, os cartões de visão geral e os projetos em destaque. Em tela pequena, os atalhos de visão geral vêm antes do aviso de uso de IA. Em desktop, o aviso fica ao lado da apresentação. Preserve o texto completo e os ícones nos dois idiomas.
 
 Use a abertura para dar uma visão de conjunto antes da rolagem. Inclua identidade, atuação atual, caminhos para experiência, competências e formação, atalhos técnicos e projetos em destaque. Aponte os links para as seções da própria página quando os detalhes estiverem no perfil experimental.
 

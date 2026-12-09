@@ -66,6 +66,8 @@
   "projects_xdefault": "../pt-BR/projetos.html",
   "css_version_index": "sample-v1",
   "css_version_projects": "sample-v1",
+  "shortcut_scroll_hint": "Scroll sideways for more shortcuts",
+  "role_skills_label": "Skills for this role",
   "present_label": "present",
   "view_activities": "View activities",
   "view_activities_aria_prefix": "View activities — ",

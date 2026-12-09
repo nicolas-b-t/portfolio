@@ -66,6 +66,8 @@
   "projects_xdefault": "projetos.html",
   "css_version_index": "sample-v1",
   "css_version_projects": "sample-v1",
+  "shortcut_scroll_hint": "Role para os lados para ver mais atalhos",
+  "role_skills_label": "Competências da função",
   "present_label": "atual",
   "view_activities": "Ver atividades",
   "view_activities_aria_prefix": "Ver atividades — ",

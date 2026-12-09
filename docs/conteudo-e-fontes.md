@@ -13,6 +13,8 @@ A versão `en` acompanha as competências vigentes na home oficial `pt-BR`, incl
 
 ## Experiência profissional
 
+O responsável confirmou o início em **7 de dezembro de 2026** na **Desktop**, como **Consultor Técnico Trainee**. A ficha conserva a localização de **Atibaia, SP**, registrada na prévia, e usa a descrição da função como referência para o escopo. As páginas principais e as prévias usam essa data nos dois idiomas. Aquecedores e Piscinas Mairiporã segue na lista como prestação de serviços em andamento. A edição dos PDFs não faz parte desta alteração.
+
 Correção de 02/11/2026: o responsável confirmou janeiro de 2026 como início da atuação em tráfego pago na Aquecedores e Piscinas Mairiporã. Esta declaração substitui o ano 2025 registrado no relatório recebido. Corrigidas as três ocorrências do DOCX, tela, resumo estruturado e lista de consulta; arquivo do Google Drive substituído no mesmo ID e conferido por leitura posterior. Fonte editorial: REF-0122, "Manter a fundamentação", e a seção Redação de Manutenção, preservação de datas. O pacote DOCX conserva os demais componentes e a formatação; a cópia anterior foi removida em 03/11/2026 por solicitação do responsável. Renderização tentada, mas indisponível por ausência de LibreOffice no ambiente; não houve inspeção visual do documento nesta correção. Manifesto atualizado com tamanho e hash.
 
 Os relatórios profissionais recebidos do Google Drive estão catalogados em `dados-pessoais/fontes/manifesto.json`, seção `experiencia_profissional`. O relatório da RealFort Telecom complementa a fonte já usada para essa experiência. Em 02/11/2026, o responsável solicitou incorporar a experiência mais recente a partir dos relatórios, mantendo o trabalho em pt-BR.

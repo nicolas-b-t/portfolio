@@ -9,8 +9,8 @@
   <link rel="alternate" hreflang="pt-BR" href="index.html">
   <link rel="alternate" hreflang="en-US" href="../en/index.html">
   <link rel="alternate" hreflang="x-default" href="../index.html">
-  <link rel="stylesheet" href="../assets/css/styles.css?v=20261201-perfil-principal">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20261201-perfil-principal">
+  <link rel="stylesheet" href="../assets/css/styles.css?v=20261209-perfil-principal">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20261209-perfil-principal">
 </head>
 <body class="style-lab preview-page preview-home profile-preview profile-home">
   <a class="skip-link" href="#main">Ir para o conteúdo</a>
@@ -24,18 +24,21 @@
       </nav>
     </div>
   </header>
-  <nav class="section-shortcuts section-shortcuts-wrap" aria-label="Acesso rápido">
-    <a href="#experiencia">Experiência</a>
-    <a href="#formacao">Formação</a>
-    <a href="#competencias">Competências</a>
-    <a href="#cursos">Cursos</a>
-    <a href="#licencas-e-certificacoes">Certificações</a>
-    <a href="#projetos">Projetos</a>
-    <a href="#publicacoes">Publicações</a>
-    <a href="#reconhecimentos">Reconhecimentos</a>
-    <a href="#idiomas">Idiomas</a>
-    <a href="#interesses">Recomendações</a>
-    <a href="#contato">Contato</a>
+  <nav class="section-shortcuts section-shortcuts-wrap section-shortcuts-scroll" aria-label="Acesso rápido">
+    <div class="section-shortcuts-track">
+      <a href="#experiencia">Experiência</a>
+      <a href="#formacao">Formação</a>
+      <a href="#competencias">Competências</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#licencas-e-certificacoes">Certificações</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#publicacoes">Publicações</a>
+      <a href="#reconhecimentos">Reconhecimentos</a>
+      <a href="#idiomas">Idiomas</a>
+      <a href="#interesses">Recomendações</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <p class="section-shortcuts-hint">Role para os lados para ver mais atalhos</p>
   </nav>
   <main id="main" tabindex="-1">
     <section id="visao-geral" class="hero panel wrap profile-overview-panel" aria-labelledby="profile-name" tabindex="-1">
@@ -45,11 +48,11 @@
             <p class="kicker">Portfólio profissional</p>
             <h1 id="profile-name"><span id="painel-nome">Nicolas Beraldes Tarifa</span></h1>
             <p class="lead">Curso Gestão da Tecnologia da Informação e já atuei em suporte, redes e comércio eletrônico.</p>
-            <p class="panel-now"><strong>Atualmente:</strong> gestor de tráfego pago na Aquecedores e Piscinas Mairiporã, desde <time datetime="2026-01">janeiro de 2026</time>.</p>
+            <p class="panel-now"><strong>Atualmente:</strong> consultor técnico trainee na Desktop, desde <time datetime="2026-12-07">7 de dezembro de 2026</time>.</p>
             <div class="hero-actions profile-opening-actions">
               <a class="btn ghost" href="rede.html">Minha rede</a>
               <details class="cv-download">
-                <summary class="btn ghost">Baixar currículo</summary>
+                <summary class="btn">Baixar currículo</summary>
                 <ul class="cv-download-options">
                 <li><a href="../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf" download="CV-NicolasBt-2026-12-01-padrao-pt-BR.pdf">CV geral (PDF)</a></li>
                 <li><a class="profile-download" href="../assets/curriculos/CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf" download="CV-NicolasBt-2026-12-01-padrao-linkedin-pt-BR.pdf">CV em padrão LinkedIn (PDF)</a></li>
@@ -57,6 +60,22 @@
               </details>
             </div>
           </div>
+          <nav class="panel-nav" aria-label="Atalhos do painel">
+            <ul class="panel-doors" role="list">
+          <li><a class="panel-door" data-icon="briefcase" href="#experiencia"><span class="panel-door-title">Experiência</span><span class="panel-door-note">Suporte de TI, redes e tráfego pago</span></a></li>
+          <li><a class="panel-door" data-icon="sliders-horizontal" href="#competencias"><span class="panel-door-title">Competências</span><span class="panel-door-note">Técnicas, sociais e práticas</span></a></li>
+          <li><a class="panel-door" data-icon="graduation-cap" href="#formacao"><span class="panel-door-title">Formação acadêmica</span><span class="panel-door-note">Gestão de TI · conclusão prevista em 2027</span></a></li>
+            </ul>
+            <p class="panel-label" id="painel-competencias">Competências técnicas</p>
+            <ul class="panel-chips" role="list" aria-labelledby="painel-competencias">
+          <li><a data-icon="sliders-horizontal" href="#gestao-projetos">Gestão de projetos</a></li>
+          <li><a data-icon="megaphone" href="#trafego-pago">Tráfego pago</a></li>
+          <li><a data-icon="monitor" href="#sistemas-operacionais">Sistemas operacionais</a></li>
+          <li><a data-icon="code-2" href="#programacao-dados">Programação e dados</a></li>
+          <li><a data-icon="network" href="#redes">Redes</a></li>
+          <li><a data-icon="headset" href="#suporte-ti">Suporte de TI</a></li>
+            </ul>
+          </nav>
           <aside class="card profile-ai-notice" aria-labelledby="aviso-uso-ia">
             <h2 id="aviso-uso-ia">Aviso sobre uso de IA</h2>
             <p>Comecei a usar IA em pequenos trechos de código em 2023. Desde 2026, delego a programação a agentes de IA e concentro meu trabalho no planejamento e nas decisões de engenharia.</p>
@@ -64,29 +83,13 @@
             <blockquote>“Um computador nunca pode ser responsabilizado, portanto, nunca deve tomar uma decisão gerencial.”</blockquote>
           </aside>
         </div>
-        <nav class="panel-nav" aria-label="Atalhos do painel">
-          <ul class="panel-doors" role="list">
-          <li><a class="panel-door" data-icon="briefcase" href="#experiencia"><span class="panel-door-title">Experiência</span><span class="panel-door-note">Suporte de TI, redes e tráfego pago</span></a></li>
-          <li><a class="panel-door" data-icon="sliders-horizontal" href="#competencias"><span class="panel-door-title">Competências</span><span class="panel-door-note">Técnicas, sociais e práticas</span></a></li>
-          <li><a class="panel-door" data-icon="graduation-cap" href="#formacao"><span class="panel-door-title">Formação acadêmica</span><span class="panel-door-note">Gestão de TI · conclusão prevista em 2027</span></a></li>
-          </ul>
-          <p class="panel-label" id="painel-competencias">Competências técnicas</p>
-          <ul class="panel-chips" role="list" aria-labelledby="painel-competencias">
-          <li><a data-icon="sliders-horizontal" href="#gestao-projetos">Gestão de projetos</a></li>
-          <li><a data-icon="megaphone" href="#trafego-pago">Tráfego pago</a></li>
-          <li><a data-icon="monitor" href="#sistemas-operacionais">Sistemas operacionais</a></li>
-          <li><a data-icon="code-2" href="#programacao-dados">Programação e dados</a></li>
-          <li><a data-icon="network" href="#redes">Redes</a></li>
-          <li><a data-icon="headset" href="#suporte-ti">Suporte de TI</a></li>
-          </ul>
-        </nav>
         <div class="panel-projects">
           <h2 data-icon="folder-code">Projetos em destaque</h2>
           <div class="grid">
-          <article class="card"><p class="meta">Código aberto · Node.js</p><h3 data-icon="code-2"><a href="projetos.html#ai-agents-workbench">AI-agents_workbench</a></h3><p>Ambiente portátil para configurar agentes de programação com IA. Reúne regras, skills e servidores MCP, com instalação guiada no navegador.</p></article>
-          <article class="card"><p class="meta">Pesquisa acadêmica · SaaS em desenvolvimento</p><h3 data-icon="building-2"><a href="projetos.html#proximos-projetos">SGCS — Sistema de Gestão de Chamados para Síndicos</a></h3><p>A equipe da Fatec Franco da Rocha desenvolveu um protótipo funcional para a gestão de chamados condominiais.</p></article>
+          <article class="card"><h3 data-icon="code-2"><a href="projetos.html#ai-agents-workbench">AI-agents_workbench</a></h3><p class="meta">Código aberto · Node.js</p><p>Ambiente portátil para configurar agentes de programação com IA. Reúne regras, skills e servidores MCP, com instalação guiada no navegador.</p></article>
+          <article class="card"><h3 data-icon="building-2"><a href="projetos.html#proximos-projetos">SGCS — Sistema de Gestão de Chamados para Síndicos</a></h3><p class="meta">Pesquisa acadêmica · SaaS em desenvolvimento</p><p>A equipe da Fatec Franco da Rocha desenvolveu um protótipo funcional para a gestão de chamados condominiais.</p></article>
           </div>
-          <p class="panel-more"><a class="btn" href="projetos.html"><span>Ver todos os projetos e pesquisas</span><span aria-hidden="true">→</span></a></p>
+          <p class="panel-more"><a class="btn ghost" href="projetos.html"><span>Ver todos os projetos e pesquisas</span><span aria-hidden="true">→</span></a></p>
         </div>
       </div>
     </section>
@@ -94,12 +97,13 @@
       <section class="profile-panel" id="experiencia" tabindex="-1">
         <h2 data-icon="briefcase">Experiência</h2>
         <ol class="profile-rows profile-experience" role="list">
+          <li class="card" id="desktop" tabindex="-1"><h3>Consultor Técnico Trainee</h3><p class="profile-affiliation">Desktop</p><p class="profile-muted"><time datetime="2026-12-07">7 de dezembro de 2026</time> – atual<br>Atibaia, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Consultor Técnico Trainee">Ver atividades</summary><p>Atendimento técnico presencial para instalação e manutenção de serviços de telecomunicações, mudanças de endereço e retirada de equipamentos.</p><p>O escopo da função inclui seguir a agenda de visitas, orientar clientes, registrar o andamento dos atendimentos e acompanhar os indicadores de qualidade IRR e IFI. A rotina também inclui cuidar das ferramentas de conectorização e seguir os procedimentos de segurança, com proteção individual e coletiva.</p><h4 class="skill-subheading">Competências da função</h4><ul class="skill-list" role="list"><li>Suporte técnico em campo</li><li>Conectorização</li><li>Registro de atendimentos</li><li>Comunicação com clientes</li><li>Resolução de problemas</li><li>Trabalho em equipe</li></ul><p class="profile-more"><a href="https://desktopinternet.pandape.infojobs.com.br/Detail/3674085">Consultar descrição da função na Desktop<span aria-hidden="true"> →</span></a></p></details></li>
           <li class="card" id="aquecedores-mairipora" tabindex="-1"><h3>Gestor de tráfego pago - Prestação de serviços</h3><p class="profile-affiliation">Aquecedores e Piscinas Mairiporã</p><p class="profile-muted"><time datetime="2026-01">janeiro de 2026</time> – atual<br>Mairiporã, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Gestor de tráfego pago - Prestação de serviços">Ver atividades</summary><p>Implantei e gerencio o site, as páginas e os canais no Mercado Livre e Shopee. Planejo, executo e otimizo campanhas no Google Ads e Meta Ads.</p><p>Treinei os sócios administradores em Facebook, Instagram e Meta e presto suporte de TI a serviços e contas digitais sob demanda.</p></details></li>
-          <li class="card" id="realfort" tabindex="-1"><h3>Auxiliar de instalação de fibra óptica</h3><p class="profile-affiliation"><a href="https://realfortsistemas.com.br/">RealFort Sistemas</a></p><p class="profile-muted"><time datetime="2026-08">agosto de 2026</time> – <time datetime="2026-09">setembro de 2026</time><br>São Paulo, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Auxiliar de instalação de fibra óptica">Ver atividades</summary><p>Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.</p><p>Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.</p><p>Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.</p><p class="profile-more"><a href="galeria.html#redes">Galeria de trabalho<span aria-hidden="true"> →</span></a></p></details></li>
         </ol>
         <details class="profile-expand-list">
           <summary>Exibir todas as experiências</summary>
           <ol class="profile-rows profile-experience" role="list" start="3">
+            <li class="card" id="realfort" tabindex="-1"><h3>Auxiliar de instalação de fibra óptica</h3><p class="profile-affiliation"><a href="https://realfortsistemas.com.br/">RealFort Sistemas</a></p><p class="profile-muted"><time datetime="2026-08">agosto de 2026</time> – <time datetime="2026-09">setembro de 2026</time><br>São Paulo, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Auxiliar de instalação de fibra óptica">Ver atividades</summary><p>Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.</p><p>Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.</p><p>Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.</p><p class="profile-more"><a href="galeria.html#redes">Galeria de trabalho<span aria-hidden="true"> →</span></a></p></details></li>
             <li class="card" id="lukos" tabindex="-1"><h3>Técnico de suporte Help Desk</h3><p class="profile-affiliation"><a href="https://lukos.com.br/">Lukos Tecnologia</a></p><p class="profile-muted"><time datetime="2025-09">setembro de 2025</time> – <time datetime="2025-12">dezembro de 2025</time><br>São Paulo, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Técnico de suporte Help Desk">Ver atividades</summary><p>Prestei suporte N1 a usuários de sistemas de gestão empresarial (ERP) e ponto de venda (PDV). Configurei os sistemas conforme os requisitos dos clientes. Escalonei chamados para outros níveis de suporte.</p><p>Diagnostiquei e resolvi problemas no sistema proprietário, na rede e nos dispositivos dos clientes por acesso remoto. Treinei e orientei clientes no uso do sistema.</p><p>Processei e analisei NF-e e NFC-e. Verifiquei a integridade dos dados e identifiquei inconsistências.</p></details></li>
             <li class="card" id="instituto-alpha" tabindex="-1"><h3>Técnico de suporte de TI</h3><p class="profile-affiliation"><a href="https://alphainstituto.com.br/">Instituto Alpha de Saúde Integral</a></p><p class="profile-muted"><time datetime="2023-04">abril de 2023</time> – <time datetime="2024-06">junho de 2024</time><br>São Paulo, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Técnico de suporte de TI">Ver atividades</summary><p>Prestei suporte N1 e N2 a sistemas hospitalares. Diagnostiquei, resolvi e acompanhei incidentes. Treinei e orientei usuários.</p><p>Fiz manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos. Instalei, configurei e realizei manutenção de impressoras.</p><p>Elaborei documentação técnica, relatórios internos, manuais de usuário e procedimentos operacionais padrão (POPs). Gerenciei e organizei ativos de TI. Realizei a gestão do Microsoft Active Directory.</p></details></li>
             <li class="card" id="jh-eletronico" tabindex="-1"><h3>Assistente de E-commerce - Prestação de serviços</h3><p class="profile-affiliation"><a href="https://institucional.jheletronico.com.br/">JH Eletrônico</a></p><p class="profile-muted"><time datetime="2022-07">julho de 2022</time> – <time datetime="2023-01">janeiro de 2023</time><br>Mairiporã, SP, Brasil</p><details class="profile-activities"><summary aria-label="Ver atividades — Assistente de E-commerce - Prestação de serviços">Ver atividades</summary><p>Cadastrei e atualizei produtos e gerenciei anúncios em plataformas de comércio eletrônico. Produzi imagens e organizei o catálogo de produtos e componentes eletrônicos.</p><p>Prospectei leads e prestei atendimento comercial a clientes B2C e B2B. Elaborei orçamentos e realizei vendas diretas por telefone e canais digitais.</p></details></li>
@@ -659,6 +663,7 @@
     <section>
       <h3>Experiência profissional</h3>
       <ol>
+        <li><h4>Consultor Técnico Trainee — Desktop</h4><p>7 de dezembro de 2026 – atual · Atibaia, SP, Brasil</p><p>Atendimento técnico presencial para instalação e manutenção de serviços de telecomunicações, mudanças de endereço e retirada de equipamentos.</p><p>O escopo da função inclui seguir a agenda de visitas, orientar clientes, registrar o andamento dos atendimentos e acompanhar os indicadores de qualidade IRR e IFI. A rotina também inclui cuidar das ferramentas de conectorização e seguir os procedimentos de segurança, com proteção individual e coletiva.</p><h5>Competências da função</h5><ul><li>Suporte técnico em campo</li><li>Conectorização</li><li>Registro de atendimentos</li><li>Comunicação com clientes</li><li>Resolução de problemas</li><li>Trabalho em equipe</li></ul></li>
         <li><h4>Gestor de tráfego pago - Prestação de serviços — Aquecedores e Piscinas Mairiporã</h4><p>janeiro de 2026 – atual · Mairiporã, SP, Brasil</p><p>Implantei e gerencio o site, as páginas e os canais no Mercado Livre e Shopee. Planejo, executo e otimizo campanhas no Google Ads e Meta Ads.</p><p>Treinei os sócios administradores em Facebook, Instagram e Meta e presto suporte de TI a serviços e contas digitais sob demanda.</p></li>
         <li><h4>Auxiliar de instalação de fibra óptica — RealFort Sistemas</h4><p>agosto de 2026 – setembro de 2026 · São Paulo, SP, Brasil</p><p>Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.</p><p>Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.</p><p>Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.</p></li>
         <li><h4>Técnico de suporte Help Desk — Lukos Tecnologia</h4><p>setembro de 2025 – dezembro de 2025 · São Paulo, SP, Brasil</p><p>Prestei suporte N1 a usuários de sistemas de gestão empresarial (ERP) e ponto de venda (PDV). Configurei os sistemas conforme os requisitos dos clientes. Escalonei chamados para outros níveis de suporte.</p><p>Diagnostiquei e resolvi problemas no sistema proprietário, na rede e nos dispositivos dos clientes por acesso remoto. Treinei e orientei clientes no uso do sistema.</p><p>Processei e analisei NF-e e NFC-e. Verifiquei a integridade dos dados e identifiquei inconsistências.</p></li>

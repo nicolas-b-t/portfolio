@@ -2,6 +2,11 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Promoção do perfil e início na Desktop
+
+- As páginas principais em português e inglês adotam o leiaute aprovado do perfil experimental. A barra fixa, a ordem da abertura no celular, o aviso de uso de IA e os ajustes de cartões e contraste passam a fazer parte do gerador. As prévias continuam disponíveis para comparação.
+- **Desktop:** Consultor Técnico Trainee em Atibaia, SP, com início em **07/12/2026**. A atuação passa a ser o destaque atual; Aquecedores e Piscinas Mairiporã segue na lista como prestação de serviços em andamento. A atualização abrange as páginas do site e a cópia estruturada das páginas principais.
+
 ## Versão de 9 de dezembro de 2026
 
 A interface e a documentação desta versão foram verificadas na prévia local. O [GitHub Actions](https://github.com/nicolas-b-t/portfolio/actions/workflows/pages.yml) registra a publicação.

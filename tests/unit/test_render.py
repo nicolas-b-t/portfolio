@@ -40,6 +40,25 @@ class RenderTests(unittest.TestCase):
         self.assertNotIn("<script>", pt_html)
         self.assertIn("Ana &lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;", pt_html)
 
+    def test_home_promotes_profile_and_shows_desktop_in_both_locales(self) -> None:
+        rendered = render_site(self.site, include_projects=False)
+        for path, day, role in (
+            ("pt-BR/index.html", "7 de dezembro de 2026", "Consultor Técnico Trainee"),
+            ("en/index.html", "December 7, 2026", "Trainee Technical Consultant"),
+        ):
+            with self.subTest(path=path):
+                page = rendered[path]
+                self.assertIn('class="section-shortcuts-track"', page)
+                self.assertLess(page.index('class="panel-nav"'), page.index('class="card profile-ai-notice"'))
+                self.assertIn(f'<time datetime="2026-12-07">{day}</time>', page)
+                self.assertLess(page.index('id="desktop"'), page.index('id="aquecedores-mairipora"'))
+
+                visible, _, structured = page.partition('id="dados-curriculo"')
+                self.assertIn(f"<h3>{role}</h3>", visible)
+                self.assertIn(f"{role} — Desktop", structured)
+                self.assertIn(day, structured)
+                self.assertIn("Aquecedores e Piscinas Mairiporã", structured)
+
     def test_check_sync_ignores_manual_files_and_flags_drift(self) -> None:
         rendered = render_site(self.site, include_projects=False)
         actual = dict(rendered)

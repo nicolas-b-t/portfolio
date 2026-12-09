@@ -25,10 +25,10 @@
     "en-US": "I work in technology and am studying Information Technology Management. I have worked in IT support, networking, and e-commerce. I also develop software projects and share some of that work on this site."
   },
   "currently": {
-    "start": "2026-01",
+    "start": "2026-12-07",
     "text": {
-      "pt-BR": "gestor de tráfego pago na Aquecedores e Piscinas Mairiporã, desde",
-      "en-US": "paid traffic manager at Aquecedores e Piscinas Mairiporã since"
+      "pt-BR": "consultor técnico trainee na Desktop, desde",
+      "en-US": "trainee technical consultant at Desktop since"
     }
   },
   "downloads": {
@@ -217,6 +217,66 @@
     }
   },
   "experiencias": [
+    {
+      "id": "desktop",
+      "role": {
+        "pt-BR": "Consultor Técnico Trainee",
+        "en-US": "Trainee Technical Consultant"
+      },
+      "org": "Desktop",
+      "org_url": null,
+      "period": {
+        "start": "2026-12-07",
+        "end": null
+      },
+      "location": {
+        "pt-BR": "Atibaia, SP, Brasil",
+        "en-US": "Atibaia, SP, Brazil"
+      },
+      "activities": [
+        {
+          "pt-BR": "Atendimento técnico presencial para instalação e manutenção de serviços de telecomunicações, mudanças de endereço e retirada de equipamentos.",
+          "en-US": "The role provides on-site technical support for installing and maintaining telecommunications services, transferring service to a new address, and collecting equipment."
+        },
+        {
+          "pt-BR": "O escopo da função inclui seguir a agenda de visitas, orientar clientes, registrar o andamento dos atendimentos e acompanhar os indicadores de qualidade IRR e IFI. A rotina também inclui cuidar das ferramentas de conectorização e seguir os procedimentos de segurança, com proteção individual e coletiva.",
+          "en-US": "Responsibilities include following the visit schedule, guiding customers, recording service progress, and tracking the IRR and IFI quality indicators. The role also involves caring for connector installation tools and following safety procedures, including individual and collective protection."
+        }
+      ],
+      "role_skills": [
+        {
+          "pt-BR": "Suporte técnico em campo",
+          "en-US": "Field technical support"
+        },
+        {
+          "pt-BR": "Conectorização",
+          "en-US": "Connector installation"
+        },
+        {
+          "pt-BR": "Registro de atendimentos",
+          "en-US": "Service documentation"
+        },
+        {
+          "pt-BR": "Comunicação com clientes",
+          "en-US": "Customer communication"
+        },
+        {
+          "pt-BR": "Resolução de problemas",
+          "en-US": "Troubleshooting"
+        },
+        {
+          "pt-BR": "Trabalho em equipe",
+          "en-US": "Teamwork"
+        }
+      ],
+      "more_link": {
+        "href": "https://desktopinternet.pandape.infojobs.com.br/Detail/3674085",
+        "label": {
+          "pt-BR": "Consultar descrição da função na Desktop",
+          "en-US": "Read the Desktop job description"
+        }
+      }
+    },
     {
       "id": "aquecedores-mairipora",
       "role": {

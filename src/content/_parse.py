@@ -156,6 +156,8 @@ def parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors:
             _check_url(item["more_link"].get("href"), f"experiencias[{idx}].more_link.href", rid, errors, required=True)
         for ai, act in enumerate(item.get("activities", [])):
             _check_localized(act, active_codes, f"experiencias[{idx}].activities[{ai}]", rid, errors)
+        for si, skill in enumerate(item.get("role_skills", [])):
+            _check_localized(skill, active_codes, f"experiencias[{idx}].role_skills[{si}]", rid, errors)
         dr = _build_date_range(item.get("period"), f"experiencias[{idx}].period", rid, errors)
         experiencias.append(Experiencia(rid, item.get("role", ""), item.get("org", ""), org_url, dr, item.get("location", ""), tuple(item.get("activities", ()))))
 
