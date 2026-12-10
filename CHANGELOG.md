@@ -2,6 +2,11 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Validação do perfil e das Variantes suspensas
+
+- A validação informa a Variante quando falta o rótulo de Experiência em andamento ou quando um atalho da página inicial aponta para uma seção sem destino.
+- O build oficial recusa páginas gerenciadas de Variantes suspensas que permanecem sem redirecionamento para `wip.html` com `noindex`. Os resultados e o escopo aprovado constam nas [revisões de arquitetura e complexidade](docs/historico/2026-12-10-revisoes-de-arquitetura.md).
+
 ## Sincronização da documentação do portfólio
 
 - Atualiza o inventário técnico, os requisitos, a edição de currículo vigente e o fluxo de publicação. As páginas de documentação registram a entrega do acervo e a revisão das fotos Realfort e indicam os ensaios ainda em aberto.

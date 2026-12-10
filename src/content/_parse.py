@@ -211,21 +211,47 @@ def _build_date_range(period: Any, path: str, record_id: str, errors: list[Conte
         return DateRange("2000", "2000")
 
 
+def _check_home_fields(
+    ui: dict[str, Any], panel_doors: Any, code: str, errors: list[ContentError]
+) -> None:
+    present = ui.get("present_label")
+    if not isinstance(present, str) or not present.strip():
+        errors.append(ContentError(f"ui/{code}.json.present_label", code, "Esperado texto não vazio."))
+
+    section_ids = ui.get("section_ids")
+    if not isinstance(section_ids, dict):
+        errors.append(ContentError(f"ui/{code}.json.section_ids", code, "Esperado mapa de seções."))
+        return
+    if not isinstance(panel_doors, list):
+        errors.append(ContentError("panel_doors", code, "Esperada lista de atalhos da página inicial."))
+        return
+    for index, door in enumerate(panel_doors):
+        key = door.get("section_key") if isinstance(door, dict) else None
+        section_id = section_ids.get(key) if isinstance(key, str) else None
+        if not isinstance(section_id, str) or not section_id.strip():
+            errors.append(ContentError(
+                f"panel_doors[{index}].section_key",
+                code,
+                f"Seção {key!r} sem destino válido em ui/{code}.json.section_ids.",
+            ))
+
+
 def parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors:
     """Valida todos os arquivos de conteúdo acumulados em ValidatedSite ou ContentErrors."""
     errors: list[ContentError] = []
     locales = _parse_locales(bundle.locales_raw, errors)
     active_codes = [c.code for c in locales if c.active]
 
+    prof = bundle.profile_raw
     ui_texts = dict(bundle.ui_raw)
     for code in active_codes:
         ui = bundle.ui_raw.get(code)
         if not isinstance(ui, dict):
             errors.append(ContentError(f"ui/{code}.json", code, f"Arquivo de UI ausente para Variante ativa {code}."))
         else:
+            _check_home_fields(ui, prof.get("panel_doors"), code, errors)
             ui_texts[code] = {**ui, "certificates": certificate_labels(ui, code, errors)}
 
-    prof = bundle.profile_raw
     skills = bundle.skills_raw
     proj_raw = bundle.projects_raw
 

@@ -10,7 +10,7 @@ from src.audit import audit_static_html
 from src.content import Certificate, ContentErrors, parse_site
 from src.files import check_certificate_assets, read_content_bundle, read_html_tree, read_text_utf8, write_site
 from src.preview import run_preview_server
-from src.render import check_sync, render_site
+from src.render import check_sync, render_site, suspended_page_paths
 
 DEFAULT_CONTENT_DIR = Path("content")
 DEFAULT_STATIC_DIR = Path("static")
@@ -145,7 +145,8 @@ def _run_build(args: argparse.Namespace) -> int:
     audit_tree = dict(read_html_tree(DEFAULT_STATIC_DIR)) if DEFAULT_STATIC_DIR.is_dir() else {}
     audit_tree.update(rendered)
     theme_css = _load_theme_css(out_dir, DEFAULT_STATIC_DIR)
-    issues = audit_static_html(audit_tree, theme_css)
+    wip_redirect_paths = suspended_page_paths(parsed) if resolved_out == protected else frozenset()
+    issues = audit_static_html(audit_tree, theme_css, wip_redirect_paths=wip_redirect_paths)
     if issues:
         for issue in issues:
             print(f"[{issue.code}] {issue.path or '<root>'}: {issue.message}", file=sys.stderr)

@@ -35,6 +35,7 @@ CONTRAST_PAIRS = (
 MIN_WCAG_AA_CONTRAST = 4.5
 _HEADING_RE = re.compile(r"^h([1-6])$")
 _REFRESH_URL_RE = re.compile(r"url\s*=\s*['\"]?([^'\";\s]+)", re.IGNORECASE)
+_NONLOCAL_URL_RE = re.compile(r"^(?:[a-z][a-z0-9+.-]*:|//)", re.IGNORECASE)
 _DECL_RE = re.compile(r"(--[a-z0-9-]+)\s*:\s*([^;]+);", re.IGNORECASE)
 _HEX_RE = re.compile(r"^#([0-9a-f]{3}|[0-9a-f]{6})$", re.IGNORECASE)
 
@@ -90,7 +91,7 @@ class _HtmlInspector(HTMLParser):
             name = attrs.get("name", "").lower()
             http_eq = attrs.get("http-equiv", "").lower()
             content = attrs.get("content", "")
-            if name == "robots" and "noindex" in content.lower():
+            if name == "robots" and "noindex" in re.split(r"[,\s]+", content.lower()):
                 self.has_noindex = True
             if http_eq == "refresh":
                 match = _REFRESH_URL_RE.search(content)
@@ -138,7 +139,7 @@ def _resolve_html_target(source_path: str, target: str) -> str:
 
 
 def _audit_single_page(
-    path: str, html: str, known_paths: set[str]
+    path: str, html: str, known_paths: set[str], *, requires_wip_redirect: bool
 ) -> list[AuditIssue]:
     issues: list[AuditIssue] = []
     if "{{" in html:
@@ -154,12 +155,23 @@ def _audit_single_page(
     for res in parser.external_resources:
         issues.append(AuditIssue(path, "EXTERNAL_RESOURCE", f"Recurso externo proibido: {res}"))
 
-    is_redirect = parser.redirect_target is not None
-    if _needs_noindex(path, is_redirect) and not parser.has_noindex:
+    target = parser.redirect_target
+    if _needs_noindex(path, target is not None) and not parser.has_noindex:
         issues.append(AuditIssue(path, "MISSING_NOINDEX", "Página exige <meta name='robots' content='noindex'>."))
 
-    if is_redirect:
-        target = parser.redirect_target or ""
+    if requires_wip_redirect:
+        if (
+            not target
+            or _NONLOCAL_URL_RE.match(target)
+            or "\\" in target
+            or _resolve_html_target(path, target) != "wip.html"
+            or "wip.html" not in known_paths
+        ):
+            issues.append(AuditIssue(
+                path, "SUSPENDED_VARIANT_PAGE", "Página de Variante suspensa deve redirecionar para wip.html."
+            ))
+
+    if target is not None:
         if not target:
             issues.append(AuditIssue(path, "BROKEN_REDIRECT", "Redirect sem URL de destino."))
         elif not target.lower().startswith(("http://", "https://")):
@@ -273,7 +285,10 @@ def _audit_theme_css(theme_css: str) -> list[AuditIssue]:
 
 
 def audit_static_html(
-    html_files: dict[str, str], theme_css: str | None = None
+    html_files: dict[str, str],
+    theme_css: str | None = None,
+    *,
+    wip_redirect_paths: frozenset[str] = frozenset(),
 ) -> tuple[AuditIssue, ...]:
     """Audita páginas HTML estáticas e tokens de tema visual em memória."""
     if not html_files:
@@ -288,7 +303,9 @@ def audit_static_html(
             )
 
     for path in sorted(known_paths):
-        issues.extend(_audit_single_page(path, html_files[path], known_paths))
+        issues.extend(_audit_single_page(
+            path, html_files[path], known_paths, requires_wip_redirect=path in wip_redirect_paths
+        ))
 
     if theme_css is not None:
         issues.extend(_audit_theme_css(theme_css))

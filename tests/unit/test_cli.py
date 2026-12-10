@@ -10,10 +10,13 @@ from pathlib import Path
 from shutil import copytree
 import tempfile
 import unittest
+from unittest.mock import patch
 
 from src.audit import audit_static_html
 from src.cli import main
-from src.files import read_html_tree
+from src.content import ValidatedSite, parse_site
+from src.files import read_content_bundle, read_html_tree
+from src.render import render_site
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 STATIC_DIR = REPO_ROOT / "static"
@@ -62,6 +65,51 @@ LOW_CONTRAST_THEME_CSS = """@layer theme {
 
 
 class CliTests(unittest.TestCase):
+    def test_official_build_check_requires_wip_redirects_for_suspended_variant(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            content = root / "content"
+            static = root / "static"
+            copytree(REPO_ROOT / "content", content)
+            copytree(STATIC_DIR, static)
+            manifest_path = content / "locales.json"
+            locales = json.loads(manifest_path.read_text(encoding="utf-8"))
+            next(locale for locale in locales if locale["code"] == "en-US")["active"] = False
+            manifest_path.write_text(json.dumps(locales), encoding="utf-8")
+            site = parse_site(read_content_bundle(content))
+            assert isinstance(site, ValidatedSite)
+            for path, html in render_site(site).items():
+                (static / path).write_text(html, encoding="utf-8", newline="\n")
+
+            command = ["build", "--content-dir", str(content), "--check"]
+            english_pages = ("index.html", "projetos.html", "certificados.html")
+            redirect = (static / "pt-PT/index.html").read_text(encoding="utf-8")
+            with patch.multiple("src.cli", DEFAULT_CONTENT_DIR=content, DEFAULT_STATIC_DIR=static):
+                errors = io.StringIO()
+                with contextlib.redirect_stderr(errors):
+                    self.assertEqual(main(command), 1)
+                for page in english_pages:
+                    self.assertIn(f"[SUSPENDED_VARIANT_PAGE] en/{page}", errors.getvalue())
+
+                (static / "en/index.html").write_text(redirect.replace("noindex", "x-noindex"), encoding="utf-8")
+                (static / "en/projetos.html").write_text(
+                    redirect.replace("../wip.html", "../pt-BR/index.html"), encoding="utf-8"
+                )
+                (static / "en/certificados.html").write_text(
+                    redirect.replace("../wip.html", "https://example.org/wip.html"), encoding="utf-8"
+                )
+                errors = io.StringIO()
+                with contextlib.redirect_stderr(errors):
+                    self.assertEqual(main(command), 1)
+                self.assertIn("[MISSING_NOINDEX] en/index.html", errors.getvalue())
+                self.assertIn("[SUSPENDED_VARIANT_PAGE] en/projetos.html", errors.getvalue())
+                self.assertIn("[SUSPENDED_VARIANT_PAGE] en/certificados.html", errors.getvalue())
+
+                for page in english_pages:
+                    (static / "en" / page).write_text(redirect, encoding="utf-8")
+                with contextlib.redirect_stdout(io.StringIO()):
+                    self.assertEqual(main(command), 0)
+
     def test_certificate_media_blocks_invalid_and_unregistered_files(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

@@ -77,6 +77,35 @@ class ParseSiteTests(unittest.TestCase):
         assert isinstance(result, ContentErrors)
         self.assertTrue(any(e.path == "locales.json" for e in result.issues))
 
+    def test_present_label_must_be_nonempty_text_for_each_active_variant(self) -> None:
+        for invalid in (None, "  ", 42):
+            with self.subTest(invalid=invalid):
+                bundle = deepcopy(self.real_bundle)
+                ui = bundle.ui_raw["en-US"]
+                if invalid is None:
+                    ui.pop("present_label")
+                else:
+                    ui["present_label"] = invalid
+                result = parse_site(bundle)
+                self.assertIsInstance(result, ContentErrors)
+                assert isinstance(result, ContentErrors)
+                self.assertIn(("ui/en-US.json.present_label", "en-US"), [
+                    (issue.path, issue.record_id) for issue in result.issues
+                ])
+
+    def test_panel_shortcut_requires_a_destination_in_each_active_variant(self) -> None:
+        bundle = deepcopy(self.real_bundle)
+        section_key = bundle.profile_raw["panel_doors"][0]["section_key"]
+        bundle.ui_raw["en-US"]["section_ids"].pop(section_key)
+
+        result = parse_site(bundle)
+        self.assertIsInstance(result, ContentErrors)
+        assert isinstance(result, ContentErrors)
+        self.assertEqual(
+            [(issue.path, issue.record_id) for issue in result.issues],
+            [("panel_doors[0].section_key", "en-US")],
+        )
+
     def test_accumulates_multiple_errors_across_modules(self) -> None:
         bundle = deepcopy(self.real_bundle)
         bundle.profile_raw["contatos"][0]["href"] = "javascript:alert(1)"

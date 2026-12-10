@@ -12,6 +12,8 @@ Em 8 de dezembro, os commits [0c2426e](https://github.com/nicolas-b-t/portfolio/
 
 Em 9 de dezembro, o [histórico de mudanças](../../CHANGELOG.md#versão-de-9-de-dezembro-de-2026) passou a reunir a rodada local de ajustes. Ela abrange a barra fixa, o contraste, o acesso pelo teclado, a ordem do conteúdo dos perfis, o redirecionamento do SGCS e a revisão dos guias. Veja os próximos testes no [Roadmap](../../static/pt-BR/documentacao/roadmap.html#proximos).
 
+Em 10 de dezembro, as [revisões de arquitetura e complexidade](2026-12-10-revisoes-de-arquitetura.md) registraram as falhas reproduzidas, o recorte aprovado para validação e publicação e as verificações da entrega.
+
 ## Organização e recuperação
 
 Reorganização: 15/10/2026.
