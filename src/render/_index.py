@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from collections import defaultdict
 from typing import Any
 
 from src.content import LocaleConfig, ValidatedSite
@@ -227,6 +228,26 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
     sids = ui["section_ids"]
     titles = ui["section_titles"]
 
+    certificates = site.certificates
+    labels = ui["certificates"]
+    evidence_by_record: dict[tuple[str, str], list[str]] = defaultdict(list)
+    for entry in certificates:
+        evidence_by_record[entry.kind, entry.record_id].append(entry.id)
+
+    def evidence(kind: str, item: dict[str, Any]) -> str:
+        links = evidence_by_record.get((kind, item.get("id")), [])
+        return "".join(
+            f'<p class="profile-more noprint"><a href="certificados.html#cert-{esc(identifier)}">'
+            f'{esc(labels["evidence"] if len(links) == 1 else labels["evidence"] + " " + str(i))}'
+            f'<span class="visually-hidden"> · {esc(tr(item["title"], code))}</span></a></p>'
+            for i, identifier in enumerate(links, 1)
+        )
+
+    catalog_link = (
+        f'\n        <p class="profile-more noprint"><a href="certificados.html">{esc(labels["title"])}</a></p>'
+        if certificates else ""
+    )
+
     def _course_li(c: dict[str, Any]) -> str:
         t_lang = f' lang="{esc(c["lang"])}"' if c.get("lang") else ""
         joiner = ", em colaboração com " if code == "pt-BR" else ", in collaboration with "
@@ -237,7 +258,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         return (
             f'<li class="card"><h3{t_lang}>{esc(tr(c["title"], code))}</h3>'
             f'<p class="profile-affiliation">{provs}</p>'
-            f'<p class="profile-muted">{c["hours"]} h · {esc(ui["course_completion_label"])}: <time datetime="{esc(c["completion_date"])}">{format_date(c["completion_date"], code)}</time></p></li>'
+            f'<p class="profile-muted">{c["hours"]} h · {esc(ui["course_completion_label"])}: <time datetime="{esc(c["completion_date"])}">{format_date(c["completion_date"], code)}</time></p>{evidence("cursos", c)}</li>'
         )
 
     cursos = prof["cursos"]
@@ -253,7 +274,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         lic_cards = f'<div class="card"><p class="profile-muted">{esc(ui["licenses_empty"])}</p></div>'
     else:
         lic_cards = "".join(
-            f'<div class="card"><h3>{esc(tr(lc["title"], code))}</h3><p class="profile-affiliation">{esc(tr(lc["issuer"], code))}</p></div>'
+            f'<div class="card"><h3>{esc(tr(lc["title"], code))}</h3><p class="profile-affiliation">{esc(tr(lc["issuer"], code))}</p>{evidence("licencas", lc)}</div>'
             for lc in prof["licencas"]
         )
 
@@ -278,6 +299,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         f'<article class="card"><h3>{esc(tr(r["title"], code))}</h3>'
         f'<p class="profile-muted"><time datetime="{esc(r["year"])}">{esc(r["year"])}</time> · {esc(tr(r["note"], code))}</p>'
         + (f'<p class="profile-more"><a href="{esc(tr(r["link_href"], code))}">{esc(tr(r["link_label"], code))}<span aria-hidden="true"> →</span></a></p>' if r.get("link_href") else "")
+        + evidence("reconhecimentos", r)
         + "</article>"
         for r in prof["reconhecimentos"]
     )
@@ -288,7 +310,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         for lg in prof["idiomas"]
     )
     cert_cards = "".join(
-        render_lang_cert(cert, code)
+        render_lang_cert(cert, code, evidence("idiomas", cert))
         for lg in prof["idiomas"]
         for cert in lg.get("certificacoes", [])
     )
@@ -305,7 +327,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
       </section>
       <section class="profile-panel" id="{esc(sids["licenses"])}" tabindex="-1">
         <h2 data-icon="award">{esc(titles["licenses"])}</h2>
-        {lic_cards}
+        {lic_cards}{catalog_link}
       </section>
       <section class="profile-panel" id="{esc(sids["projects"])}" tabindex="-1">
         <h2 data-icon="folder-code">{esc(titles["projects"])}</h2>

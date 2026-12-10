@@ -2,9 +2,13 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
+from urllib.parse import urlsplit
 
+from src.content._certificates import certificate_labels, certificate_records
 from src.content._models import (
+    Certificate,
     CompetenciaSFIA,
     Contato,
     ContentBundle,
@@ -60,6 +64,90 @@ def _check_url(
         errors.append(ContentError(path, record_id, f"URL inválida ou esquema não permitido: {url!r}"))
         return None
     return url
+
+
+def _parse_certificates(
+    profile: dict[str, Any], active_codes: list[str], errors: list[ContentError]
+) -> tuple[Certificate, ...]:
+    catalog = profile.get("certificados", [])
+    if not isinstance(catalog, list):
+        errors.append(ContentError("certificados", "<root>", "Esperada uma lista de certificados."))
+        return ()
+    if not catalog:
+        return ()
+    records = certificate_records(profile)
+    certificates: list[Certificate] = []
+    source_dates = {"cursos": "completion_date", "reconhecimentos": "year", "idiomas": "date"}
+    seen: set[str] = set()
+    for index, entry in enumerate(catalog):
+        path = f"certificados[{index}]"
+        if not isinstance(entry, dict):
+            errors.append(ContentError(path, "<root>", "Esperado um registro de certificado."))
+            continue
+        identifier = entry.get("id")
+        if not isinstance(identifier, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", identifier):
+            errors.append(ContentError(f"{path}.id", "<root>", "Use letras minúsculas, números e hífens no ID."))
+            continue
+        previous_errors = len(errors)
+        if identifier in seen:
+            errors.append(ContentError(f"{path}.id", identifier, "ID de certificado duplicado."))
+        seen.add(identifier)
+
+        kind, ref = entry.get("tipo"), entry.get("registro_id")
+        record = records.get(kind, {}).get(ref) if isinstance(kind, str) and isinstance(ref, str) else None
+        if record is None:
+            errors.append(ContentError(f"{path}.registro_id", identifier, "Registro associado não encontrado no tipo informado."))
+        else:
+            start = entry.get("emissao", record.get(source_dates.get(kind, "")))
+            end = entry.get("validade", record.get("expires"))
+            if any(value is not None and not isinstance(value, str) for value in (start, end)):
+                errors.append(ContentError(path, identifier, "Informe as datas como texto no formato ISO."))
+            elif start is not None or end is not None:
+                _build_date_range({"start": start if start is not None else end, "end": end}, path, identifier, errors)
+            _check_localized(record.get("title"), active_codes, f"{path}.registro_id.title", identifier, errors)
+
+        alt = entry.get("alt")
+        if isinstance(alt, dict):
+            _check_localized(alt, active_codes, f"{path}.alt", identifier, errors)
+        else:
+            errors.append(ContentError(f"{path}.alt", identifier, "Informe texto alternativo nos idiomas ativos."))
+        if "emissor" in entry:
+            _check_localized(entry["emissor"], active_codes, f"{path}.emissor", identifier, errors)
+        for dimension in ("largura", "altura"):
+            value = entry.get(dimension)
+            if type(value) is not int or value <= 0:
+                errors.append(ContentError(f"{path}.{dimension}", identifier, "Informe a dimensão positiva da miniatura em pixels."))
+
+        verification = entry.get("verificacao_url")
+        if verification is not None:
+            try:
+                parsed = urlsplit(verification) if isinstance(verification, str) else None
+                valid = parsed and parsed.scheme == "https" and parsed.hostname and parsed.username is None
+            except ValueError:
+                valid = False
+            if not valid:
+                errors.append(ContentError(f"{path}.verificacao_url", identifier, "Informe uma URL HTTPS pública sem credenciais."))
+
+        if record is None or len(errors) != previous_errors:
+            continue
+        issuer = entry.get("emissor") or record.get("issuer") or record.get("issuer_name")
+        if kind == "cursos" and not issuer:
+            issuer = ", ".join(provider["name"] for provider in record["providers"])
+        certificates.append(Certificate(
+            id=identifier,
+            kind=kind,
+            record_id=ref,
+            title=record["title"],
+            lang=record.get("lang"),
+            issuer=issuer,
+            issued=start.strip() if start is not None else None,
+            expires=end.strip() if end is not None else None,
+            alt=alt,
+            width=entry["largura"],
+            height=entry["altura"],
+            verification_url=verification,
+        ))
+    return tuple(certificates)
 
 
 def _parse_locales(raw: Any, errors: list[ContentError]) -> list[LocaleConfig]:
@@ -129,9 +217,13 @@ def parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors:
     locales = _parse_locales(bundle.locales_raw, errors)
     active_codes = [c.code for c in locales if c.active]
 
+    ui_texts = dict(bundle.ui_raw)
     for code in active_codes:
-        if code not in bundle.ui_raw or not isinstance(bundle.ui_raw[code], dict):
+        ui = bundle.ui_raw.get(code)
+        if not isinstance(ui, dict):
             errors.append(ContentError(f"ui/{code}.json", code, f"Arquivo de UI ausente para Variante ativa {code}."))
+        else:
+            ui_texts[code] = {**ui, "certificates": certificate_labels(ui, code, errors)}
 
     prof = bundle.profile_raw
     skills = bundle.skills_raw
@@ -302,6 +394,7 @@ def parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors:
         href = _check_url(item.get("href"), f"contatos[{idx}].href", cid, errors, required=True) or ""
         contatos.append(Contato(cid, item.get("label", ""), href, str(item.get("display", ""))))
 
+    certificates = _parse_certificates(prof, active_codes, errors)
     if errors:
         return ContentErrors(tuple(errors))
 
@@ -324,9 +417,10 @@ def parse_site(bundle: ContentBundle) -> ValidatedSite | ContentErrors:
     return ValidatedSite(
         is_sample=is_sample,
         locales=tuple(locales),
-        ui_texts=bundle.ui_raw,
+        ui_texts=ui_texts,
         profile_raw=prof,
         skills_raw=skills,
         projects_raw=proj_raw,
         perfil=perfil,
+        certificates=certificates,
     )

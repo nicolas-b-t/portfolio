@@ -61,7 +61,7 @@ def render_skill_tag(tag: dict[str, Any]) -> str:
     return f"<li{lang_attr}>{esc(tag['text'])}{note_html}</li>"
 
 
-def render_lang_cert(cert: dict[str, Any], code: str) -> str:
+def render_lang_cert(cert: dict[str, Any], code: str, evidence: str = "") -> str:
     """Renderiza item <li> de certificação de idioma tolerando parceiro e validade opcionais."""
     partner = ""
     if cert.get("partner_name") and cert.get("partner_url"):
@@ -76,7 +76,7 @@ def render_lang_cert(cert: dict[str, Any], code: str) -> str:
         f'<li class="card"><h4>{esc(cert["title"])}{esc(tr(cert["title_suffix"], code))}</h4>'
         f'<p class="profile-affiliation"><a href="{esc(cert["issuer_url"])}" hreflang="en">{esc(cert["issuer_name"])}</a>{partner}</p>'
         f'<p class="profile-affiliation">{esc(cert["score_breakdown"])}</p>'
-        f'<p class="profile-muted"><time datetime="{esc(cert["date"])}">{format_date(cert["date"], code)}</time>{expires}</p></li>'
+        f'<p class="profile-muted"><time datetime="{esc(cert["date"])}">{format_date(cert["date"], code)}</time>{expires}</p>{evidence}</li>'
     )
 
 

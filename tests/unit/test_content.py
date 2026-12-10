@@ -93,6 +93,46 @@ class ParseSiteTests(unittest.TestCase):
         self.assertIn("projetos[0].contribution", paths)
         self.assertGreaterEqual(len(result.issues), 3)
 
+    def test_certificates_reject_broken_references_and_invalid_metadata(self) -> None:
+        bundle = deepcopy(self.real_bundle)
+        first = {
+            "id": "exemplo",
+            "tipo": "cursos",
+            "registro_id": "inexistente",
+            "alt": {"pt-BR": "Comprovante"},
+            "largura": -1,
+            "altura": 480,
+            "verificacao_url": "https://usuario:senha@example.org/verificar",
+        }
+        bundle.profile_raw["certificados"] = [
+            first,
+            {**first, "id": "../privado"},
+            {**first, "registro_id": "curso-1", "validade": "2020-01-01"},
+        ]
+        site = parse_site(bundle)
+        self.assertIsInstance(site, ContentErrors)
+        assert isinstance(site, ContentErrors)
+        paths = {issue.path for issue in site.issues}
+        self.assertTrue({
+            "certificados[0].registro_id", "certificados[0].alt.en-US",
+            "certificados[0].largura", "certificados[0].verificacao_url",
+            "certificados[1].id", "certificados[2].id", "certificados[2]",
+        }.issubset(paths))
+
+    def test_certificate_labels_allow_partial_overrides_and_validate_types(self) -> None:
+        bundle = deepcopy(self.real_bundle)
+        bundle.ui_raw["pt-BR"]["certificates"] = {"title": "Documentos", "groups": {"cursos": "Formação adicional"}}
+        site = parse_site(bundle)
+        assert isinstance(site, ValidatedSite)
+        labels = site.ui_texts["pt-BR"]["certificates"]
+        self.assertEqual(labels["title"], "Documentos")
+        self.assertEqual(labels["groups"]["cursos"], "Formação adicional")
+        self.assertEqual(labels["groups"]["idiomas"], "Idiomas")
+        bundle.ui_raw["pt-BR"]["certificates"]["groups"]["cursos"] = False
+        result = parse_site(bundle)
+        assert isinstance(result, ContentErrors)
+        self.assertIn("ui/pt-BR.json.certificates.groups.cursos", {issue.path for issue in result.issues})
+
     def test_planned_project_allows_missing_contribution(self) -> None:
         bundle = deepcopy(self.real_bundle)
         bundle.projects_raw["projetos"][0]["status"] = "planejado"

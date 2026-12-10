@@ -36,7 +36,7 @@
 
     <section class="wrap" id="componentes">
       <h2>Componentes e dados</h2>
-      <p>As quatro páginas principais são geradas. A página inicial e a página de projetos de cada idioma usam dados de <code>content/</code>. As prévias dos perfis, as páginas de documentação e as outras páginas manuais são editadas em <code>static/</code>.</p>
+      <p>A página inicial, a página de projetos e o <a href="../certificados.html">acervo de certificados</a> de cada idioma são gerados a partir de <code>content/</code>. As prévias dos perfis, as páginas de documentação e as outras páginas manuais são editadas em <code>static/</code>.</p>
       <dl class="project-summary">
         <dt>Interface</dt><dd>O HTML organiza o conteúdo. Em <code>styles.css</code> ficam a estrutura, os estilos de foco e a impressão. Em <code>theme.css</code> ficam as variáveis de cor e fonte. <code>planejamento.css</code> complementa as páginas de planejamento. Links e detalhes que abrem e fecham usam recursos do próprio HTML.</dd>
         <dt>Conteúdo</dt><dd>Use <code>content/profile/</code> para os fatos do perfil e dos projetos, <code>content/ui/</code> para os rótulos e <code>content/locales.json</code> para os idiomas. O Python em <code>src/</code> confere esses dados e gera o HTML. Para praticar, use os exemplos fictícios em <code>content/sample/</code>. Os documentos pessoais ficam na parte privada de <code>intake/</code> e não entram no Git.</dd>

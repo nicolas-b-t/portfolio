@@ -48,6 +48,7 @@ Comece pelo [índice da documentação formal](documentacao-formal/README.md): o
 | Relatos profissionais ainda sem evidência completa | [Relatos em validação](relatos-profissionais-em-validacao.md) | Registro de trabalho |
 | Competências, SFIA e NICE | [Competências](competencias.md) | Explicação |
 | Padrão de HTML e modelos de página | [Padrão de HTML](padrao-html.md), [modelos](modelos/README.md) | Referência |
+| Imagens de certificados | [Cadastro e revisão do acervo](certificados.md) | Como fazer |
 | Currículos | [Edições e arquivo](curriculos/README.md) | Referência |
 | Currículo publicado no site | [CV-NicolasBt-2026-12-02](curriculos/CV-NicolasBt-2026-12-02/README.md) | Edição publicada |
 | Europass, ATS, fontes externas e repertório técnico | [Referências](referencias/README.md) | Referência |

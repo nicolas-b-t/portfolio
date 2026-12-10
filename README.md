@@ -18,7 +18,7 @@ O site publicado usa HTML e CSS, sem JavaScript ou backend; a geração local e 
    | Cores e fontes | `static/assets/css/theme.css`. |
    | Espaçamento, estrutura e estilos de interação | `static/assets/css/styles.css`. |
 
-4. Se alterar os dados das páginas geradas, rode `python -m src.cli build` para atualizar as quatro saídas em `static/`. Rode somente quando quiser gravar as páginas. Para conferir a sincronia sem gravar, use `build --check`.
+4. Se alterar os dados das páginas geradas, rode `python -m src.cli build` para atualizar as seis páginas geradas em `static/`. Rode somente quando quiser gravar as páginas. Para conferir a sincronia sem gravar, use `build --check`.
 5. Execute a mesma sequência de verificação usada na publicação:
 
    ~~~sh
@@ -48,7 +48,7 @@ python -m src.cli serve --sample
 python -m src.cli serve --port 8080 --no-open
 ```
 
-Por padrão, a prévia valida o site e confere as quatro páginas geradas antes de abrir `http://127.0.0.1:8001/pt-BR/index.html`. O endereço começa com `127.0.0.1` porque o servidor só aceita conexões do próprio computador. Veja a URL que o terminal informar se a porta 8001 estiver ocupada. `--sample` mostra dados fictícios sem gravar em `static/`.
+Por padrão, a prévia valida o site e confere as seis páginas geradas antes de abrir `http://127.0.0.1:8001/pt-BR/index.html`. O endereço começa com `127.0.0.1` porque o servidor só aceita conexões do próprio computador. Veja a URL que o terminal informar se a porta 8001 estiver ocupada. `--sample` mostra dados fictícios sem gravar em `static/`.
 As páginas ativas ficam em `/pt-BR/` e `/en/`.
 Cada variante ativa tem currículo e portfólio (`index.html`), projetos e pesquisas (`projetos.html`), galeria, agradecimentos e uma página de recomendações (`recomendacoes.html`).
 O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perfil reúne suas seções em `perfil-experimental/index.html`.

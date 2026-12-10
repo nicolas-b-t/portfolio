@@ -7,8 +7,8 @@ from pathlib import Path
 import sys
 
 from src.audit import audit_static_html
-from src.content import ContentErrors, parse_site
-from src.files import read_content_bundle, read_html_tree, read_text_utf8, write_site
+from src.content import Certificate, ContentErrors, parse_site
+from src.files import check_certificate_assets, read_content_bundle, read_html_tree, read_text_utf8, write_site
 from src.preview import run_preview_server
 from src.render import check_sync, render_site
 
@@ -64,6 +64,15 @@ def _load_theme_css(primary_dir: Path, fallback_dir: Path | None = None) -> str 
     return None
 
 
+def _check_certificate_media(
+    certificates: tuple[Certificate, ...], static_dir: Path, base_dir: Path | None = None
+) -> bool:
+    issues = check_certificate_assets(certificates, static_dir, base_dir)
+    for issue in issues:
+        print(f"[CERT_MEDIA] {issue}", file=sys.stderr)
+    return not issues
+
+
 def _run_validate(args: argparse.Namespace) -> int:
     static_dir = Path(args.static_dir)
     base_dir = Path(args.base_dir) if args.base_dir else None
@@ -87,6 +96,9 @@ def _run_validate(args: argparse.Namespace) -> int:
             for err in parsed.issues:
                 print(f"[CONTENT] {err.path} ({err.record_id}): {err.message}", file=sys.stderr)
             print(f"Falha no conteúdo: {len(parsed.issues)} problema(s).", file=sys.stderr)
+            return 1
+
+        if not _check_certificate_media(parsed.certificates, static_dir, base_dir):
             return 1
 
     print(f"OK: {len(html_files)} páginas HTML e tema visual validados sem erros.")
@@ -123,6 +135,10 @@ def _run_build(args: argparse.Namespace) -> int:
             "Erro: --content-dir customizado ou is_sample=true não pode gravar na pasta protegida 'static'.",
             file=sys.stderr,
         )
+        return 1
+
+    base_dir = DEFAULT_STATIC_DIR if resolved_out != protected else None
+    if not _check_certificate_media(parsed.certificates, out_dir, base_dir):
         return 1
 
     rendered = render_site(parsed)

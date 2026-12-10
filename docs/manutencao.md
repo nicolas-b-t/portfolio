@@ -216,7 +216,7 @@ As seis propostas, os dois perfis experimentais e as duas páginas de planejamen
 Todas as páginas usam `static/assets/css/styles.css`.
 Calcule os caminhos relativos conforme a profundidade de cada página. A página 404 é a exceção: usa caminhos absolutos sob `/portfolio/` para funcionar em URLs aninhadas.
 Preserve fontes do sistema, recursos locais e as imagens WebP/JPEG em `static/media/realfort/`.
-Mantenha as páginas publicadas em HTML e CSS, sem JavaScript, backend, frameworks ou rastreadores. O Python gera as quatro páginas principais antes da publicação.
+Mantenha as páginas publicadas em HTML e CSS, sem JavaScript, backend, frameworks ou rastreadores. O Python gera as páginas principais, de projetos e de certificados em português e inglês antes da publicação.
 
 Convenções de HTML:
 

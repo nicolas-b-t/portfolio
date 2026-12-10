@@ -7,7 +7,7 @@ import os
 from pathlib import Path
 import tempfile
 
-from src.content import ContentBundle
+from src.content import CERTIFICATE_MEDIA_DIR, Certificate, ContentBundle
 
 
 def ensure_within_root(target: Path, allowed_root: Path) -> Path:
@@ -47,6 +47,75 @@ def read_html_tree(root: Path) -> dict[str, str]:
         rel_key = safe_path.relative_to(resolved_root).as_posix()
         html_files[rel_key] = safe_path.read_text(encoding="utf-8")
     return html_files
+
+
+def _has_webp_image(path: Path) -> bool:
+    """Confere o contêiner RIFF e a presença de uma imagem WebP estática."""
+    with path.open("rb") as stream:
+        header = stream.read(12)
+        if header[:4] != b"RIFF" or header[8:12] != b"WEBP":
+            return False
+        end = int.from_bytes(header[4:8], "little") + 8
+        if end != os.fstat(stream.fileno()).st_size:
+            return False
+
+        found_image = False
+        while stream.tell() < end:
+            chunk = stream.read(8)
+            if len(chunk) != 8:
+                return False
+            kind = chunk[:4]
+            size = int.from_bytes(chunk[4:], "little")
+            next_chunk = stream.tell() + size + size % 2
+            if next_chunk > end:
+                return False
+            if kind in (b"VP8 ", b"VP8L"):
+                if found_image:
+                    return False
+                if kind == b"VP8 ":
+                    prefix = stream.read(min(size, 10))
+                    found_image = size > 10 and (prefix[0] & 1) == 0 and prefix[3:6] == b"\x9d\x01\x2a"
+                else:
+                    prefix = stream.read(min(size, 5))
+                    found_image = size > 5 and prefix[0] == 0x2F and prefix[4] >> 5 == 0
+                if not found_image:
+                    return False
+            stream.seek(next_chunk)
+        return found_image
+
+
+def check_certificate_assets(
+    certificates: tuple[Certificate, ...], primary: Path, fallback: Path | None = None
+) -> list[str]:
+    """Exige as imagens cadastradas e rejeita arquivos extras na raiz em validação."""
+    issues: list[str] = []
+    expected = {asset for entry in certificates for asset in (entry.thumbnail, entry.full_image)}
+    for asset in sorted(expected):
+        try:
+            path = ensure_within_root(Path(asset), primary)
+            if not path.is_file() and fallback is not None:
+                path = ensure_within_root(Path(asset), fallback)
+            if not path.is_file():
+                issues.append(f"{asset}: arquivo ausente.")
+            elif not _has_webp_image(path):
+                issues.append(f"{asset}: estrutura WebP inválida ou imagem estática ausente.")
+        except (OSError, ValueError) as exc:
+            issues.append(f"{asset}: {exc}")
+
+    try:
+        root = primary.resolve()
+        media_dir = ensure_within_root(Path(CERTIFICATE_MEDIA_DIR), root)
+        if media_dir.exists() and not media_dir.is_dir():
+            issues.append(f"{CERTIFICATE_MEDIA_DIR}: esperado um diretório.")
+        for path in sorted(media_dir.rglob("*")):
+            if not path.is_symlink() and path.is_dir():
+                continue
+            asset = path.relative_to(root).as_posix()
+            if asset not in expected:
+                issues.append(f"{asset}: arquivo sem certificado cadastrado.")
+    except (OSError, ValueError) as exc:
+        issues.append(f"{CERTIFICATE_MEDIA_DIR}: {exc}")
+    return issues
 
 
 def read_content_bundle(content_dir: Path) -> ContentBundle:

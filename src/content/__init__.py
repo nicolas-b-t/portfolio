@@ -1,6 +1,8 @@
 """Núcleo de domínio e validação de conteúdo do Perfil Profissional."""
 
 from src.content._models import (
+    CERTIFICATE_MEDIA_DIR,
+    Certificate,
     CompetenciaSFIA,
     Contato,
     ContentBundle,
@@ -29,6 +31,8 @@ from src.content._models import (
 from src.content._parse import parse_site
 
 __all__ = [
+    "CERTIFICATE_MEDIA_DIR",
+    "Certificate",
     "CompetenciaSFIA",
     "Contato",
     "ContentBundle",

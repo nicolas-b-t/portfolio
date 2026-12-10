@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import contextlib
+from base64 import b64decode
 import io
+import json
 from pathlib import Path
+from shutil import copytree
 import tempfile
 import unittest
 
@@ -59,6 +62,62 @@ LOW_CONTRAST_THEME_CSS = """@layer theme {
 
 
 class CliTests(unittest.TestCase):
+    def test_certificate_media_blocks_invalid_and_unregistered_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            content = root / "content"
+            out_dir = root / "static"
+            copytree(REPO_ROOT / "content", content)
+            profile_path = content / "profile/profile.json"
+            profile = json.loads(profile_path.read_text(encoding="utf-8"))
+            profile["certificados"] = [
+                {
+                    "id": identifier,
+                    "tipo": "cursos",
+                    "registro_id": record,
+                    "largura": 2,
+                    "altura": 2,
+                    "alt": {"pt-BR": "Exemplo", "en-US": "Sample"},
+                }
+                for identifier, record in (("curso-teste", "curso-1"), ("curso-teste-mini", "curso-2"))
+            ]
+            profile_path.write_text(json.dumps(profile), encoding="utf-8")
+            webp = b64decode("UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoCAAIAAUAmJaQAA3AA/v02aAA=")
+            for entry in profile["certificados"]:
+                directory = out_dir / "media/certificados" / entry["id"]
+                directory.mkdir(parents=True)
+                for filename in ("mini.webp", "ampliada.webp"):
+                    (directory / filename).write_bytes(webp)
+
+            build = ["build", "--content-dir", str(content), "--out-dir", str(out_dir)]
+            validate = ["validate", "--content-dir", str(content), "--static-dir", str(out_dir), "--base-dir", "static"]
+            with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as errors:
+                self.assertEqual(main(build), 0)
+                self.assertEqual(main(validate), 0)
+                self.assertEqual(main([*build, "--check"]), 0)
+                archive = read_html_tree(out_dir)["en/certificados.html"]
+                self.assertIn('src="../media/certificados/curso-teste/mini.webp"', archive)
+                self.assertIn('href="../media/certificados/curso-teste-mini/ampliada.webp"', archive)
+
+                full_image = out_dir / "media/certificados/curso-teste/ampliada.webp"
+                full_image.write_bytes(b"RIFF\x04\x00\x00\x00WEBP")
+                self.assertEqual(main(validate), 1)
+                self.assertEqual(main([*build, "--check"]), 1)
+                self.assertIn("estrutura WebP", errors.getvalue())
+                full_image.write_bytes(webp)
+
+                profile["certificados"].pop()
+                profile_path.write_text(json.dumps(profile), encoding="utf-8")
+                self.assertEqual(main(build), 1)
+                self.assertEqual(main(validate), 1)
+                self.assertIn("curso-teste-mini/mini.webp: arquivo sem certificado", errors.getvalue())
+
+                orphan_dir = out_dir / "media/certificados/curso-teste-mini"
+                for filename in ("mini.webp", "ampliada.webp"):
+                    (orphan_dir / filename).unlink()
+                self.assertEqual(main(build), 0)
+                self.assertEqual(main(validate), 0)
+
     def test_sample_build_requires_out_dir_and_blocks_static(self) -> None:
         buf_err = io.StringIO()
         with contextlib.redirect_stderr(buf_err):
@@ -67,7 +126,7 @@ class CliTests(unittest.TestCase):
         self.assertEqual(code_missing, 1)
         self.assertEqual(code_protected, 1)
 
-    def test_sample_build_renders_four_pages_and_supports_theme_swap(self) -> None:
+    def test_sample_build_renders_six_pages_and_supports_theme_swap(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             out_dir = Path(tmp)
             buf_out = io.StringIO()
@@ -78,10 +137,15 @@ class CliTests(unittest.TestCase):
             generated = read_html_tree(out_dir)
             self.assertEqual(
                 set(generated.keys()),
-                {"pt-BR/index.html", "en/index.html", "pt-BR/projetos.html", "en/projetos.html"},
+                {
+                    "pt-BR/index.html", "en/index.html", "pt-BR/projetos.html",
+                    "en/projetos.html", "pt-BR/certificados.html", "en/certificados.html",
+                },
             )
             self.assertIn("Marina Alves da Silva (Exemplo)", generated["pt-BR/index.html"])
             self.assertIn("Sample Observability Board", generated["en/projetos.html"])
+            self.assertIn("There are no certificate images", generated["en/certificados.html"])
+            self.assertNotIn("certificados.html", generated["en/index.html"])
 
             merged = dict(read_html_tree(STATIC_DIR))
             merged.update(generated)

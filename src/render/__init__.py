@@ -28,12 +28,14 @@ def render_site(site: ValidatedSite, *, include_projects: bool = True) -> dict[s
             continue
         output[f"{locale.dir}/index.html"] = render_index_page(site, locale)
     if include_projects:
+        from src.render._certificates import render_certificates_page
         from src.render._projects import render_projects_page
 
         for locale in site.locales:
             if not locale.active:
                 continue
             output[f"{locale.dir}/projetos.html"] = render_projects_page(site, locale)
+            output[f"{locale.dir}/certificados.html"] = render_certificates_page(site, locale)
     return output
 
 

@@ -1,6 +1,6 @@
 # Arquitetura do portfólio
 
-Para localizar a origem de uma mudança, siga o caminho **dados em `content/` → Python em `src/` → páginas em `static/`**. As quatro páginas principais desse fluxo têm uma origem comum. As outras páginas, incluindo a documentação HTML, são mantidas diretamente em `static/`.
+Para localizar a origem de uma mudança, siga o caminho **dados em `content/` → Python em `src/` → páginas em `static/`**. As páginas principais, de projetos e de certificados em português e inglês têm uma origem comum. As outras páginas, incluindo a documentação HTML, são mantidas diretamente em `static/`.
 
 > DOC-ARQ-01 · versão 2.0 · situação: vigente (ondas 0–3 concluídas) · base: b30404a · revisão: 2026-12-08 · responsável: operador
 

@@ -8,6 +8,7 @@ import re
 from typing import Any
 
 LocalizedText = str | dict[str, str]
+CERTIFICATE_MEDIA_DIR = "media/certificados"
 
 _BCP47_RE = re.compile(r"^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$")
 _DIR_RE = re.compile(r"^[A-Za-z0-9-]+$")
@@ -214,6 +215,30 @@ class Contato:
 
 
 @dataclass(frozen=True)
+class Certificate:
+    id: str
+    kind: str
+    record_id: str
+    title: LocalizedText
+    lang: str | None
+    issuer: LocalizedText | None
+    issued: str | None
+    expires: str | None
+    alt: dict[str, str]
+    width: int
+    height: int
+    verification_url: str | None
+
+    @property
+    def thumbnail(self) -> str:
+        return f"{CERTIFICATE_MEDIA_DIR}/{self.id}/mini.webp"
+
+    @property
+    def full_image(self) -> str:
+        return f"{CERTIFICATE_MEDIA_DIR}/{self.id}/ampliada.webp"
+
+
+@dataclass(frozen=True)
 class Projeto:
     id: str
     status: str
@@ -281,3 +306,4 @@ class ValidatedSite:
     skills_raw: dict[str, Any]
     projects_raw: dict[str, Any]
     perfil: PerfilProfissional
+    certificates: tuple[Certificate, ...] = ()

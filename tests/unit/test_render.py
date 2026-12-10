@@ -59,6 +59,40 @@ class RenderTests(unittest.TestCase):
                 self.assertIn(day, structured)
                 self.assertIn("Aquecedores e Piscinas Mairiporã", structured)
 
+    def test_archive_links_four_types_without_loading_images_on_home(self) -> None:
+        bundle = read_content_bundle(CONTENT_DIR)
+        bundle.profile_raw["licencas"] = [{"id": "nr-exemplo", "title": "NR de exemplo", "issuer": "Emissor fictício"}]
+        records = {
+            "licencas": "nr-exemplo",
+            "cursos": "curso-1",
+            "reconhecimentos": "simbaju-2026",
+            "idiomas": "toeic-2025",
+        }
+        bundle.profile_raw["certificados"] = [
+            {
+                "id": f"prova-{kind}",
+                "tipo": kind,
+                "registro_id": reference,
+                "alt": {"pt-BR": "Cópia fictícia revisada", "en-US": "Reviewed sample copy"},
+                "largura": 480,
+                "altura": 320,
+            }
+            for kind, reference in records.items()
+        ]
+        site = parse_site(bundle)
+        assert isinstance(site, ValidatedSite)
+        output = render_site(site)
+        for locale in ("pt-BR", "en"):
+            profile = output[f"{locale}/index.html"]
+            archive = output[f"{locale}/certificados.html"]
+            for kind in records:
+                self.assertIn(f'certificados.html#cert-prova-{kind}', profile)
+                self.assertIn(f'id="cert-prova-{kind}"', archive)
+                self.assertIn(f'src="../media/certificados/prova-{kind}/mini.webp"', archive)
+                self.assertIn(f'href="../media/certificados/prova-{kind}/ampliada.webp"', archive)
+            self.assertNotIn("media/certificados/", profile)
+            self.assertIn('loading="lazy"', archive)
+
     def test_check_sync_ignores_manual_files_and_flags_drift(self) -> None:
         rendered = render_site(self.site, include_projects=False)
         actual = dict(rendered)

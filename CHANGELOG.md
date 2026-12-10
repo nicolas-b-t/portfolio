@@ -2,6 +2,16 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Segundo lote de certificados e revisão da galeria Realfort
+
+- Adiciona nove comprovantes de cursos à prévia em português e inglês, somando 21 itens no acervo. As cópias revisadas cobrem dados pessoais, assinaturas e códigos de consulta.
+- Revisa as nove fotos da Realfort e oculta placas de veículos, dados de contato e etiquetas de equipamentos em quatro imagens. A revisão abrange as miniaturas e as cópias ampliadas em JPEG e WebP.
+
+## Acervo de certificados
+
+- A prévia local reúne 12 comprovantes revisados em português e inglês, com links das fichas do perfil para as miniaturas e cópias ampliadas. O lote inclui o curso de Scrum do IFRS e cinco cursos do Sebrae, com CPF coberto nas imagens e os QR codes oficiais preservados. Veja o [guia de cadastro e revisão](docs/certificados.md).
+- Separa as imagens por certificado e bloqueia arquivos sem cadastro ou com estrutura WebP inválida. Os rótulos padrão permitem usar arquivos de interface anteriores à inclusão do acervo.
+
 ## Currículos com a experiência na Desktop
 
 - Atualiza os quatro currículos das páginas principais em português e inglês, nos formatos geral e LinkedIn. A [versão 02 de dezembro de 2026](docs/curriculos/CV-NicolasBt-2026-12-02/README.md) incorpora a Desktop com início em 07/12/2026 e preserva os links diretos da edição anterior.
