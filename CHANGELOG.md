@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Sincronização da documentação do portfólio
+
+- Atualiza o inventário técnico, os requisitos, a edição de currículo vigente e o fluxo de publicação. As páginas de documentação registram a entrega do acervo e a revisão das fotos Realfort e indicam os ensaios ainda em aberto.
+
 ## Segundo lote de certificados e revisão da galeria Realfort
 
 - Adiciona nove comprovantes de cursos à prévia em português e inglês, somando 21 itens no acervo. As cópias revisadas cobrem dados pessoais, assinaturas e códigos de consulta.

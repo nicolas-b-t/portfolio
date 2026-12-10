@@ -58,7 +58,7 @@ flowchart LR
 2. Para páginas geradas, edite `content/` e rode `python3 -m src.cli build`. Para uma página manual, altere o HTML em `static/`.
 3. Rode os comandos da [primeira alteração](../../README.md#primeira-alteração) e teste na prévia.
 4. Registre a mudança no histórico e nos requisitos afetados. Use uma mensagem de commit que descreva o resultado.
-5. Depois da autorização de publicação, confira a execução de `verify` no GitHub Actions e abra a página publicada.
+5. Após o push em `main`, acompanhe os jobs `verify`, `build` e `deploy` no GitHub Actions. Confira a página publicada no GitHub Pages e os links afetados.
 
 ## 5. PRC-02 Edição de currículo
 
@@ -152,7 +152,7 @@ Recuperação: publicar a partir de um commit conhecido e conferir as páginas.
 | CI bloqueante ativo (`job verify`) | [PR-10](../../static/pt-BR/documentacao/pendencias.html#verificacoes-automatizadas); `.github/workflows/pages.yml` |
 | Sem SLA nem monitoramento contínuo | `docs/manutencao.md#serviço` |
 | Página 404 e `CHANGELOG` desde 02/11/2026 | `docs/requisitos.md#10-verificação-e-limites` |
-| Edição publicada e manifesto | `docs/curriculos/CV-NicolasBt-2026-12-01/README.md`; `docs/curriculos/CV-NicolasBt-2026-12-01/manifesto.json` |
+| Edição publicada e manifesto | [Edição 2026-12-02](../curriculos/CV-NicolasBt-2026-12-02/README.md) e [manifesto](../curriculos/CV-NicolasBt-2026-12-02/manifesto.json) |
 | Última entrada do histórico | `CHANGELOG.md` |
 
 ## 12. Referências

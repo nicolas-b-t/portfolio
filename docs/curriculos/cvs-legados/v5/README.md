@@ -2,7 +2,7 @@
 
 A edição V5 é uma referência para comparar mudanças de conteúdo e de formato. Consulte o [índice dos currículos](../../README.md) para localizar a edição atual.
 
-A V5 serviu de base para a edição [01 de novembro](../../CV-NicolasBt-2026-11-01/README.md), seguida pelas edições [02](../../CV-NicolasBt-2026-11-02/README.md), [03](../../CV-NicolasBt-2026-11-03/README.md) e [04](../../CV-NicolasBt-2026-11-04/README.md). A edição usada nas páginas principais é a [01 de dezembro](../../CV-NicolasBt-2026-12-01/README.md).
+A V5 serviu de base para a edição [01 de novembro](../../CV-NicolasBt-2026-11-01/README.md), seguida pelas edições [02](../../CV-NicolasBt-2026-11-02/README.md), [03](../../CV-NicolasBt-2026-11-03/README.md) e [04](../../CV-NicolasBt-2026-11-04/README.md). A edição usada nas páginas principais é a [versão 02 de dezembro de 2026](../../CV-NicolasBt-2026-12-02/README.md). A [versão 01 de dezembro](../../CV-NicolasBt-2026-12-01/README.md) continua disponível por link direto.
 
 ## Revisão de 23 de novembro de 2026
 

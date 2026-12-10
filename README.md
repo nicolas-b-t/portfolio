@@ -50,7 +50,7 @@ python -m src.cli serve --port 8080 --no-open
 
 Por padrão, a prévia valida o site e confere as seis páginas geradas antes de abrir `http://127.0.0.1:8001/pt-BR/index.html`. O endereço começa com `127.0.0.1` porque o servidor só aceita conexões do próprio computador. Veja a URL que o terminal informar se a porta 8001 estiver ocupada. `--sample` mostra dados fictícios sem gravar em `static/`.
 As páginas ativas ficam em `/pt-BR/` e `/en/`.
-Cada variante ativa tem currículo e portfólio (`index.html`), projetos e pesquisas (`projetos.html`), galeria, agradecimentos e uma página de recomendações (`recomendacoes.html`).
+Cada variante ativa oferece o perfil e seus downloads de currículo, projetos e pesquisas, galeria de trabalho, agradecimentos, recomendações e o acervo de certificados. A página principal oferece os PDFs geral e em padrão LinkedIn da [edição 2026-12-02](docs/curriculos/CV-NicolasBt-2026-12-02/README.md) no idioma escolhido. As fichas com comprovante levam ao acervo.
 O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perfil reúne suas seções em `perfil-experimental/index.html`.
 As pastas `/pt-PT/`, `/es-419/` e `/es-ES/` redirecionam para `/wip.html` até a conclusão da base e da tradução.
 Use `--port` para informar outra porta inicial se necessário. Encerre o servidor com `Ctrl+C`.
@@ -87,7 +87,7 @@ Depois do push, confira a página publicada, a troca de idioma e uma URL inexist
 
 Use pt-BR como base factual e sincronize o conteúdo comum nas variantes ativas.
 Todas as páginas compartilham `static/assets/css/styles.css` (estrutura em `@layer`) e `static/assets/css/theme.css` (`@layer theme` para personalização visual), com `planejamento.css` como folha complementar nas páginas de Pendências e Roadmap em `static/pt-BR/documentacao/`.
-A documentação e os currículos em `docs/` acompanham o repositório, fora do site publicado.
+Os guias técnicos e as edições de currículo em `docs/` acompanham o repositório. As páginas de documentação que podem ser abertas no site estão na [gestão do portfólio](static/pt-BR/portfolio-experimental.html#documentacao) e os PDFs distribuídos pelo site ficam em `static/assets/curriculos/`.
 A base técnica foi arquivada fora do projeto; o catálogo fica em `docs/referencias/repertorio-tecnico-site/`. Os dados privados ficam em `dados-pessoais/`, `intake/documentos/*`, `intake/preferencias-visuais.md` e `intake/relatorio-extracao-local.md`, ignorados pelo Git.
 
 O acervo anterior foi preservado fora da árvore ativa.

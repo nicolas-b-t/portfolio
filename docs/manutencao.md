@@ -13,7 +13,7 @@ O registro histórico está em [Histórico](historico/historico.md).
 Use português do Brasil como base dos fatos comuns. Para as páginas principais, edite os dados em `content/` e regenere com `python -m src.cli build`. O HTML gerado em `static/` serve para conferir o resultado. Nas prévias e páginas de documentação, edite o HTML em `static/` diretamente.
 Estado atual: somente `pt-BR` e `en` são publicados. As pastas `pt-PT`, `es-419` e `es-ES` redirecionam para `static/wip.html` até a conclusão da base e da tradução.
 Quando a base pt-BR estiver concluída, atualize as traduções e reative os links de idioma.
-Cada variante ativa mantém `index.html`, `galeria.html`, `rede.html`, `recomendacoes.html` e `projetos.html`.
+Cada variante ativa mantém `index.html`, `galeria.html`, `rede.html`, `recomendacoes.html`, `projetos.html` e `certificados.html`.
 As homes de `pt-BR` e `en` adotam a estrutura do perfil experimental, com barra de acesso rápido e detalhes que se abrem na própria página.
 Use inglês norte-americano em `en/`, com `lang` e `hreflang` definidos como `en-US`.
 Em `es-419`, preserve a redação para o público sul-americano quando a variante for reativada.
@@ -198,6 +198,12 @@ Ao gerar uma nova edição, confira o conteúdo, a extração textual, as margen
 Na edição 2026-11-04, o modelo com barra lateral usa o identificador `padrao-linkedin`. As cópias com o nome anterior em `static/assets/curriculos/` atendem aos links diretos já divulgados. Confira no manifesto se ambas apontam para o mesmo PDF.
 Atualize o manifesto da edição e mantenha somente os arquivos necessários.
 Os DOCX V3 estão na [pasta de currículos no Drive](https://drive.google.com/drive/folders/1v7H0YOlGlE_R9osngevcE5LquYOzcIDI). Os rascunhos DOCX do V4 ficam em `docs/curriculos/cvs-legados/v4/`, versionados com o PDF e o manifesto.
+
+## Acervo e galeria de trabalho
+
+Para adicionar ou revisar um comprovante, siga o [guia do acervo](certificados.md). O perfil aponta para o item no mesmo idioma, e as duas páginas usam as mesmas cópias públicas em WebP.
+
+A galeria Realfort usa miniaturas e imagens ampliadas em JPEG e WebP. Ao ocultar um dado, aplique a mesma máscara às quatro variantes da foto, mantenha uma cópia original em área privada e confira o resultado em português e inglês. Veja a [revisão publicada da galeria](../static/pt-BR/documentacao/evolucao.html#galeria-realfort).
 
 ## HTML, CSS e publicação
 
