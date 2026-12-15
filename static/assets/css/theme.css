@@ -31,4 +31,47 @@
       --panel: #18181f;
     }
   }
+
+  /* Perfis experimentais e amostra do estudo 07 no laboratório. */
+  @media screen {
+    .profile-editorial,
+    .lab-editorial {
+      --bg: #faf8f2;
+      --ink: #172f32;
+      --muted: #465e60;
+      --accent: #00675e;
+      --button-text: #ffffff;
+      --panel: #ffffff;
+      --rule: #c6d1cb;
+      --emphasis: #a34227;
+      --pt-hero-panel: var(--bg);
+      --pt-secondary-ink: var(--muted);
+      --pt-label-panel: #deeee7;
+      --pt-label-ink: #124d47;
+      --note-panel: #123d40;
+      --note-ink: #f9faf2;
+      --note-quote: #b9ecd6;
+      --font-display: Georgia, "Times New Roman", serif;
+      --line: 2px;
+      --shadow: none;
+      --shadow-sm: none;
+    }
+  }
+
+  @media screen and (prefers-color-scheme: dark) {
+    .profile-editorial,
+    .lab-editorial {
+      --bg: #101e21;
+      --ink: #f5f3e9;
+      --muted: #bacbc7;
+      --accent: #83e1cb;
+      --button-text: #102d2a;
+      --panel: #172a2e;
+      --rule: #3a5356;
+      --emphasis: #ffad8a;
+      --pt-label-panel: #21433f;
+      --pt-label-ink: #c6f4e4;
+      --note-panel: #1b494a;
+    }
+  }
 }

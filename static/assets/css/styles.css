@@ -2634,6 +2634,72 @@
       text-underline-offset: 0.22em;
     }
   }
+  @media screen {
+    .lab-editorial {
+      grid-column: 1 / -1;
+      scroll-margin-block-start: 1.5rem;
+      border-color: var(--rule);
+    }
+    .lab-page .lab-swatch-editorial {
+      background: var(--bg);
+      color: var(--ink);
+      border: 0;
+    }
+    .lab-swatch-editorial .lab-swatch-number {
+      color: var(--emphasis);
+      font: 700 0.8125rem/1.5 var(--font-sans);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .lab-swatch-editorial .lab-swatch-name {
+      margin-block: auto;
+      padding-block: 1.5rem;
+      font: 400 clamp(2.15rem, 5.5vw, 4.75rem)/1.05 var(--font-display);
+      letter-spacing: -0.035em;
+    }
+    .lab-swatch-editorial em {
+      display: block;
+      color: var(--accent);
+    }
+    .lab-swatch-editorial .lab-swatch-line {
+      margin: 0;
+      border-color: var(--rule);
+    }
+    .lab-editorial > * {
+      padding: clamp(1.25rem, 3vw, 3rem);
+    }
+    .lab-editorial .lab-option-text {
+      background: var(--note-panel);
+      color: var(--note-ink);
+    }
+    .lab-editorial h2 {
+      margin: 0;
+      color: var(--note-quote);
+      font: 400 clamp(1.75rem, 3vw, 2.5rem)/1.15 var(--font-display);
+    }
+    .lab-editorial .lab-option-text > p {
+      font-size: 1rem;
+      margin-block: 0.85rem 0;
+    }
+    .lab-editorial .lab-open {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 1.5rem;
+      margin-top: 1.5rem;
+      border-color: var(--note-quote);
+      padding-block: 0.75rem 0;
+      font-size: 0.9375rem;
+    }
+    .lab-editorial .lab-open a:is(:hover, :focus-visible) {
+      color: var(--note-quote);
+      outline-color: currentColor;
+    }
+  }
+  @media screen and (min-width: 48rem) {
+    .lab-editorial {
+      grid-template: auto / 1.1fr 1fr;
+    }
+  }
   .lab-page a.lab-swatch-minimalista {
     background: #f0f1e9;
     color: #303b2a;
@@ -3498,6 +3564,383 @@
   @media screen and (max-width: 35rem) {
     .profile-preview .profile-panel {
       padding-inline: 0;
+    }
+  }
+
+  /* Perfil editorial: apenas as prévias manuais, em tela. */
+  @media screen {
+    .profile-editorial {
+      --profile-width: min(100% - 2rem, 70rem);
+      --profile-space: clamp(1.5rem, 4vw, 3rem);
+    }
+
+    .profile-editorial :is(.wrap, .profile-frame) {
+      width: var(--profile-width);
+      max-width: none;
+      padding-inline: 0;
+    }
+
+    .profile-editorial :is(.profile-header, .section-shortcuts, .profile-footer) {
+      border-color: var(--rule);
+      border-width: 1px;
+    }
+
+    .profile-editorial :is(.brand, .lang-switch, .section-shortcuts a, .btn, .panel-door, .panel-chips a) {
+      font-family: var(--font-sans);
+      text-transform: none;
+      letter-spacing: normal;
+    }
+
+    .profile-editorial .brand::before {
+      content: "←";
+      margin-inline-end: 0.5em;
+      color: var(--accent);
+    }
+
+    .profile-editorial .profile-lab-link {
+      color: var(--accent);
+      font-size: 0.875rem;
+      padding-block: 0.4rem;
+    }
+
+    .profile-editorial .lang-switch a {
+      border: 0;
+      padding-inline: 0;
+      text-decoration: underline;
+    }
+
+    .profile-editorial .section-shortcuts-track {
+      width: var(--profile-width);
+      padding-inline: 0;
+      justify-content: space-between;
+    }
+
+    .profile-editorial .section-shortcuts-track > a {
+      background: transparent;
+      border: 0;
+      min-block-size: 2.25rem;
+      padding-inline: 0.4rem;
+      font-size: 0.875rem;
+    }
+
+    .profile-editorial .profile-opening {
+      gap: var(--profile-space);
+      align-items: center;
+    }
+
+    body.profile-editorial main > .profile-overview-panel {
+      margin-block: 0;
+      padding: var(--profile-space) 0;
+      border: 0;
+    }
+
+    .profile-editorial .hero.panel .kicker,
+    .profile-editorial .panel-label {
+      color: var(--emphasis);
+      background: transparent;
+      padding: 0;
+      border: 0;
+      font: 700 0.8125rem/1.5 var(--font-sans);
+      letter-spacing: 0.1em;
+    }
+
+    .profile-editorial .kicker::before {
+      content: "";
+      display: inline-block;
+      inline-size: 2.5rem;
+      margin-inline-end: 0.8rem;
+      border-block-start: 2px solid currentColor;
+      vertical-align: middle;
+    }
+
+    .profile-editorial .hero.panel h1 {
+      font: 400 clamp(2.625rem, 6.2vw, 4.75rem)/1.05 var(--font-display);
+      margin-block-end: 1.25rem;
+      text-wrap: balance;
+    }
+
+    .profile-editorial h1 span {
+      display: block;
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .profile-editorial .hero.panel .lead {
+      font-size: clamp(1.0625rem, 1.5vw, 1.25rem);
+      max-inline-size: 52ch;
+      text-wrap: pretty;
+    }
+
+    .profile-editorial .panel-now {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    body.profile-editorial .profile-overview-panel .profile-opening-actions {
+      margin-block-start: 1.5rem;
+      gap: 0.75rem;
+    }
+
+    .profile-editorial .hero.panel .btn {
+      padding: 0.65rem 1rem;
+      font-size: 0.9375rem;
+      font-weight: 650;
+      border: 1px solid var(--accent);
+      border-radius: 0.3rem;
+      transform: none;
+      box-shadow: none;
+    }
+
+    .profile-editorial .hero .btn.ghost {
+      color: var(--accent);
+      background: transparent;
+    }
+
+    .profile-editorial .cv-download-options {
+      border: 1px solid var(--rule);
+    }
+
+    .profile-editorial .card.profile-ai-notice {
+      align-self: stretch;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: clamp(1.25rem, 3vw, 2.25rem);
+      border: 0;
+      background: var(--note-panel);
+      color: var(--note-ink);
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+
+    .profile-editorial .profile-ai-notice h2 {
+      font: 650 1rem/1.4 var(--font-sans);
+      text-transform: none;
+      letter-spacing: normal;
+      margin-block-end: 1rem;
+    }
+
+    .profile-editorial .profile-ai-notice blockquote {
+      margin-block-start: 0.875rem;
+      padding: 1rem 0 0;
+      border: 0;
+      border-block-start: 1px solid currentColor;
+      font: italic clamp(1.2rem, 1.7vw, 1.45rem)/1.4 var(--font-display);
+      color: var(--note-quote);
+      text-wrap: pretty;
+    }
+
+    .profile-editorial .panel-nav {
+      margin: 0;
+    }
+
+    .profile-editorial .panel-doors {
+      gap: 1.25rem;
+    }
+
+    .profile-editorial .panel-door {
+      position: relative;
+      display: grid;
+      grid-template-columns: auto minmax(0, 1fr);
+      align-content: start;
+      align-items: center;
+      gap: 0.25rem 0.75rem;
+      padding: 1rem 0;
+      border: 0;
+      border-block-start: 2px solid var(--accent);
+      background: transparent;
+      box-shadow: none;
+      transform: none;
+      font-size: 1.0625rem;
+    }
+
+    .profile-editorial .panel-door::before {
+      margin: 0;
+      color: var(--accent);
+    }
+
+    .profile-editorial .panel-door-note {
+      grid-column: 2;
+      font-size: 0.9375rem;
+      color: var(--muted);
+    }
+
+    .profile-editorial .panel-label {
+      margin-block: 1rem 0.625rem;
+    }
+
+    .profile-editorial :is(.panel-chips a, .skill-list li, .profile-expand-list > summary) {
+      padding: 0.375rem 0.625rem;
+      border: 1px solid var(--rule);
+      border-radius: 0.3rem;
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+    }
+
+    .profile-editorial :is(.panel-projects, .profile-panel) {
+      border-block-start: 1px solid var(--rule);
+      padding: var(--profile-space) 0;
+    }
+
+    .profile-editorial .panel-projects {
+      margin-block-start: var(--profile-space);
+      padding-block-end: 0;
+    }
+
+    body.profile-editorial :is(.panel-projects, .profile-panel) > h2 {
+      display: flex;
+      align-items: center;
+      margin-block-end: 1.5rem;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      text-transform: none;
+      font: 400 clamp(1.75rem, 3.2vw, 2.5rem)/1.2 var(--font-display);
+    }
+
+    .profile-editorial h2[data-icon]::before {
+      flex: none;
+      font-size: 0.65em;
+      margin-inline-end: 0.7em;
+      color: var(--emphasis);
+    }
+
+    .profile-editorial .card {
+      border: 1px solid var(--rule);
+      padding: clamp(1rem, 2vw, 1.5rem);
+    }
+
+    body.profile-editorial .profile-panel h3,
+    body.profile-editorial .panel-projects .card h3 {
+      font: 650 1.125rem/1.4 var(--font-sans);
+      letter-spacing: normal;
+      margin-block-end: 0.5rem;
+    }
+
+    .profile-editorial .panel-projects .card p {
+      font-size: 1rem;
+    }
+
+    body.profile-editorial :is(.profile-panel, .panel-projects) .card .meta {
+      font: 600 0.875rem/1.5 var(--font-sans);
+      text-transform: none;
+      letter-spacing: normal;
+      padding: 0;
+      margin-block-end: 0.5rem;
+      border: 0;
+      background: transparent;
+      color: var(--accent);
+    }
+
+    .profile-editorial .profile-panel .profile-affiliation {
+      color: var(--accent);
+    }
+
+    .profile-editorial :focus-visible {
+      outline: 2px solid var(--accent);
+    }
+
+    .profile-editorial :is(main, section)[tabindex]:focus-visible {
+      outline-offset: -2px;
+    }
+
+    /* O estado acompanha o details nativo mesmo sem transições. */
+    .profile-editorial :is(.profile-activities, .profile-expand-list, .profile-disclosure) > summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75em;
+      list-style: none;
+    }
+
+    .profile-editorial :is(.profile-activities, .profile-expand-list, .profile-disclosure) > summary::-webkit-details-marker {
+      display: none;
+    }
+
+    body.profile-editorial .profile-disclosure > summary :is(h3, h4) {
+      margin: 0;
+    }
+
+    .profile-editorial :is(.cv-download, .profile-activities, .profile-expand-list, .profile-disclosure) > summary::after {
+      content: "";
+      flex: none;
+      inline-size: 0.55em;
+      block-size: 0.55em;
+      margin-inline-end: 0.2em;
+      border: solid currentColor;
+      border-width: 0 2px 2px 0;
+      transform: rotate(-45deg);
+    }
+
+    .profile-editorial :is(.cv-download, .profile-activities, .profile-expand-list, .profile-disclosure)[open] > summary::after {
+      transform: rotate(45deg);
+    }
+
+    .profile-editorial .panel-door::after {
+      content: "";
+      position: absolute;
+      inset: -2px 0 auto;
+      border-block-start: 2px solid var(--emphasis);
+      transform-origin: left;
+      transform: scaleX(0);
+      pointer-events: none;
+    }
+
+    .profile-editorial .panel-door:focus-visible::after {
+      transform: scaleX(1);
+    }
+
+    .profile-editorial .hero.panel .btn:active {
+      text-decoration: underline;
+    }
+  }
+
+  @media screen and (prefers-reduced-motion: no-preference) {
+    @keyframes editorial-rule {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+
+    .profile-editorial .kicker::before {
+      transform-origin: left;
+      animation: editorial-rule 300ms ease-out;
+    }
+
+    .profile-editorial .panel-door::after,
+    .profile-editorial .hero.panel .btn,
+    .profile-editorial :is(.cv-download, .profile-activities, .profile-expand-list, .profile-disclosure) > summary::after {
+      transition: transform 150ms ease-out;
+    }
+
+    .profile-editorial .hero.panel .btn:active {
+      transform: scale(0.96);
+    }
+  }
+
+  @media screen and (hover: hover) {
+    .profile-editorial .panel-door:hover::after {
+      transform: scaleX(1);
+    }
+
+    .profile-editorial .panel-door:hover .panel-door-title,
+    .profile-editorial .section-shortcuts a:hover {
+      text-decoration: underline;
+    }
+
+    .profile-editorial .hero .btn.ghost:hover {
+      background: var(--pt-label-panel);
+    }
+
+    .profile-editorial .cv-download > summary:hover {
+      background: var(--ink);
+    }
+  }
+
+  @media screen and (max-width: 40rem) {
+    .profile-editorial .panel-doors {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
     }
   }
 }

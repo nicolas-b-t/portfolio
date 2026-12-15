@@ -2,6 +2,19 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Movimento no perfil experimental · 2026-12-15
+
+- No estudo 07, o traço da abertura aparece em 300 ms. Os atalhos do painel respondem ao foco e ao ponteiro, os botões da abertura respondem ao pressionar e as setas giram ao abrir ou fechar os controles. As transições duram 150 ms.
+- Os dois perfis mantêm os controles nativos e mostram o conteúdo imediatamente. Com movimento reduzido, os indicadores mudam de estado sem animação. A impressão permanece estática.
+- Na prévia em Chromium, a verificação cobriu teclado e árvore de acessibilidade em português e inglês, nos temas claro e escuro, com movimento padrão e reduzido a 320, 768 e 1280 px. O ensaio de toque simulado com cores forçadas a 320 px levou a um ajuste de espaço nas setas. Não houve teste com leitor de tela ou medição de desempenho em celular físico.
+
+## Estudo editorial do perfil experimental · 2026-12-15
+
+- Os perfis experimentais em [português](static/pt-BR/perfil-experimental/index.html) e [inglês](static/en/perfil-experimental/index.html) usam títulos em serifa, texto em fonte do sistema e uma paleta de verde-petróleo e terracota com versões clara e escura.
+- Na abertura, o acesso ao currículo precede o link da rede. O aviso sobre IA ocupa a coluna lateral em telas largas e vem após os atalhos em telas estreitas.
+- O [Laboratório de identidades visuais](static/pt-BR/estudos-visuais.html#editorial) destaca o estudo 07 e abre os dois perfis. Os seis estudos originais agora incluem Editorial na comparação.
+- Na prévia local em Chromium, o laboratório, os seis estudos originais e os dois perfis ficaram sem rolagem horizontal da página em 320, 390, 768, 1024, 1280 e 1440 px nos dois temas. O contraste mínimo medido nos textos da amostra editorial foi de 5,87:1. A verificação incluiu os links de ida e volta e a geração do PDF do laboratório. Não houve ensaio com leitor de tela ou celular físico nesta rodada.
+
 ## Experiência profissional · 2026-12-15
 
 - As seis experiências trazem descrições revisadas e seis competências por função em português e inglês. As fichas e os resumos estruturados das páginas principais, os perfis experimentais e a lista de consulta em português acompanham a revisão.

@@ -209,13 +209,17 @@ A galeria Realfort usa miniaturas e imagens ampliadas em JPEG e WebP. Ao ocultar
 
 ### Série experimental de apresentação
 
-O menu `pt-BR/experimentais.html` liga ao índice `estudos-visuais.html` e às seis propostas `estudo-*.html` (decisão 0022). A série está em avaliação apenas em português. Mantenha `noindex`, os links de comparação, os downloads existentes e o retorno à versão atual.
+O menu `pt-BR/experimentais.html` leva ao [Laboratório de identidades visuais](../static/pt-BR/estudos-visuais.html). Os estudos 01 a 06 usam as páginas `estudo-*.html` em português (decisão 0022). O estudo 07 abre diretamente `perfil-experimental/index.html` em português ou inglês. Mantenha `noindex`, os links de comparação, os downloads existentes e o retorno à versão atual.
 
-As páginas usam o mesmo `styles.css`, com regras restritas a `.lab-page` e classes `lab-*`. Não aplique seus estilos às homes oficiais. Ao atualizar experiência, competências, projetos ou PDFs da base, confira as seis cópias experimentais. As competências preservam as três categorias e todas as subcategorias; cada categoria usa um `details` nativo. A formação é um resumo com acesso à fonte completa. SFIA e NICE remetem à página oficial.
+Em `theme.css`, a amostra `.lab-editorial` compartilha as cores e a tipografia com os dois perfis `.profile-editorial`. Em `styles.css`, mantenha a composição da amostra restrita ao laboratório. Confira os links dos dois idiomas, a volta a `estudos-visuais.html#editorial` e a sequência Construtivismo → Editorial → Minimalismo.
+
+Os efeitos do estudo 07 ficam em `.profile-editorial`, sob `@media screen and (prefers-reduced-motion: no-preference)`. Confira a abertura, os atalhos do painel e os controles de currículo, atividades, listas e competências. Com movimento reduzido, o foco continua visível e as setas acompanham o estado de `details` imediatamente. Teste a alternância com Enter e Espaço e o acesso aos dois PDFs com Tab.
+
+Os seis estudos originais usam `styles.css`, com regras restritas a `.lab-page` e classes `lab-*`. Não aplique seus estilos às homes oficiais. Ao atualizar experiência, competências, projetos ou PDFs da base, confira as seis cópias experimentais. As competências preservam as três categorias e todas as subcategorias. Cada categoria usa um `details` nativo. A formação é um resumo com acesso à fonte completa. SFIA e NICE remetem à página oficial.
 
 Confira teclado, temas, reflow, impressão com detalhes abertos e fechados e links relativos antes de publicar. A adoção de uma proposta como principal depende de novo pedido do responsável. A validação de 27/11/2026 está registrada na decisão 0022.
 
-As seis propostas, os dois perfis experimentais e as duas páginas de planejamento têm uma barra que acompanha a rolagem. Em tela estreita, os atalhos ficam em uma linha com rolagem horizontal e rótulos completos. Em cada perfil experimental, o atalho marcado segue o fragmento da URL, como `#experiencia`. Rolar a página à mão não troca a marca. Ao alterar a barra, teste Tab, Shift+Tab, as setas, links diretos e o botão Voltar. O título de destino deve aparecer abaixo da barra.
+Os seis estudos originais, os dois perfis experimentais e as duas páginas de planejamento têm uma barra que acompanha a rolagem. Em tela estreita, os atalhos ficam em uma linha com rolagem horizontal e rótulos completos. Em cada perfil experimental, o atalho marcado segue o fragmento da URL, como `#experiencia`. Rolar a página à mão não troca a marca. Ao alterar a barra, teste Tab, Shift+Tab, as setas, links diretos e o botão Voltar. O título de destino deve aparecer abaixo da barra.
 
 ### Regras comuns
 
