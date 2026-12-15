@@ -55,6 +55,14 @@ O rodapé dá acesso ao perfil experimental nas duas variantes ativas. Cada perf
 As pastas `/pt-PT/`, `/es-419/` e `/es-ES/` redirecionam para `/wip.html` até a conclusão da base e da tradução.
 Use `--port` para informar outra porta inicial se necessário. Encerre o servidor com `Ctrl+C`.
 
+## Painel privado do emprego
+
+Neste computador, abra **Abrir-Painel-Emprego.bat** na Área de Trabalho. O atalho abre a ficha privada para consulta offline em `.privado/emprego.html`, no projeto `painel-pessoal-privado`. Se mover esse projeto, atualize no lançador o caminho indicado por `PAGINA`.
+
+Para fazer backup da ficha, guarde uma cópia privada da pasta `.privado/` inteira, incluindo os arquivos de consulta. Para restaurá-la, coloque a pasta de volta na raiz do projeto `painel-pessoal-privado`. A pasta é ignorada pelo Git nesse projeto.
+
+Este repositório também tem um protótipo separado em `painel-emprego-local/index.html`, com exemplos fictícios e PDFs de consulta em `painel-emprego-local/referencias/`. Para editar os exemplos, abra o HTML em um editor de texto, registre a fonte, a data da conferência e as pendências, e atualize o resumo no início da página. Para guardar o protótipo, copie sua pasta inteira. Ao restaurá-la, coloque-a na raiz do portfólio para que o HTML encontre o tema e os ícones compartilhados. A pasta fica fora de `static/` e é ignorada pelo Git.
+
 ## Estrutura
 
 ```text

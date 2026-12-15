@@ -296,11 +296,12 @@ def audit_static_html(
 
     issues: list[AuditIssue] = []
     known_paths = set(html_files.keys())
-    for required in REQUIRED_ENTRYPOINTS:
-        if required not in known_paths:
-            issues.append(
-                AuditIssue(required, "MISSING_ENTRYPOINT", f"Ponto de entrada obrigatório ausente: {required}.")
-            )
+    required_paths = set(REQUIRED_ENTRYPOINTS)
+    required_paths.update(path for path in wip_redirect_paths if path.endswith("/index.html"))
+    for required in sorted(required_paths - known_paths):
+        issues.append(
+            AuditIssue(required, "MISSING_ENTRYPOINT", f"Ponto de entrada obrigatório ausente: {required}.")
+        )
 
     for path in sorted(known_paths):
         issues.extend(_audit_single_page(

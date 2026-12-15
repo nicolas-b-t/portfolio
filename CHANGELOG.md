@@ -2,6 +2,15 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Painel administrativo e entradas das variantes suspensas
+
+- O painel administrativo pode ser aberto pelo índice da documentação e usa a folha de estilos incluída no repositório.
+- O build oficial informa o caminho quando falta a página inicial de uma variante suspensa.
+
+## Painel experimental do emprego · 2026-12-10
+
+- O atalho do Windows abre a ficha privada no projeto `painel-pessoal-privado`. O [guia de acesso, edição e backup](README.md#painel-privado-do-emprego) também descreve o protótipo fictício mantido localmente no portfólio.
+
 ## Validação do perfil e das Variantes suspensas
 
 - A validação informa a Variante quando falta o rótulo de Experiência em andamento ou quando um atalho da página inicial aponta para uma seção sem destino.

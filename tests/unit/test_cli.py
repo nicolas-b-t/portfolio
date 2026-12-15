@@ -91,6 +91,14 @@ class CliTests(unittest.TestCase):
                 for page in english_pages:
                     self.assertIn(f"[SUSPENDED_VARIANT_PAGE] en/{page}", errors.getvalue())
 
+                suspended_home = static / "pt-PT/index.html"
+                suspended_home.unlink()
+                errors = io.StringIO()
+                with contextlib.redirect_stderr(errors):
+                    self.assertEqual(main(command), 1)
+                self.assertIn("[MISSING_ENTRYPOINT] pt-PT/index.html", errors.getvalue())
+                suspended_home.write_text(redirect, encoding="utf-8")
+
                 (static / "en/index.html").write_text(redirect.replace("noindex", "x-noindex"), encoding="utf-8")
                 (static / "en/projetos.html").write_text(
                     redirect.replace("../wip.html", "../pt-BR/index.html"), encoding="utf-8"
