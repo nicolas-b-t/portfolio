@@ -431,45 +431,89 @@ Tarefas selecionadas do papel Technical Support (IO-WRL-007).
 
 Experiência profissional
 
+Consultor Técnico Trainee
+
+Desktop
+Período: 7 de dezembro de 2026 – atual
+Local: Atibaia, SP, Brasil
+• Cargo declarado: Consultor Técnico Trainee
+• Na Desktop, minha função é visitar clientes para instalar e manter serviços de telecomunicações. As visitas agendadas também podem envolver a transferência do serviço para outro endereço ou a retirada de equipamentos.
+• Durante as visitas, cabe a mim orientar os clientes e registrar o andamento de cada atendimento. Também sou responsável por acompanhar os indicadores de qualidade IRR e IFI.
+• A função também exige cuidar das ferramentas de conectorização e seguir os procedimentos de segurança para proteção individual e coletiva.
+Competências da função
+• Suporte técnico em campo
+• Conectorização
+• Registro de atendimentos
+• Comunicação com clientes
+• Resolução de problemas
+• Trabalho em equipe
+
 Gestor de tráfego pago - Prestação de serviços
 
 Aquecedores e Piscinas Mairiporã
 Período: janeiro de 2026 – atual
 Local: Mairiporã, SP, Brasil
 • Cargo declarado: Gestor de tráfego pago
-• Implantei e gerencio o site, as páginas e os canais no Mercado Livre e Shopee. Planejo, executo e otimizo campanhas no Google Ads e Meta Ads.
-• Treinei os sócios administradores em Facebook, Instagram e Meta e presto suporte de TI a serviços e contas digitais sob demanda.
+• Implantei o site e as páginas da empresa, além dos canais de venda no Mercado Livre e na Shopee. Hoje cuido de todos esses canais. Também planejo, executo e otimizo campanhas no Google Ads e no Meta Ads.
+• Ensinei os sócios administradores a usar o Facebook, o Instagram e outras ferramentas da Meta. Quando precisam de ajuda com contas e serviços digitais, presto suporte de TI.
+Competências da função
+• Gestão de tráfego pago
+• Google Ads
+• Meta Ads
+• Comércio eletrônico
+• Otimização de campanhas
+• Treinamento de usuários
 
-Fiber Optic Installation Assistant
+Auxiliar de instalação de fibra óptica
 
 RealFort Sistemas
 Período: 28 de agosto de 2026 – 28 de setembro de 2026
 Local: São Paulo, SP, Brasil
 • Cargo declarado: Auxiliar de instalação de fibra óptica
-• Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.
-• Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.
-• Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.
+• Ajudei a instalar e manter redes de fibra óptica (FTTH) e conexões a rádio em residências e comércios. Trabalhei em redes aéreas, lancei cabos drop e instalei conectores SC/APC. Fiz emendas com conectores e, como aprendiz, também por fusão.
+• Montei conectores RJ45. Instalei e configurei roteadores e terminais de fibra óptica (ONU e ONT). Também configurei conexões PPPoE, Wi-Fi e redes mesh.
+• Para localizar e resolver falhas na rede, usei um medidor de potência óptica, um OTDR e um localizador visual de falhas (VFL).
+Competências da função
+• FTTH
+• Conectorização SC/APC
+• Configuração de roteadores
+• OTDR
+• Redes mesh
+• Fusão de fibra óptica, aprendiz
 
-Help Desk Support Technician
+Técnico de suporte Help Desk
 
 Lukos Tecnologia
 Período: setembro de 2025 – dezembro de 2025
 Local: São Paulo, SP, Brasil
 • Cargo declarado: Técnico de suporte Help Desk
-• Prestei suporte N1 a usuários de sistemas de gestão empresarial (ERP) e ponto de venda (PDV). Configurei os sistemas conforme os requisitos dos clientes. Escalonei chamados para outros níveis de suporte.
-• Diagnostiquei e resolvi problemas no sistema proprietário, na rede e nos dispositivos dos clientes por acesso remoto. Treinei e orientei clientes no uso do sistema.
-• Processei e analisei NF-e e NFC-e. Verifiquei a integridade dos dados e identifiquei inconsistências.
+• Na Lukos, atendia clientes que usavam os sistemas de gestão empresarial (ERP) e de ponto de venda (PDV). No suporte N1, configurava os sistemas conforme as necessidades de cada cliente e ensinava os usuários a trabalhar com eles.
+• Por acesso remoto, identificava e resolvia problemas no sistema da Lukos, na rede e nos equipamentos dos clientes. Quando necessário, encaminhava o chamado para outros níveis de suporte.
+• Também processava e analisava notas fiscais eletrônicas (NF-e e NFC-e). Conferia os dados para identificar inconsistências.
+Competências da função
+• Suporte a ERP, N1
+• Suporte a PDV, N1
+• Suporte remoto
+• NF-e
+• NFC-e
+• Treinamento de usuários
 
-IT Support Technician
+Técnico de suporte de TI
 
 Instituto Alpha de Saúde Integral
 Período: abril de 2023 – junho de 2024
 Local: São Paulo, SP, Brasil
 • Cargo declarado: Técnico de suporte de TI
-• Prestei suporte N1 e N2 a sistemas hospitalares. Diagnostiquei, resolvi e acompanhei incidentes. Treinei e orientei usuários.
-• Fiz manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos. Instalei, configurei e realizei manutenção de impressoras.
-• Elaborei documentação técnica, relatórios internos, manuais de usuário e procedimentos operacionais padrão (POPs).
-• Gerenciei e organizei ativos de TI. Realizei a gestão do Microsoft Active Directory.
+• No Instituto Alpha, prestava suporte N1 e N2 aos usuários dos sistemas hospitalares. Investigava e resolvia falhas, acompanhava os incidentes e orientava os usuários. Também conduzia treinamentos.
+• Cuidava da manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos, incluindo impressoras. Também instalava e configurava as impressoras.
+• Administrava o Microsoft Active Directory e gerenciava os ativos de TI. Escrevi manuais para os usuários, relatórios internos, documentação técnica e procedimentos operacionais padrão (POPs).
+Competências da função
+• Suporte técnico hospitalar, N1/N2
+• Microsoft Active Directory
+• Manutenção de computadores
+• Gestão de ativos de TI
+• Documentação técnica
+• Resolução de incidentes
 
 Assistente de E-commerce - Prestação de serviços
 
@@ -477,9 +521,15 @@ JH Eletrônico
 Período: julho de 2022 – janeiro de 2023
 Local: Mairiporã, SP, Brasil
 • Cargo declarado: Assistente de E-commerce
-• Cadastrei e atualizei produtos e gerenciei anúncios em plataformas de comércio eletrônico. Produzi imagens e organizei o catálogo de produtos e componentes eletrônicos.
-• Prospectei leads e prestei atendimento comercial a clientes B2C e B2B. Elaborei orçamentos e realizei vendas diretas por telefone e canais digitais.
-• Acompanhei pedidos e usei o ERP Bling para conferi-los antes do envio. Negociei com o Mercado Livre uma proposta para regularizar pendências.
+• Na JH Eletrônico, cuidava do catálogo de produtos e componentes eletrônicos. Produzia as imagens, cadastrava os produtos e mantinha as informações atualizadas. Também gerenciava os anúncios nas plataformas de comércio eletrônico.
+• Buscava novos clientes e atendia tanto consumidores quanto empresas. Preparava orçamentos e fazia vendas diretas por telefone e pelos canais digitais.
+Competências da função
+• Gestão de catálogo
+• Cadastro de produtos
+• Atendimento B2C e B2B
+• Prospecção de leads
+• Elaboração de orçamentos
+• Vendas diretas
 
 Formação acadêmica
 • Curso superior de tecnologia em Gestão da Tecnologia da Informação — Fatec Franco da Rocha – Giuliano Cecchettini (Início: julho de 2024 · Conclusão prevista: julho de 2027)

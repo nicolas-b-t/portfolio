@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Experiência profissional · 2026-12-15
+
+- As seis experiências trazem descrições revisadas e seis competências por função em português e inglês. As fichas e os resumos estruturados das páginas principais, os perfis experimentais e a lista de consulta em português acompanham a revisão.
+
 ## Painel administrativo e entradas das variantes suspensas
 
 - O painel administrativo pode ser aberto pelo índice da documentação e usa a folha de estilos incluída no repositório.

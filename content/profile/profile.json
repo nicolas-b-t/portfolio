@@ -235,12 +235,16 @@
       },
       "activities": [
         {
-          "pt-BR": "Atendimento técnico presencial para instalação e manutenção de serviços de telecomunicações, mudanças de endereço e retirada de equipamentos.",
-          "en-US": "The role provides on-site technical support for installing and maintaining telecommunications services, transferring service to a new address, and collecting equipment."
+          "pt-BR": "Na Desktop, minha função é visitar clientes para instalar e manter serviços de telecomunicações. As visitas agendadas também podem envolver a transferência do serviço para outro endereço ou a retirada de equipamentos.",
+          "en-US": "My role at Desktop involves scheduled visits to install and maintain telecommunications services. It also covers transferring service when customers move and picking up equipment."
         },
         {
-          "pt-BR": "O escopo da função inclui seguir a agenda de visitas, orientar clientes, registrar o andamento dos atendimentos e acompanhar os indicadores de qualidade IRR e IFI. A rotina também inclui cuidar das ferramentas de conectorização e seguir os procedimentos de segurança, com proteção individual e coletiva.",
-          "en-US": "Responsibilities include following the visit schedule, guiding customers, recording service progress, and tracking the IRR and IFI quality indicators. The role also involves caring for connector installation tools and following safety procedures, including individual and collective protection."
+          "pt-BR": "Durante as visitas, cabe a mim orientar os clientes e registrar o andamento de cada atendimento. Também sou responsável por acompanhar os indicadores de qualidade IRR e IFI.",
+          "en-US": "I’m responsible for guiding customers, documenting each service call, and tracking two quality indicators, IRR and IFI."
+        },
+        {
+          "pt-BR": "A função também exige cuidar das ferramentas de conectorização e seguir os procedimentos de segurança para proteção individual e coletiva.",
+          "en-US": "The job also calls for keeping connector installation tools in good condition and following safety procedures to protect myself and others."
         }
       ],
       "role_skills": [
@@ -295,12 +299,38 @@
       },
       "activities": [
         {
-          "pt-BR": "Implantei e gerencio o site, as páginas e os canais no Mercado Livre e Shopee. Planejo, executo e otimizo campanhas no Google Ads e Meta Ads.",
-          "en-US": "I launched and manage the website, company pages, and sales channels on Mercado Livre and Shopee. I plan, run, and optimize Google Ads and Meta Ads campaigns."
+          "pt-BR": "Implantei o site e as páginas da empresa, além dos canais de venda no Mercado Livre e na Shopee. Hoje cuido de todos esses canais. Também planejo, executo e otimizo campanhas no Google Ads e no Meta Ads.",
+          "en-US": "I launched the company’s website and pages and set up sales channels on Mercado Livre and Shopee. I manage these channels and plan, run, and optimize campaigns on Google Ads and Meta Ads."
         },
         {
-          "pt-BR": "Treinei os sócios administradores em Facebook, Instagram e Meta e presto suporte de TI a serviços e contas digitais sob demanda.",
-          "en-US": "I trained the managing partners in Facebook, Instagram, and Meta tools and provide IT support for digital services and accounts on demand."
+          "pt-BR": "Ensinei os sócios administradores a usar o Facebook, o Instagram e outras ferramentas da Meta. Quando precisam de ajuda com contas e serviços digitais, presto suporte de TI.",
+          "en-US": "I showed the managing partners how to use Facebook, Instagram, and other Meta tools. I also provide IT support when they need help with digital accounts and services."
+        }
+      ],
+      "role_skills": [
+        {
+          "pt-BR": "Gestão de tráfego pago",
+          "en-US": "Paid traffic management"
+        },
+        {
+          "pt-BR": "Google Ads",
+          "en-US": "Google Ads"
+        },
+        {
+          "pt-BR": "Meta Ads",
+          "en-US": "Meta Ads"
+        },
+        {
+          "pt-BR": "Comércio eletrônico",
+          "en-US": "E-commerce"
+        },
+        {
+          "pt-BR": "Otimização de campanhas",
+          "en-US": "Campaign optimization"
+        },
+        {
+          "pt-BR": "Treinamento de usuários",
+          "en-US": "User training"
         }
       ]
     },
@@ -322,16 +352,16 @@
       },
       "activities": [
         {
-          "pt-BR": "Instalação e manutenção de redes FTTH e conexões a rádio. Lancei cabos drop e realizei conectorização SC/APC. Fiz emendas com conectores e, como aprendiz, também fiz emendas por fusão. Trabalhei em redes aéreas em locais comerciais e residenciais.",
-          "en-US": "Installation and maintenance of FTTH networks and radio links. I laid drop cables and terminated SC/APC connectors. I joined fibers using connectors. I performed fusion splicing as an apprentice. I worked on overhead networks at commercial and residential sites."
+          "pt-BR": "Ajudei a instalar e manter redes de fibra óptica (FTTH) e conexões a rádio em residências e comércios. Trabalhei em redes aéreas, lancei cabos drop e instalei conectores SC/APC. Fiz emendas com conectores e, como aprendiz, também por fusão.",
+          "en-US": "I helped install and maintain fiber-to-the-home (FTTH) networks and radio links for homes and businesses. On overhead lines, I ran drop cables and installed SC/APC connectors. I joined fibers with connectors and performed fusion splicing as an apprentice."
         },
         {
-          "pt-BR": "Montei conectores RJ45. Instalei e configurei ONU, ONT e roteadores, com PPPoE, Wi-Fi e redes mesh.",
-          "en-US": "I assembled RJ45 connectors. I installed and configured ONUs, ONTs, and routers with PPPoE, Wi-Fi, and mesh networks."
+          "pt-BR": "Montei conectores RJ45. Instalei e configurei roteadores e terminais de fibra óptica (ONU e ONT). Também configurei conexões PPPoE, Wi-Fi e redes mesh.",
+          "en-US": "I assembled RJ45 connectors and installed and configured ONUs, ONTs, and routers. I also set up PPPoE connections, Wi-Fi, and mesh networks."
         },
         {
-          "pt-BR": "Realizei diagnósticos por meio de medições com power meter e OTDR e verificações com VFL. Identifiquei e resolvi problemas de rede.",
-          "en-US": "I diagnosed issues using measurements from an optical power meter and OTDR and checks with a VFL. I identified and resolved network problems."
+          "pt-BR": "Para localizar e resolver falhas na rede, usei um medidor de potência óptica, um OTDR e um localizador visual de falhas (VFL).",
+          "en-US": "To find and fix network faults, I took readings with an optical power meter and an OTDR. I also used a visual fault locator (VFL)."
         }
       ],
       "more_link": {
@@ -340,7 +370,33 @@
           "pt-BR": "Galeria de trabalho",
           "en-US": "Work gallery"
         }
-      }
+      },
+      "role_skills": [
+        {
+          "pt-BR": "FTTH",
+          "en-US": "FTTH"
+        },
+        {
+          "pt-BR": "Conectorização SC/APC",
+          "en-US": "SC/APC connector installation"
+        },
+        {
+          "pt-BR": "Configuração de roteadores",
+          "en-US": "Router configuration"
+        },
+        {
+          "pt-BR": "OTDR",
+          "en-US": "OTDR"
+        },
+        {
+          "pt-BR": "Redes mesh",
+          "en-US": "Mesh networks"
+        },
+        {
+          "pt-BR": "Fusão de fibra óptica, aprendiz",
+          "en-US": "Fiber optic fusion splicing, apprentice"
+        }
+      ]
     },
     {
       "id": "lukos",
@@ -360,16 +416,42 @@
       },
       "activities": [
         {
-          "pt-BR": "Prestei suporte N1 a usuários de sistemas de gestão empresarial (ERP) e ponto de venda (PDV). Configurei os sistemas conforme os requisitos dos clientes. Escalonei chamados para outros níveis de suporte.",
-          "en-US": "I provided L1 support for enterprise resource planning (ERP) and point-of-sale (POS) system users. I configured the systems to meet customer requirements. I escalated tickets to other support levels."
+          "pt-BR": "Na Lukos, atendia clientes que usavam os sistemas de gestão empresarial (ERP) e de ponto de venda (PDV). No suporte N1, configurava os sistemas conforme as necessidades de cada cliente e ensinava os usuários a trabalhar com eles.",
+          "en-US": "At Lukos, I provided L1 support for customers using enterprise resource planning (ERP) and point-of-sale (POS) systems. I configured the systems to fit each customer’s needs and trained users."
         },
         {
-          "pt-BR": "Diagnostiquei e resolvi problemas no sistema proprietário, na rede e nos dispositivos dos clientes por acesso remoto. Treinei e orientei clientes no uso do sistema.",
-          "en-US": "I remotely diagnosed and resolved problems in the proprietary system, customer networks, and customer devices. I trained and guided customers in using the system."
+          "pt-BR": "Por acesso remoto, identificava e resolvia problemas no sistema da Lukos, na rede e nos equipamentos dos clientes. Quando necessário, encaminhava o chamado para outros níveis de suporte.",
+          "en-US": "I used remote access to troubleshoot Lukos software, customer networks, and devices. When a ticket needed further attention, I escalated it to the next support level."
         },
         {
-          "pt-BR": "Processei e analisei NF-e e NFC-e. Verifiquei a integridade dos dados e identifiquei inconsistências.",
-          "en-US": "I processed and analyzed NF-e and NFC-e, Brazilian electronic invoices. I checked data integrity and identified inconsistencies."
+          "pt-BR": "Também processava e analisava notas fiscais eletrônicas (NF-e e NFC-e). Conferia os dados para identificar inconsistências.",
+          "en-US": "I also processed and reviewed Brazilian electronic invoices (NF-e and NFC-e), checking the data for inconsistencies."
+        }
+      ],
+      "role_skills": [
+        {
+          "pt-BR": "Suporte a ERP, N1",
+          "en-US": "ERP support, L1"
+        },
+        {
+          "pt-BR": "Suporte a PDV, N1",
+          "en-US": "POS support, L1"
+        },
+        {
+          "pt-BR": "Suporte remoto",
+          "en-US": "Remote support"
+        },
+        {
+          "pt-BR": "NF-e",
+          "en-US": "NF-e"
+        },
+        {
+          "pt-BR": "NFC-e",
+          "en-US": "NFC-e"
+        },
+        {
+          "pt-BR": "Treinamento de usuários",
+          "en-US": "User training"
         }
       ]
     },
@@ -391,16 +473,42 @@
       },
       "activities": [
         {
-          "pt-BR": "Prestei suporte N1 e N2 a sistemas hospitalares. Diagnostiquei, resolvi e acompanhei incidentes. Treinei e orientei usuários.",
-          "en-US": "I provided L1 and L2 support for hospital systems. I diagnosed, resolved, and tracked incidents. I trained and guided users."
+          "pt-BR": "No Instituto Alpha, prestava suporte N1 e N2 aos usuários dos sistemas hospitalares. Investigava e resolvia falhas, acompanhava os incidentes e orientava os usuários. Também conduzia treinamentos.",
+          "en-US": "At Instituto Alpha, I provided L1 and L2 support for people using hospital systems. I diagnosed, tracked, and resolved incidents. I also trained users and answered their questions about the systems."
         },
         {
-          "pt-BR": "Fiz manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos. Instalei, configurei e realizei manutenção de impressoras.",
-          "en-US": "I performed preventive and corrective maintenance on desktop computers, laptops, and peripherals. I installed, configured, and maintained printers."
+          "pt-BR": "Cuidava da manutenção preventiva e corretiva de computadores de mesa, notebooks e periféricos, incluindo impressoras. Também instalava e configurava as impressoras.",
+          "en-US": "I performed preventive maintenance and repairs on desktops, laptops, and peripherals. I also installed, configured, and serviced printers."
         },
         {
-          "pt-BR": "Elaborei documentação técnica, relatórios internos, manuais de usuário e procedimentos operacionais padrão (POPs). Gerenciei e organizei ativos de TI. Realizei a gestão do Microsoft Active Directory.",
-          "en-US": "I wrote technical documentation, internal reports, user manuals, and standard operating procedures (SOPs). I managed and organized IT assets. I managed Microsoft Active Directory."
+          "pt-BR": "Administrava o Microsoft Active Directory e gerenciava os ativos de TI. Escrevi manuais para os usuários, relatórios internos, documentação técnica e procedimentos operacionais padrão (POPs).",
+          "en-US": "I managed IT assets and administered Microsoft Active Directory. I wrote user manuals, internal reports, technical documentation, and standard operating procedures (SOPs)."
+        }
+      ],
+      "role_skills": [
+        {
+          "pt-BR": "Suporte técnico hospitalar, N1/N2",
+          "en-US": "Hospital IT support, L1/L2"
+        },
+        {
+          "pt-BR": "Microsoft Active Directory",
+          "en-US": "Microsoft Active Directory"
+        },
+        {
+          "pt-BR": "Manutenção de computadores",
+          "en-US": "Computer maintenance"
+        },
+        {
+          "pt-BR": "Gestão de ativos de TI",
+          "en-US": "IT asset management"
+        },
+        {
+          "pt-BR": "Documentação técnica",
+          "en-US": "Technical documentation"
+        },
+        {
+          "pt-BR": "Resolução de incidentes",
+          "en-US": "Incident resolution"
         }
       ]
     },
@@ -422,12 +530,38 @@
       },
       "activities": [
         {
-          "pt-BR": "Cadastrei e atualizei produtos e gerenciei anúncios em plataformas de comércio eletrônico. Produzi imagens e organizei o catálogo de produtos e componentes eletrônicos.",
-          "en-US": "I created and updated product listings and managed ads on e-commerce platforms. I produced images and organized the catalog of electronic products and components."
+          "pt-BR": "Na JH Eletrônico, cuidava do catálogo de produtos e componentes eletrônicos. Produzia as imagens, cadastrava os produtos e mantinha as informações atualizadas. Também gerenciava os anúncios nas plataformas de comércio eletrônico.",
+          "en-US": "At JH Eletrônico, I managed the catalog of electronic products and components. I created product images, added new listings, and kept product details up to date. I also managed ads on e-commerce platforms."
         },
         {
-          "pt-BR": "Prospectei leads e prestei atendimento comercial a clientes B2C e B2B. Elaborei orçamentos e realizei vendas diretas por telefone e canais digitais.",
-          "en-US": "I prospected leads and provided sales support to B2C and B2B customers. I prepared quotations and made direct sales by phone and digital channels."
+          "pt-BR": "Buscava novos clientes e atendia tanto consumidores quanto empresas. Preparava orçamentos e fazia vendas diretas por telefone e pelos canais digitais.",
+          "en-US": "I reached out to potential customers and worked with both consumers and businesses. I prepared quotes and made direct sales over the phone and online."
+        }
+      ],
+      "role_skills": [
+        {
+          "pt-BR": "Gestão de catálogo",
+          "en-US": "Catalog management"
+        },
+        {
+          "pt-BR": "Cadastro de produtos",
+          "en-US": "Product registration"
+        },
+        {
+          "pt-BR": "Atendimento B2C e B2B",
+          "en-US": "B2C and B2B customer service"
+        },
+        {
+          "pt-BR": "Prospecção de leads",
+          "en-US": "Lead prospecting"
+        },
+        {
+          "pt-BR": "Elaboração de orçamentos",
+          "en-US": "Price quotations"
+        },
+        {
+          "pt-BR": "Vendas diretas",
+          "en-US": "Direct sales"
         }
       ]
     }

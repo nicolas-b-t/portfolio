@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from copy import deepcopy
+from html import escape
 from pathlib import Path
 import unittest
 
@@ -58,6 +59,22 @@ class RenderTests(unittest.TestCase):
                 self.assertIn(f"{role} — Desktop", structured)
                 self.assertIn(day, structured)
                 self.assertIn("Aquecedores e Piscinas Mairiporã", structured)
+
+    def test_each_role_shows_its_six_skills_in_card_and_structured_resume(self) -> None:
+        rendered = render_site(self.site, include_projects=False)
+        for path, code in (("pt-BR/index.html", "pt-BR"), ("en/index.html", "en-US")):
+            visible, _, structured = rendered[path].partition('id="dados-curriculo"')
+            for exp in self.site.profile_raw["experiencias"]:
+                with self.subTest(path=path, role=exp["id"]):
+                    skills = [item[code] for item in exp["role_skills"]]
+                    self.assertEqual(len(skills), 6)
+                    self.assertEqual(len(set(skills)), 6)
+                    items = "".join(f"<li>{escape(skill)}</li>" for skill in skills)
+                    card = visible.split(f'id="{exp["id"]}"', 1)[1].split("</details>", 1)[0]
+                    heading = f'<h4>{escape(exp["role"][code])} — {escape(exp["org"])}</h4>'
+                    entry = structured.split(heading, 1)[1].split("</ul>", 1)[0]
+                    self.assertIn(items, card)
+                    self.assertIn(items, entry)
 
     def test_archive_links_four_types_without_loading_images_on_home(self) -> None:
         bundle = read_content_bundle(CONTENT_DIR)
