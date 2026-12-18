@@ -62,6 +62,10 @@ O teste ocorreu em 26/02/2025, com validade registrada até 26/02/2027.
 Não converta esse resultado em certificação de fala, escrita ou nível de outro sistema sem evidência adequada.
 As traduções editoriais das tags não declaram fluência nos idiomas de destino.
 
+### Treinamentos regulamentares
+
+O certificado da PREVINSA confirma a conclusão de NR 10 – Segurança em serviço com eletricidade – Básico em 17/12/2026, com 40 horas. O original está no Google Drive, na pasta da PREVINSA, fora do Git. O registro comprova a conclusão do curso e não atribui autorização profissional nem data de validade.
+
 ### Cursos complementares
 
 Cargas horárias e datas dos 17 cursos iniciais da página pt-BR, consultadas em 16/10/2026. O curso do IFRS foi conferido em 17/11/2026 no certificado da pasta `1.CERTIFICADOS/IFRS` do Google Drive. As variantes ativas reúnem 19 cursos.

@@ -59,12 +59,12 @@ class ParseSiteTests(unittest.TestCase):
     def setUp(self) -> None:
         self.real_bundle = read_content_bundle(CONTENT_DIR)
 
-    def test_real_content_parses_cleanly_with_empty_licencas(self) -> None:
+    def test_real_content_parses_cleanly_with_regulatory_training(self) -> None:
         result = parse_site(self.real_bundle)
         self.assertIsInstance(result, ValidatedSite)
         assert isinstance(result, ValidatedSite)
         self.assertFalse(result.is_sample)
-        self.assertEqual(result.perfil.licencas, ())
+        self.assertIn("nr-10-basico", {item.id for item in result.perfil.licencas})
         self.assertGreaterEqual(len(result.perfil.experiencias), 5)
         self.assertGreaterEqual(len(result.perfil.sfia), 7)
 

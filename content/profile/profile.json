@@ -962,7 +962,18 @@
       "completion_date": "2024-11-25"
     }
   ],
-  "licencas": [],
+  "licencas": [
+    {
+      "id": "nr-10-basico",
+      "title": {
+        "pt-BR": "NR 10 – Segurança em serviço com eletricidade – Básico",
+        "en-US": "NR 10 – Electrical Safety at Work – Basic Training"
+      },
+      "issuer": "PREVINSA",
+      "hours": 40,
+      "completion_date": "2026-12-17"
+    }
+  ],
   "certificados": [
     {
       "id": "enap-gestao-de-projetos",

@@ -274,7 +274,11 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         lic_cards = f'<div class="card"><p class="profile-muted">{esc(ui["licenses_empty"])}</p></div>'
     else:
         lic_cards = "".join(
-            f'<div class="card"><h3>{esc(tr(lc["title"], code))}</h3><p class="profile-affiliation">{esc(tr(lc["issuer"], code))}</p>{evidence("licencas", lc)}</div>'
+            f'<div class="card"><h3>{esc(tr(lc["title"], code))}</h3><p class="profile-affiliation">{esc(tr(lc["issuer"], code))}</p>'
+            + (f'<p class="profile-muted">{esc(str(lc["hours"]))} h · '
+               f'<time datetime="{esc(lc["completion_date"])}">{format_date(lc["completion_date"], code, spell_day=True)}</time></p>'
+               if lc.get("hours") and lc.get("completion_date") else "")
+            + f'{evidence("licencas", lc)}</div>'
             for lc in prof["licencas"]
         )
 

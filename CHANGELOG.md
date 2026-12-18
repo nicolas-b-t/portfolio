@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Treinamento básico de NR 10 · 2026-12-18
+
+- Os perfis em português e inglês registram o treinamento de 40 horas da PREVINSA, concluído em 17/12/2026.
+
 ## Movimento no perfil experimental · 2026-12-15
 
 - No estudo 07, o traço da abertura aparece em 300 ms. Os atalhos do painel respondem ao foco e ao ponteiro, os botões da abertura respondem ao pressionar e as setas giram ao abrir ou fechar os controles. As transições duram 150 ms.
