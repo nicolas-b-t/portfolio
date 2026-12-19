@@ -2,6 +2,14 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Certificado de NR 10 · 2026-12-19
+
+- O acervo em português e inglês abre uma cópia local do certificado da PREVINSA com dados pessoais e assinaturas ocultados.
+
+## Restauração de quatro fotos da galeria · 2026-12-19
+
+- As galerias em português e inglês voltaram a usar as versões sem tarjas das fotos do rack, da fusão óptica, da rede aérea e dos splitters ópticos.
+
 ## Fotos do treinamento de NR 35 · 2026-12-18
 
 - O currículo em português e inglês leva ao retrato no pátio e à foto da turma na galeria.

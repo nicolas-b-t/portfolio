@@ -228,6 +228,7 @@ class Certificate:
     width: int
     height: int
     verification_url: str | None
+    pdf_url: str | None = None
 
     @property
     def thumbnail(self) -> str:

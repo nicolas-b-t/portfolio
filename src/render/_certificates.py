@@ -26,13 +26,21 @@ def _certificate_card(entry: Certificate, code: str, labels: dict[str, Any]) -> 
             f'\n          <p><a href="{esc(entry.verification_url)}" aria-label="{esc(accessible_label)}">'
             f'{esc(verify_label)}</a></p>'
         )
+    if entry.pdf_url:
+        label = labels["open_pdf"]
+        document = (
+            f'          <p><a href="{esc(entry.pdf_url)}" aria-label="{esc(label)} · {esc(title)}">'
+            f'{esc(label)}</a></p>'
+        )
+    else:
+        document = f'''          <a class="certificate-image noprint" href="../{esc(entry.full_image)}">
+            <img src="../{esc(entry.thumbnail)}" width="{entry.width}" height="{entry.height}" loading="lazy" decoding="async" alt="{esc(tr(entry.alt, code))}">
+            <span>{esc(labels["open_image"])}</span>
+          </a>'''
     return f'''        <article class="card" id="cert-{esc(entry.id)}" tabindex="-1">
           <h3{lang_attr}>{esc(title)}</h3>
           {caption}
-          <a class="certificate-image noprint" href="../{esc(entry.full_image)}">
-            <img src="../{esc(entry.thumbnail)}" width="{entry.width}" height="{entry.height}" loading="lazy" decoding="async" alt="{esc(tr(entry.alt, code))}">
-            <span>{esc(labels["open_image"])}</span>
-          </a>{verification}
+{document}{verification}
         </article>'''
 
 

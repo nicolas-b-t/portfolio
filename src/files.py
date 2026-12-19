@@ -89,7 +89,8 @@ def check_certificate_assets(
 ) -> list[str]:
     """Exige as imagens cadastradas e rejeita arquivos extras na raiz em validação."""
     issues: list[str] = []
-    expected = {asset for entry in certificates for asset in (entry.thumbnail, entry.full_image)}
+    expected = {asset for entry in certificates if not entry.pdf_url for asset in (entry.thumbnail, entry.full_image)}
+    expected.update(entry.pdf_url[3:] for entry in certificates if entry.pdf_url and entry.pdf_url.startswith("../"))
     for asset in sorted(expected):
         try:
             path = ensure_within_root(Path(asset), primary)
@@ -97,6 +98,10 @@ def check_certificate_assets(
                 path = ensure_within_root(Path(asset), fallback)
             if not path.is_file():
                 issues.append(f"{asset}: arquivo ausente.")
+            elif path.suffix == ".pdf":
+                with path.open("rb") as stream:
+                    if stream.read(5) != b"%PDF-":
+                        issues.append(f"{asset}: cabeçalho PDF inválido.")
             elif not _has_webp_image(path):
                 issues.append(f"{asset}: estrutura WebP inválida ou imagem estática ausente.")
         except (OSError, ValueError) as exc:

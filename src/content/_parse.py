@@ -77,7 +77,7 @@ def _parse_certificates(
         return ()
     records = certificate_records(profile)
     certificates: list[Certificate] = []
-    source_dates = {"cursos": "completion_date", "reconhecimentos": "year", "idiomas": "date"}
+    source_dates = {"licencas": "completion_date", "cursos": "completion_date", "reconhecimentos": "year", "idiomas": "date"}
     seen: set[str] = set()
     for index, entry in enumerate(catalog):
         path = f"certificados[{index}]"
@@ -106,18 +106,26 @@ def _parse_certificates(
                 _build_date_range({"start": start if start is not None else end, "end": end}, path, identifier, errors)
             _check_localized(record.get("title"), active_codes, f"{path}.registro_id.title", identifier, errors)
 
-        alt = entry.get("alt")
-        if isinstance(alt, dict):
-            _check_localized(alt, active_codes, f"{path}.alt", identifier, errors)
+        pdf = entry.get("pdf_url")
+        alt = {}
+        if pdf is not None:
+            local_pdf = f"../media/certificados/{identifier}/certificado.pdf"
+            if pdf != local_pdf and not (
+                isinstance(pdf, str) and re.fullmatch(r"https://drive\.google\.com/file/d/[a-zA-Z0-9_-]+/view", pdf)
+            ):
+                errors.append(ContentError(f"{path}.pdf_url", identifier, "Informe o PDF do acervo ou o link de leitura no Google Drive."))
         else:
-            errors.append(ContentError(f"{path}.alt", identifier, "Informe texto alternativo nos idiomas ativos."))
+            alt = entry.get("alt")
+            if isinstance(alt, dict):
+                _check_localized(alt, active_codes, f"{path}.alt", identifier, errors)
+            else:
+                errors.append(ContentError(f"{path}.alt", identifier, "Informe texto alternativo nos idiomas ativos."))
+            for dimension in ("largura", "altura"):
+                value = entry.get(dimension)
+                if type(value) is not int or value <= 0:
+                    errors.append(ContentError(f"{path}.{dimension}", identifier, "Informe a dimensão positiva da miniatura em pixels."))
         if "emissor" in entry:
             _check_localized(entry["emissor"], active_codes, f"{path}.emissor", identifier, errors)
-        for dimension in ("largura", "altura"):
-            value = entry.get(dimension)
-            if type(value) is not int or value <= 0:
-                errors.append(ContentError(f"{path}.{dimension}", identifier, "Informe a dimensão positiva da miniatura em pixels."))
-
         verification = entry.get("verificacao_url")
         if verification is not None:
             try:
@@ -143,8 +151,9 @@ def _parse_certificates(
             issued=start.strip() if start is not None else None,
             expires=end.strip() if end is not None else None,
             alt=alt,
-            width=entry["largura"],
-            height=entry["altura"],
+            width=entry.get("largura", 0),
+            height=entry.get("altura", 0),
+            pdf_url=pdf,
             verification_url=verification,
         ))
     return tuple(certificates)

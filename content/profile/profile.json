@@ -981,6 +981,12 @@
   ],
   "certificados": [
     {
+      "id": "previnsa-nr-10-basico",
+      "tipo": "licencas",
+      "registro_id": "nr-10-basico",
+      "pdf_url": "../media/certificados/previnsa-nr-10-basico/certificado.pdf"
+    },
+    {
       "id": "enap-gestao-de-projetos",
       "tipo": "cursos",
       "registro_id": "curso-1",

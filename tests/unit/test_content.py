@@ -68,6 +68,14 @@ class ParseSiteTests(unittest.TestCase):
         self.assertGreaterEqual(len(result.perfil.experiencias), 5)
         self.assertGreaterEqual(len(result.perfil.sfia), 7)
 
+    def test_pdf_certificate_rejects_untrusted_links(self) -> None:
+        bundle = deepcopy(self.real_bundle)
+        entry = next(item for item in bundle.profile_raw["certificados"] if "pdf_url" in item)
+        entry["pdf_url"] = "https://drive.google.com.example.org/file/d/test/view"
+        result = parse_site(bundle)
+        assert isinstance(result, ContentErrors)
+        self.assertTrue(any(issue.path.endswith(".pdf_url") for issue in result.issues))
+
     def test_zero_base_locales_fails(self) -> None:
         bundle = deepcopy(self.real_bundle)
         for item in bundle.locales_raw:
