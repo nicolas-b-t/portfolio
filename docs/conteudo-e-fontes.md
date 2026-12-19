@@ -62,6 +62,10 @@ O teste ocorreu em 26/02/2025, com validade registrada até 26/02/2027.
 Não converta esse resultado em certificação de fala, escrita ou nível de outro sistema sem evidência adequada.
 As traduções editoriais das tags não declaram fluência nos idiomas de destino.
 
+### Fotos do treinamento de NR 35
+
+O titular identificou o retrato no pátio de cascalho e a foto da turma em enquadramento aberto como registros de participação no treinamento de NR 35. Autorizou a publicação dessas duas imagens na galeria. Os originais estão no Drive privado.
+
 ### Treinamentos regulamentares
 
 O certificado da PREVINSA confirma a conclusão de NR 10 – Segurança em serviço com eletricidade – Básico em 17/12/2026, com 40 horas. O original está no Google Drive, na pasta da PREVINSA, fora do Git. O registro comprova a conclusão do curso e não atribui autorização profissional nem data de validade.

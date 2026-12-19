@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Fotos do treinamento de NR 35 · 2026-12-18
+
+- O currículo em português e inglês leva ao retrato no pátio e à foto da turma na galeria.
+
 ## Treinamento básico de NR 10 · 2026-12-18
 
 - Os perfis em português e inglês registram o treinamento de 40 horas da PREVINSA, concluído em 17/12/2026.

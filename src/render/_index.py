@@ -270,6 +270,12 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
         else ""
     )
 
+    training = prof.get("treinamento_galeria")
+    training_card = (
+        f'<div class="card"><h3>{esc(tr(training["titulo"], code))}</h3>'
+        f'<p><a href="{esc(training["link"])}">{esc(tr(training["rotulo"], code))}</a></p></div>'
+        if training else ""
+    )
     if not prof.get("licencas"):
         lic_cards = f'<div class="card"><p class="profile-muted">{esc(ui["licenses_empty"])}</p></div>'
     else:
@@ -331,7 +337,7 @@ def _render_courses_licenses_bottom(site: ValidatedSite, locale: LocaleConfig, u
       </section>
       <section class="profile-panel" id="{esc(sids["licenses"])}" tabindex="-1">
         <h2 data-icon="award">{esc(titles["licenses"])}</h2>
-        {lic_cards}{catalog_link}
+        {lic_cards}{training_card}{catalog_link}
       </section>
       <section class="profile-panel" id="{esc(sids["projects"])}" tabindex="-1">
         <h2 data-icon="folder-code">{esc(titles["projects"])}</h2>
