@@ -64,13 +64,19 @@ class ParseSiteTests(unittest.TestCase):
         self.assertIsInstance(result, ValidatedSite)
         assert isinstance(result, ValidatedSite)
         self.assertFalse(result.is_sample)
-        self.assertIn("nr-10-basico", {item.id for item in result.perfil.licencas})
+        licenses = {item.id for item in result.perfil.licencas}
+        self.assertTrue({"nr-10-basico", "nr-35-inicial"} <= licenses)
+        entries = [item for item in self.real_bundle.profile_raw["certificados"] if item["tipo"] == "licencas"]
+        self.assertEqual({item["registro_id"] for item in entries}, licenses)
+        for entry in entries:
+            self.assertNotIn("pdf_url", entry)
+            self.assertTrue(entry["alt"])
         self.assertGreaterEqual(len(result.perfil.experiencias), 5)
         self.assertGreaterEqual(len(result.perfil.sfia), 7)
 
     def test_pdf_certificate_rejects_untrusted_links(self) -> None:
         bundle = deepcopy(self.real_bundle)
-        entry = next(item for item in bundle.profile_raw["certificados"] if "pdf_url" in item)
+        entry = bundle.profile_raw["certificados"][0]
         entry["pdf_url"] = "https://drive.google.com.example.org/file/d/test/view"
         result = parse_site(bundle)
         assert isinstance(result, ContentErrors)

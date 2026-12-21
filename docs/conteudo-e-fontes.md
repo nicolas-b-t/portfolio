@@ -66,7 +66,13 @@ As traduções editoriais das tags não declaram fluência nos idiomas de destin
 
 O titular identificou o retrato no pátio de cascalho e a foto da turma em enquadramento aberto como registros de participação no treinamento de NR 35. Autorizou a publicação dessas duas imagens na galeria. Os originais estão no Drive privado.
 
+### Treinamento de operações da Desktop
+
+O titular confirmou que participa da turma e autorizou o uso da foto da equipe e da aula. As fotos dos slides sobre escadas e caixa terminal óptica ficam apenas no Drive privado, junto aos originais das duas fotos públicas.
+
 ### Treinamentos regulamentares
+
+O certificado da Universidade Desktop confirma a conclusão da formação inicial prática e presencial de NR 35 em 18/12/2026, com 8 horas. O original está no Drive privado da Desktop. A galeria mantém os registros da turma. O acervo público usa miniaturas e ampliações das duas NRs com dados pessoais de identificação, assinaturas e códigos de validação ocultos.
 
 O certificado da PREVINSA confirma a conclusão de NR 10 – Segurança em serviço com eletricidade – Básico em 17/12/2026, com 40 horas. O original está no Google Drive, na pasta da PREVINSA, fora do Git. O registro comprova a conclusão do curso e não atribui autorização profissional nem data de validade.
 

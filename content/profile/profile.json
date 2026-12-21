@@ -963,11 +963,21 @@
     }
   ],
   "treinamento_galeria": {
-    "titulo": {"pt-BR": "Participação no treinamento de NR 35", "en-US": "Participation in NR 35 training"},
+    "titulo": {"pt-BR": "Fotos da turma de NR 35", "en-US": "NR 35 training photos"},
     "link": "galeria.html#nr-35",
     "rotulo": {"pt-BR": "Ver fotos do treinamento", "en-US": "View training photos"}
   },
   "licencas": [
+    {
+      "id": "nr-35-inicial",
+      "title": {
+        "pt-BR": "NR 35 – Treinamento de Segurança no Trabalho em Altura – Formação inicial",
+        "en-US": "NR 35 – Working at Height Safety – Initial Training"
+      },
+      "issuer": "Universidade Desktop",
+      "hours": 8,
+      "completion_date": "2026-12-18"
+    },
     {
       "id": "nr-10-basico",
       "title": {
@@ -981,10 +991,26 @@
   ],
   "certificados": [
     {
+      "id": "desktop-nr-35-inicial",
+      "tipo": "licencas",
+      "registro_id": "nr-35-inicial",
+      "largura": 640,
+      "altura": 905,
+      "alt": {
+        "pt-BR": "Certificado da Universidade Desktop de conclusão do treinamento inicial de NR 35, com 8 horas",
+        "en-US": "Universidade Desktop certificate of completion for the 8-hour initial NR 35 course"
+      }
+    },
+    {
       "id": "previnsa-nr-10-basico",
       "tipo": "licencas",
       "registro_id": "nr-10-basico",
-      "pdf_url": "../media/certificados/previnsa-nr-10-basico/certificado.pdf"
+      "largura": 640,
+      "altura": 452,
+      "alt": {
+        "pt-BR": "Certificado da PREVINSA de conclusão do curso básico de NR 10, com 40 horas",
+        "en-US": "PREVINSA certificate of completion for the 40-hour basic NR 10 course"
+      }
     },
     {
       "id": "enap-gestao-de-projetos",

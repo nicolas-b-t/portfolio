@@ -2,6 +2,12 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Treinamento da Desktop e certificados · 2026-12-21
+
+- A galeria em português e inglês inclui fotos da equipe e da aula de operações da Desktop.
+- A NR 35 inicial passa a constar entre os cursos concluídos. O acervo exibe as duas NRs com miniaturas e ampliações censuradas, incluindo o conteúdo programático da NR 10.
+- A prévia local respondeu às solicitações das páginas e imagens nos dois idiomas. A validação e a conferência de sincronia passaram. Na seleção para publicação, 40 testes passaram e um foi ignorado por falta de permissão para criar links simbólicos.
+
 ## Certificado de NR 10 · 2026-12-19
 
 - O acervo em português e inglês abre uma cópia local do certificado da PREVINSA com dados pessoais e assinaturas ocultados.
