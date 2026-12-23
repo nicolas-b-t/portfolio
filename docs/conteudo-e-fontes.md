@@ -70,6 +70,8 @@ O titular identificou o retrato no pátio de cascalho e a foto da turma em enqua
 
 O titular confirmou que participa da turma e autorizou o uso da foto da equipe e da aula. As fotos dos slides sobre escadas e caixa terminal óptica ficam apenas no Drive privado, junto aos originais das duas fotos públicas.
 
+O titular autorizou a foto da equipe no pátio de 22/12/2026 para as galerias em português e inglês.
+
 ### Treinamentos regulamentares
 
 O certificado da Universidade Desktop confirma a conclusão da formação inicial prática e presencial de NR 35 em 18/12/2026, com 8 horas. O original está no Drive privado da Desktop. A galeria mantém os registros da turma. O acervo público usa miniaturas e ampliações das duas NRs com dados pessoais de identificação, assinaturas e códigos de validação ocultos.

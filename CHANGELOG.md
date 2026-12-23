@@ -2,6 +2,10 @@
 
 A entrada mais recente fica no topo. O Git guarda o histórico completo de cada arquivo. A tabela usa datas no formato AAAA-MM-DD.
 
+## Equipe da Desktop · 2026-12-22
+
+- A galeria em português e inglês inclui a foto da equipe no pátio.
+
 ## Treinamento da Desktop e certificados · 2026-12-21
 
 - A galeria em português e inglês inclui fotos da equipe e da aula de operações da Desktop.
