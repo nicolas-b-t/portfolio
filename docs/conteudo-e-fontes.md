@@ -72,6 +72,8 @@ O titular confirmou que participa da turma e autorizou o uso da foto da equipe e
 
 O titular autorizou a foto da equipe no pátio de 22/12/2026 para as galerias em português e inglês.
 
+O titular identificou as quatro fotos como registros da prática de 23/12/2026 no CT de Sumaré. O certificado da Universidade Desktop registra 24/12/2026, com 16 horas de teoria, 16 de prática e média de 90%. Os originais ficam no Drive privado.
+
 ### Treinamentos regulamentares
 
 O certificado da Universidade Desktop confirma a conclusão da formação inicial prática e presencial de NR 35 em 18/12/2026, com 8 horas. O original está no Drive privado da Desktop. A galeria mantém os registros da turma. O acervo público usa miniaturas e ampliações das duas NRs com dados pessoais de identificação, assinaturas e códigos de validação ocultos.

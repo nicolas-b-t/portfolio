@@ -703,6 +703,18 @@
   ],
   "cursos": [
     {
+      "id": "curso-desktop-tecnico-operacional",
+      "title": "Treinamento Técnico Operacional inicial",
+      "lang": "pt-BR",
+      "providers": [
+        {
+          "name": "Universidade Desktop"
+        }
+      ],
+      "hours": 32,
+      "completion_date": "2026-12-24"
+    },
+    {
       "id": "curso-1",
       "title": "Gestão de projetos",
       "lang": "pt-BR",
@@ -990,6 +1002,17 @@
     }
   ],
   "certificados": [
+    {
+      "id": "desktop-tecnico-operacional",
+      "tipo": "cursos",
+      "registro_id": "curso-desktop-tecnico-operacional",
+      "largura": 640,
+      "altura": 908,
+      "alt": {
+        "pt-BR": "Certificado de Treinamento Técnico Operacional inicial da Universidade Desktop. Das 32 horas, 16 foram teóricas e 16 práticas. Média de 90%.",
+        "en-US": "Universidade Desktop initial technical operations training certificate. The 32-hour course included 16 hours of theory and 16 of practice. Average score of 90%."
+      }
+    },
     {
       "id": "desktop-nr-35-inicial",
       "tipo": "licencas",
